@@ -1,0 +1,10 @@
+{
+  "name": "Диск роутера",
+  "version": "1.0.0",
+  "parameter": "menu:https://OMentor.github.io/msx/data/menu.json",
+  "welcome": "start",
+  "launcher": {
+    "icon": "movie",
+    "color": "msx-black-soft"
+  }
+}

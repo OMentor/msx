@@ -1,0 +1,15 @@
+{
+  "headline": "Диск роутера",
+  "menu": [
+    {
+      "icon": "movie",
+      "label": "Фильмы с диска",
+      "data": "https://OMentor.github.io/msx/data/movies.json"
+    },
+    {
+      "icon": "view-stream",
+      "label": "Все видео",
+      "data": "https://OMentor.github.io/msx/data/videos.json"
+    }
+  ]
+}
