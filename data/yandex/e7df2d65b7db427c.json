@@ -1,0 +1,34 @@
+{
+  "name": "июнь 2022",
+  "type": "list",
+  "headline": "июнь 2022",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-black-soft",
+    "icon": "folder",
+    "progress": -1
+  },
+  "items": [
+    {
+      "label": "VID_20220601_220622_253.mp4.mov",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/292e0725ec3a21bc6b36b06fb6002eaf305045822ed4efe929911cc27c7faa11/6b269d18/X1l9ek4XNxYzXSLJdvqEzmoJfHtR78C7bB-vr-E8a-DO2FFnnvpvH09tQiAS3Ucu3aclJT-2AXOVqtVaxX8RMg%3D%3D?uid=0&filename=VID_20220601_220622_253.mp4.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=14775622&hid=c0b938aa0a9526d989e635f41b3e21aa&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=ee13d7e4951dda64c2278ef7abe3d4c5",
+      "extensionLabel": "14,1 МБ"
+    },
+    {
+      "label": "video_20220528_083214.mp4",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/acd702c9190eb3bea7d71350250496a42782f0ccb864ada63c3f9782b4bedaf8/6b269d18/X1l9ek4XNxYzXSLJdvqEzou3t797qymk7hFcxCvhoMIzN2d_tejxHg0KU2cW6SNUVQoEMn_UZ8fuvNVx-IWCnA%3D%3D?uid=0&filename=video_20220528_083214.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=8248728&hid=d80da71fd73e39059b0b5d93ff2d8ef7&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=cd03c425bc7e87bf8b42a9d8c349b133",
+      "extensionLabel": "7,9 МБ"
+    },
+    {
+      "label": "video_20220530_204610.mp4",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/7246c23b7981f8bbafe4895520a499dc58d2987105d8b348726d697d3f5eab98/6b269d18/X1l9ek4XNxYzXSLJdvqEzqyuWdRfecmnr8SUb4eZNmaoj99gRnUepqFOnHaxhwZGSPzRMmylpi9Q7euI4dRVqQ%3D%3D?uid=0&filename=video_20220530_204610.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=157372877&hid=1243535f7f12bdec87b53054933d74db&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=4e71cba8de56648594ebdf0e540653cf",
+      "extensionLabel": "150,1 МБ"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "name": "ДР бабули",
+  "type": "list",
+  "headline": "ДР бабули",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-black-soft",
+    "icon": "folder",
+    "progress": -1
+  },
+  "items": [
+    {
+      "label": "MOV_0020.mp4",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/c9eeddb60d056fec440585850a3b9b3f154e1d005d1dbe7f65d38e16ff5c29c0/6b269d13/X1l9ek4XNxYzXSLJdvqEzgSWucCo_-gZH_vQpQeRGtCNd9JQgY8EexSkoiHQWfDSRIqHch6emQ9KI2DtiLfwoA%3D%3D?uid=0&filename=MOV_0020.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=33094299&hid=93143b25616e4f6d50eb1d66e58555f6&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=9b47d802ce7adf091bc70de24b3beeb9",
+      "extensionLabel": "31,6 МБ"
+    },
+    {
+      "label": "MOV_0021.mp4",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/202bdc4736df4ec11abadb9ec9f9c8e483bd29a6ea0075825cdd2ea28c559e66/6b269d13/X1l9ek4XNxYzXSLJdvqEzl9jZKlmXg8viJP6Tw4qXxKSghHa-AbXMkMoUKn70lDMLYFXZajAA-8qnjwW_SjfJQ%3D%3D?uid=0&filename=MOV_0021.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=2111204410&hid=be1de1be32a79ad8658dc61449c93137&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=b7dacfad31584f5e9118059b6598e952",
+      "extensionLabel": "2,0 ГБ"
+    },
+    {
+      "label": "MOV_0022.mp4",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/6b2cbd5292e9dc41e7274b2cf82132820140f2761e3704fc7c238aaed16b319f/6b269d13/X1l9ek4XNxYzXSLJdvqEzv9xaW4DAIKzjbaZim8pJ87IyjGGhFIRiHWJFL1wG5lOHTOHc5kce_3PL0nPgtyIBA%3D%3D?uid=0&filename=MOV_0022.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=172834167&hid=37c1f7b82111cc9284f20655646ea6ec&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=1106f402ca8572c08a71c396eb0f4f2b",
+      "extensionLabel": "164,8 МБ"
+    },
+    {
+      "label": "MOV_0023.mp4",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/743bfc181c4bdd6e2c16972535f834a2e50222095bcc4123b8caa8db5bda67fc/6b269d13/X1l9ek4XNxYzXSLJdvqEztkw5z-0KmFQ5p7TH-jGIo4_rHyMYkseWQ8NWjWvknlwR_53qevsU7UR0A_MlJy-bA%3D%3D?uid=0&filename=MOV_0023.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=119615961&hid=eb1bb7137dac013675ec2dcb2bea6140&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=6a9246ed3707507d2904f525b03c2609",
+      "extensionLabel": "114,1 МБ"
+    },
+    {
+      "label": "MOV_0024.mp4",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/530b5ef73fe535c49ca891c15e5a9968699a90ae8f2f6520e71186c7c469a187/6b269d13/X1l9ek4XNxYzXSLJdvqEzrsQZQADHrrl1Ert9ZBVCZkc6zUxzw8yUEnd0EwrBI2Rv8qAglYC2ewNHrC2ckZ7hw%3D%3D?uid=0&filename=MOV_0024.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=350482808&hid=1d8c73c25d718428cf8199c4c9587911&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=af59687d7f528519f95ede4ed67fd4dd",
+      "extensionLabel": "334,2 МБ"
+    },
+    {
+      "label": "MOV_0025.mp4",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/cd89d2eeb91f5162fbe6272c520499779a6c7d73a4a40cf31ebfe6a5d8706d6f/6b269d13/X1l9ek4XNxYzXSLJdvqEzmY520zLzlvibNdAfQ8G-vZdt6cYkyGC-zeb3IZOUPL4Gq41uvKVLNqDmBg76OqVsA%3D%3D?uid=0&filename=MOV_0025.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=335104377&hid=94b8e8faf91249e047fed429c3d15519&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=0559bf9be3bfb7dade5273dadebdb53f",
+      "extensionLabel": "319,6 МБ"
+    },
+    {
+      "label": "MOV_0026.mp4",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/73a8b21a25d3349aa05edca20850ca0152388a02527fe317753c5e7fdf1b7b9a/6b269d13/X1l9ek4XNxYzXSLJdvqEzjWegwLUVy40iFGeMGyVr8ysYhl3H621tODyzRp0EYwz_G0aLeue8TrSt0DMRutzjg%3D%3D?uid=0&filename=MOV_0026.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=960638837&hid=47c84f7448df06e7cf79433b9540bd72&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=72f05404d7716128d96ae98457bb1ad8",
+      "extensionLabel": "916,1 МБ"
+    },
+    {
+      "label": "MOV_0027.mp4",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/22cfa3734aae57426110db1740df198201bd92d2b002fea78854fd7535569e68/6b269d13/X1l9ek4XNxYzXSLJdvqEzmyaG_i5nwbSXJNDHiarcda2RmPB2duOfTv1ivxuHfKXwa97WmfFsldbdQC_GUVaHQ%3D%3D?uid=0&filename=MOV_0027.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=1009439396&hid=79f060ce369913cde5633f77d26f8d6d&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=1431cab1c6ec54293fb94dcf1d80a407",
+      "extensionLabel": "962,7 МБ"
+    },
+    {
+      "label": "MOV_0029.mp4",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/a9e96a2e96c51837a5bae61b7bb11dc0866c3205a34cbf54cf307624441a2156/6b269d13/X1l9ek4XNxYzXSLJdvqEzop6EL67aECJLE875AYwb0hzVVtl_1JG7n3TMkPhZczUSjg9vdCupO6zE3BtoyW37g%3D%3D?uid=0&filename=MOV_0029.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=1056570306&hid=3ec993636c44618b167eb47b1e8a7ea6&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=55052775863115c57856dc45771959f5",
+      "extensionLabel": "1007,6 МБ"
+    },
+    {
+      "label": "MOV_0030.mp4",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/d85db053fa34818d067e1dfcf05a0376eb513697b712124c3a2284cd80fdf79d/6b269d13/X1l9ek4XNxYzXSLJdvqEzgoVjLU8vxmC-5X87ubs3la2gDHqfTqE20xh1RgPlnO0gsnc2wjNg_6huc9L8W4haA%3D%3D?uid=0&filename=MOV_0030.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=688606420&hid=584e4767dcf0ea0237fcacce62f29323&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=dad73096508c8f0387a0a8a19f43ea1d",
+      "extensionLabel": "656,7 МБ"
+    },
+    {
+      "label": "MOV_0031.mp4",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/a0905afece32cf8a8f205c994176512120db6cfc44c9302f4b988389a22f36a8/6b269d13/X1l9ek4XNxYzXSLJdvqEztXyadQgipAEd9i-P2HPgiurmLazBMOcpyhbVxDN6VB2kujajKgBmOGux-bQgaLZWA%3D%3D?uid=0&filename=MOV_0031.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=541955116&hid=f74825783b9d115a4df153e35012a622&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=6815f71b9a4cdef6bd41f493e20f1d66",
+      "extensionLabel": "516,8 МБ"
+    },
+    {
+      "label": "MOV_0032.mp4",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/3250ff81a118ca3a9101a9c19f3f4d0dff0fcd87f6fe09665e7dab0fdf8dae69/6b269d13/X1l9ek4XNxYzXSLJdvqEzqunol0XOng9KVBeyDwrRc2xePNJBDHd8BH3d9vgeNSkvgNFGMmiR0pvJ2HmdJYlRg%3D%3D?uid=0&filename=MOV_0032.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=266077759&hid=20c391cecfa54e76b60b4109aea52125&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=5d6986d0fb911a09e913656a82111614",
+      "extensionLabel": "253,8 МБ"
+    },
+    {
+      "label": "MOV_0033.mp4",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/0c15af3f1939e89f42c869b215cbd15c2a83c9bea7fc87379ec3303a8fa93ce5/6b269d13/X1l9ek4XNxYzXSLJdvqEzm4g7otcG_wjIhNBcTqxCxpjR1wdeF56peK9tlrNSrLZ9I3_Jd4hazXeu0-pGtuWWQ%3D%3D?uid=0&filename=MOV_0033.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=11052360&hid=509c9fedd0d5ad7886fe430dd91488c1&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=06b67268a0444259608fb8a2f0b7c650",
+      "extensionLabel": "10,5 МБ"
+    },
+    {
+      "label": "MOV_0034.mp4",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/d519e817da497b43063987d3084ce6bf2e7c0ca78dc2020ff8a57842a3da76bd/6b269d13/X1l9ek4XNxYzXSLJdvqEzkdF7EH0OW5GFsqKNP4PnEdnSXmLrY6g-Sa4bgaxTL-r55vsa3_3XAx6_NABcu675Q%3D%3D?uid=0&filename=MOV_0034.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=419019139&hid=8536b3de5e1fe01b4e0534631f9d5626&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=ff8189749435db2ca842533f3c24baac",
+      "extensionLabel": "399,6 МБ"
+    }
+  ]
+}

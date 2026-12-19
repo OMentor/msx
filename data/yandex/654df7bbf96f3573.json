@@ -1,0 +1,28 @@
+{
+  "name": "фото",
+  "type": "list",
+  "headline": "фото",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-black-soft",
+    "icon": "folder",
+    "progress": -1
+  },
+  "items": [
+    {
+      "label": "Все фото",
+      "icon": "folder",
+      "action": "content:https://OMentor.github.io/msx/data/yandex/e155d10402aaaabb.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    },
+    {
+      "label": "Ретуш",
+      "icon": "folder",
+      "action": "content:https://OMentor.github.io/msx/data/yandex/5df313b693167b4a.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "name": "Из Загса",
+  "type": "list",
+  "headline": "Из Загса",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-black-soft",
+    "icon": "folder",
+    "progress": -1
+  },
+  "items": [
+    {
+      "label": "1-ASB_4715.JPG",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/562c039c4f347ecac10eb453ba343cbd3d8dccc0221fa5b040ac96f38199cd64/6b269d25/X1l9ek4XNxYzXSLJdvqEzp-XcXthZYygtmjOwKE-JJFid8OgPasM_m36ZrHoleF4v7NrmLmqw1DBlQELnT9zfA%3D%3D?uid=0&filename=1-ASB_4715.JPG&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=7542500&hid=b7e3969c205bc7b77193ccac8ca9dedb&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=f2334a339132427c81c75a07040e571d",
+      "extensionLabel": "7,2 МБ"
+    },
+    {
+      "label": "1-ASB_4717.JPG",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/ec46c3f2c0b029318c3f0c61292361a4944de7aa0fb6bf5602e72f2e3fc11a44/6b269d25/X1l9ek4XNxYzXSLJdvqEzoz-4k0EfcjDt_scICPE6lNEjJSb2xqiW5FNr2COMOE-7x_kivdg_71pChpxeevQ5Q%3D%3D?uid=0&filename=1-ASB_4717.JPG&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=8670676&hid=a136c4b23b1bdbbea8e303ecdf193fc0&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=5930b2deff5797da06441abd27cb7a27",
+      "extensionLabel": "8,3 МБ"
+    },
+    {
+      "label": "1-ASB_4719.JPG",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/b7941cebe6009557992c9833529060da5caaeb3d4fd480f9c768888b66e6ef23/6b269d25/X1l9ek4XNxYzXSLJdvqEznk3YbnsXBRjCjAZ7NwGMbpCeo1akoPmS6EQmC0T3eJjhNR7MijCn-Nm4w67ifNGXQ%3D%3D?uid=0&filename=1-ASB_4719.JPG&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=8507761&hid=03d91ec8ca541fe4cca52c9bbc1a1f3d&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=3a1aee00849a1d9950d5583b7b915e55",
+      "extensionLabel": "8,1 МБ"
+    },
+    {
+      "label": "1-ASB_4720.JPG",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/57977ae14b662daafd8395e3d584bc3e12080f095c1dff861cd98df45f96a8b9/6b269d25/X1l9ek4XNxYzXSLJdvqEzhFh4pajUNjFZzwk3tqbPj2D2_jMF2L4t2KuqT3ivqzaqYVGDh84_XEsilyeN4_LRQ%3D%3D?uid=0&filename=1-ASB_4720.JPG&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=6825929&hid=8d538cda3e7f36a364c38d50ec17c936&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=f8ecabb16107a0234638c8ed229f6816",
+      "extensionLabel": "6,5 МБ"
+    },
+    {
+      "label": "1-ASB_4721.JPG",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/44d8c1a78da61abe3cd2d5aef0d27221db4b5cee955be3107d55cbe9dc247307/6b269d25/X1l9ek4XNxYzXSLJdvqEzjeJOBrLPNN7xkAI4kFfXe3-RuVNWdszRXkyid4LZP_bVG0aOCc66sGBPt0rnhTh2A%3D%3D?uid=0&filename=1-ASB_4721.JPG&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=6339898&hid=97528e0f3338c8b4a856871f2ee6c2a4&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=70952d52c07ef1280853b289548273d5",
+      "extensionLabel": "6,0 МБ"
+    },
+    {
+      "label": "1-ASB_4722.JPG",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/71318f6abc1592f58f74fab978a68958148662e5c2e390f6ae203d33c15e8521/6b269d25/X1l9ek4XNxYzXSLJdvqEzpFHsrMyEwFIcznyHgCK0oecM8cAZsZ3cfnxAlq-OXkPmb8OptHPjnUeo64QSK-3Ig%3D%3D?uid=0&filename=1-ASB_4722.JPG&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=7600313&hid=4b93efc374ab63ad32067969dcec8a96&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=3ddfba29e2ef4460ff03fe4c809d053f",
+      "extensionLabel": "7,2 МБ"
+    },
+    {
+      "label": "1-ASB_4729.JPG",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/ceff346e10e462752adec1f5d514d753a9431f3ad6704aacfdd9b04bac06f87e/6b269d25/X1l9ek4XNxYzXSLJdvqEzmGtNerMIt0WIYaUtTiyq8IUzmM26AzLVxOqGfRiJKPmrAKW-POiPRlZMeiu9cN_TQ%3D%3D?uid=0&filename=1-ASB_4729.JPG&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=8195613&hid=b00021521ff1ceb43dff10a4f6cc75a9&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=0a8855c1031a24c595d933f047e47f09",
+      "extensionLabel": "7,8 МБ"
+    },
+    {
+      "label": "1-BSN_5557.JPG",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/06b061af9a87bffa3b4c8ed76c0607d38a2f2ce29dd4285e22f373eb1753b1db/6b269d25/X1l9ek4XNxYzXSLJdvqEzoW1AgDNscjlByOzDpBUs_i_9yA1k_rV89SG86Ll8JcKxv8AaZ0tMNA5qoiHWHrDgg%3D%3D?uid=0&filename=1-BSN_5557.JPG&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=5309756&hid=af958649ddf6f6ab31be93fe9105b65b&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=594ebdf99cdd71bae2ad503e8a5a44d1",
+      "extensionLabel": "5,1 МБ"
+    },
+    {
+      "label": "1-BSN_5561.JPG",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/a6195403ac3d280dc9cf7cb730f94cc64a8660ae53a5f67181e644752a5caeae/6b269d25/X1l9ek4XNxYzXSLJdvqEzqC8LSQqh8Tb7akOFI_gWZFW6kdvrxYl691qSvNlU_1vtRWvRKtsnmw5G29NUiwsmw%3D%3D?uid=0&filename=1-BSN_5561.JPG&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=4877348&hid=ef58ab5add2335252d1c32bb4f1264ad&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=70f20dc44bd9bb61e5496c856d12437f",
+      "extensionLabel": "4,7 МБ"
+    },
+    {
+      "label": "1-BSN_5564.JPG",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/61c3bc0b78851577270ae66cd1783aa3f0634e4b70c8cecb6691236ee5122c8c/6b269d25/X1l9ek4XNxYzXSLJdvqEziimy_2VtqKWs403I5igwUARg46NCp5bt1s2VWSsfN9r2AIleszu9GJmHYQuoIuIXA%3D%3D?uid=0&filename=1-BSN_5564.JPG&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=5271781&hid=f26c1f2a763df904d0922b699bf0890f&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=28737ee5ba3dc92c0e947bb58ebf4bcd",
+      "extensionLabel": "5,0 МБ"
+    },
+    {
+      "label": "1-BSN_5567.JPG",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/ead86eb19727fe1b8b38e682def1d811527a5fd5173b7d01e1a32c3e0536da31/6b269d25/X1l9ek4XNxYzXSLJdvqEzqZ69Bmvo9qw-o12_RzMnuC_4DN9v_ecG2C7SYFv1ml3GR6pKT0UVJBfe54NkQ8Tqw%3D%3D?uid=0&filename=1-BSN_5567.JPG&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=5222413&hid=59200525110b94641339cbfa8d320463&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=f17c74cf661290577e714d0af9959a83",
+      "extensionLabel": "5,0 МБ"
+    },
+    {
+      "label": "1-BSN_5571.JPG",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/458448775f849b299ee214ff9650e9087b79603f1a3b48a6977b008c99bbab36/6b269d25/X1l9ek4XNxYzXSLJdvqEzuz_c8STX23dx3XpH0tyKUqWlZfj5h5W_Lc8Yxtyln3PRKjk5G4aTWnm3Ske5_7dkQ%3D%3D?uid=0&filename=1-BSN_5571.JPG&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=5545489&hid=7867c49fa7f9f529a215d0e2ed17c7b9&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=e2c746d55960ce707fea78998f9b34bf",
+      "extensionLabel": "5,3 МБ"
+    },
+    {
+      "label": "10-15 - копия.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/29200a1e00ee175ad284417d5ef6ef707130a60d96857b072b478b16bd50c55a/6b269d25/X1l9ek4XNxYzXSLJdvqEzj88FZVWboPIbAFceD7NsfU9Nl8jZNAAG90t-N9OIRsPJm9jxdC6YG8y8lSlLmoo3w%3D%3D?uid=0&filename=10-15%20-%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=937723&hid=39e6ce9e0e12505c4f6f118a91b54730&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=5e479b1fdd591d0f008cfa579e2260e5",
+      "extensionLabel": "915,7 КБ"
+    }
+  ]
+}

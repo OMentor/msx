@@ -1,0 +1,22 @@
+{
+  "name": "Выкуп Ксюши",
+  "type": "list",
+  "headline": "Выкуп Ксюши",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-black-soft",
+    "icon": "folder",
+    "progress": -1
+  },
+  "items": [
+    {
+      "label": "Видео",
+      "icon": "folder",
+      "action": "content:https://OMentor.github.io/msx/data/yandex/ef7212b8780b4895.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    }
+  ]
+}

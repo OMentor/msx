@@ -1,0 +1,28 @@
+{
+  "name": "iPhone XR Ксюша",
+  "type": "list",
+  "headline": "iPhone XR Ксюша",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-black-soft",
+    "icon": "folder",
+    "progress": -1
+  },
+  "items": [
+    {
+      "label": "Видео",
+      "icon": "folder",
+      "action": "content:https://OMentor.github.io/msx/data/yandex/0678718ed03cdc1a.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    },
+    {
+      "label": "Фото",
+      "icon": "folder",
+      "action": "content:https://OMentor.github.io/msx/data/yandex/b99a7103e08d568a.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    }
+  ]
+}

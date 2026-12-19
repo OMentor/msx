@@ -1,0 +1,52 @@
+{
+  "name": "Лера и Богдан",
+  "type": "list",
+  "headline": "Лера и Богдан",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-black-soft",
+    "icon": "folder",
+    "progress": -1
+  },
+  "items": [
+    {
+      "label": "2026",
+      "icon": "folder",
+      "action": "content:https://OMentor.github.io/msx/data/yandex/07bff800374cc3cf.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    },
+    {
+      "label": "Видео",
+      "icon": "folder",
+      "action": "content:https://OMentor.github.io/msx/data/yandex/97a5cf0791f330c4.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    },
+    {
+      "label": "Новогодние утренники 2025",
+      "icon": "folder",
+      "action": "content:https://OMentor.github.io/msx/data/yandex/61d4f9c58d71839a.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    },
+    {
+      "label": "Сокол",
+      "icon": "folder",
+      "action": "content:https://OMentor.github.io/msx/data/yandex/b3e8658b4beac33b.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    },
+    {
+      "label": "Утренники март 2026",
+      "icon": "folder",
+      "action": "content:https://OMentor.github.io/msx/data/yandex/2a71983edd5dee79.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    },
+    {
+      "label": "Фото",
+      "icon": "folder",
+      "action": "content:https://OMentor.github.io/msx/data/yandex/16588500ee4f0c68.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    }
+  ]
+}

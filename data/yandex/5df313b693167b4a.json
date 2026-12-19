@@ -1,0 +1,142 @@
+{
+  "name": "Ретуш",
+  "type": "list",
+  "headline": "Ретуш",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-black-soft",
+    "icon": "folder",
+    "progress": -1
+  },
+  "items": [
+    {
+      "label": "версия для просмотра и интернет",
+      "icon": "folder",
+      "action": "content:https://OMentor.github.io/msx/data/yandex/f89c0b92d1f18ec9.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    },
+    {
+      "label": "photo 101015-101.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/32d04776f72ae4d1305273e09f165c6d6487fed42ffb68bf365680f09b7c1560/6b269d2a/X1l9ek4XNxYzXSLJdvqEzgzrrKLHwgsd6nDPk_uW5KzBr9mlfLi7iQ_DlVgcKcR7D1pVaAeMfcOTblpcfcjJ6g%3D%3D?uid=0&filename=photo%20101015-101.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=26452499&hid=7bb12306d291311eaa903d72bdfdf55f&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=12767765424734bc652fdb248b790692",
+      "extensionLabel": "25,2 МБ"
+    },
+    {
+      "label": "photo 101015-103.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/f93bad3dc643ce141461eee130c1e10f8a8c922dbe511df7aaa9f7ddcce1726f/6b269d2a/X1l9ek4XNxYzXSLJdvqEzty5ETYTdB2XunKWxuDG2d3T_HGoUOeh5vaav3SPTJEPAaLfuL2nzLuk4CttsxyqTA%3D%3D?uid=0&filename=photo%20101015-103.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=21564416&hid=d8f20e6fe60478a122a968a505bdcd93&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=3b791ca886890c259cc341f36e408878",
+      "extensionLabel": "20,6 МБ"
+    },
+    {
+      "label": "photo 101015-111.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/0978aee3e28737faccba28dc1d23d8148c795a8d82c28614934959d5babf8aa8/6b269d2a/X1l9ek4XNxYzXSLJdvqEzjC6AYROjZM2B1H3rrEb50Mi-zhJd_LGNQbyOMBzSzsVFhhMV-e02oSJayyk83lUgQ%3D%3D?uid=0&filename=photo%20101015-111.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=21631109&hid=fa82d758adb177d6402e96a13b049b9e&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=d3cda75570bb78a687411b2e16d73129",
+      "extensionLabel": "20,6 МБ"
+    },
+    {
+      "label": "photo 101015-113.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/b72e0cbc0c3b767451fbeaf40d5693f4fb0ef252e6b4929d3b19687d4a115c91/6b269d2a/X1l9ek4XNxYzXSLJdvqEzucvRBLwFaf6W5FG6kgjUFH036Vu12UjAyRhk7_R7-Pp0A0nrE52qevEIff9LKrhIw%3D%3D?uid=0&filename=photo%20101015-113.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=34170788&hid=4e4fb6b1b19b3950b8967d8635f43c31&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=5ecead2003799d5423d1d938f3beb395",
+      "extensionLabel": "32,6 МБ"
+    },
+    {
+      "label": "photo 101015-114.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/9105b395f0f23584aa648888d5ffe03c43e0a53043ef96d2b43194f1d8037150/6b269d2a/X1l9ek4XNxYzXSLJdvqEzgwhsFYqRpVWPO7O2NfkeEu1QpPmeLm-UvY5PrwHs6Mz-PDYXln3bg3NsUsHCAPf4g%3D%3D?uid=0&filename=photo%20101015-114.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=24259050&hid=b974ca383dd1e6a39bb5c8efc3910d11&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=19284cbe919d157403de141950d7f4b8",
+      "extensionLabel": "23,1 МБ"
+    },
+    {
+      "label": "photo 101015-120.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/900df1ed131a575b9bfeb83b2e3d0fbe3a16ede51631676d06f4318281f1b249/6b269d2a/X1l9ek4XNxYzXSLJdvqEzq-qKN-DX62m9yr2VLoarF2VBTBQXRqspitjvBedZwsq3OCUXBj7079ZBLKcStCvtw%3D%3D?uid=0&filename=photo%20101015-120.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=24774598&hid=46ea4fcbc5c6993285549821d22c8db5&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=76ed423eb94621677e4bbd5c51dba868",
+      "extensionLabel": "23,6 МБ"
+    },
+    {
+      "label": "photo 101015-130.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/646c07a1635c358041c3ec69d285c5b7dfab05ffdf917d0577bf86b0c671b651/6b269d2a/X1l9ek4XNxYzXSLJdvqEzsar5rCsaDxuodSKJ34GkHKiwSMruAtPGDwmeiGmROYXUDJOTQaHqDxW5hzCp7S33Q%3D%3D?uid=0&filename=photo%20101015-130.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=27545882&hid=960f4148fb3f42c84bfe2b92c7ac2d48&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=e9a14b2a009c1d24e9c4f70f11e73bb3",
+      "extensionLabel": "26,3 МБ"
+    },
+    {
+      "label": "photo 101015-133.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/1eaffa3762e76234c138656783fbe70fe5a6b5790726b1e591d5fe8c057e1097/6b269d2a/X1l9ek4XNxYzXSLJdvqEzmkH-I8enq4OttXtW4DR3QPbsLFNX7iJrqVTPL7lGFzLcKctY1KmL0uB0CWUhlrskw%3D%3D?uid=0&filename=photo%20101015-133.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=29624534&hid=f027b36efd65b5f56c63372ce6a6e9e3&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=09fbc8ad729fb401c53e1ed03b0aceb9",
+      "extensionLabel": "28,3 МБ"
+    },
+    {
+      "label": "photo 101015-140.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/fbb2f07483a5ffcc4d160e16fe3c1b2ebb2c1851d3dfb1139559f913a317a92b/6b269d2a/X1l9ek4XNxYzXSLJdvqEzraCGaf9QBb-Q-haUVfE4vgZCrWkI5wKayxGDKJ8m5Zb5VTrUUAX7woOoLm8K8ru3g%3D%3D?uid=0&filename=photo%20101015-140.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=23275160&hid=7694c3fa8783e2ef3b66e2bd770efad1&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=75d4f0bc1c6c1004f9718d14a7b9165c",
+      "extensionLabel": "22,2 МБ"
+    },
+    {
+      "label": "photo 101015-152.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/3561de05f76b055ff4534d626497e4d2f6026a63c6aec6f34d2347fc8a4f96bf/6b269d2a/X1l9ek4XNxYzXSLJdvqEzuRwX5aPqpRwSUNLB3H03O4p0cVK67Fz4Kkh7ApDdew2G0xfeNRyjqexbjRSwoURIg%3D%3D?uid=0&filename=photo%20101015-152.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=24933871&hid=a5450ea521aecbd55536e6a7d4b0efa9&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=45a3f34827f114c551a7ff90bf2c3cee",
+      "extensionLabel": "23,8 МБ"
+    },
+    {
+      "label": "photo 101015-155.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/42c6c774446755273bad2fdf5c4059a73d88f3649e62fe2f23ee373e54a721a4/6b269d2a/X1l9ek4XNxYzXSLJdvqEznescduadZpobxorWS4khCQhZVYZYHOYkXb9I2QqbvYSkLiM0j7U6ZyuDcg53se7Mg%3D%3D?uid=0&filename=photo%20101015-155.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=27692587&hid=6b806630d9c91e9ffa4e15b8c644f2f8&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=da8447f8bd21941b81943bdb40dacfb5",
+      "extensionLabel": "26,4 МБ"
+    },
+    {
+      "label": "photo 101015-162.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/68fd716fe3a31092515faa0f1c3c3c57297b58b36578862ef0c2c75a0d78ed2d/6b269d2a/X1l9ek4XNxYzXSLJdvqEzvW5l_6jA05QqieqFuzL087L7WFUv2EPaQMbOS_b---H9a8yaDW5nhW0U-DVyanP4g%3D%3D?uid=0&filename=photo%20101015-162.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=23058011&hid=a983bd10b056dbcb93bd34ee9b05485a&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=f1a19e9c3f43a10b835f174ed079584b",
+      "extensionLabel": "22,0 МБ"
+    },
+    {
+      "label": "photo 101015-174.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/01e4d4789fec31bf83ad96933c909fce1dcfdc922553df24081a030c76d475c7/6b269d2a/X1l9ek4XNxYzXSLJdvqEzgZ6E7BF8BB0RmkIPdPKjiCiybV50MWql4RUVtYvrjD1VMZ36Q4Du0MUu0Vnr-FWwA%3D%3D?uid=0&filename=photo%20101015-174.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=24801004&hid=72c2a81631c2a5feee8f807c4584cf08&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=461aec0d05f26661f0bfc33e2e28dca7",
+      "extensionLabel": "23,7 МБ"
+    },
+    {
+      "label": "photo 101015-175.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/a49beba4eb1c5e177ef71aff6b6353bd37e1da35bac678479373e6aaef6c13f8/6b269d2a/X1l9ek4XNxYzXSLJdvqEztK_TLbhs27ShAc4ysoQofEW4UCtjbNiFQS3OQCvGnC-QoL6jtISTtUigfeRIFPSNg%3D%3D?uid=0&filename=photo%20101015-175.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=22830325&hid=c2589c3731283748373ad4ad7a026d3d&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=344f99bd3f650e0bf6ba2d14e5da9d14",
+      "extensionLabel": "21,8 МБ"
+    },
+    {
+      "label": "photo 101015-179.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/2f85a6559348e8c4242895a3b7e2399b1003bacc617a62e03d9ac7fcdfc2d387/6b269d2a/X1l9ek4XNxYzXSLJdvqEzisdfPG0YPHNgA89niPdDmFDK8klO8y7O7vUj5Iz83kWGr6-IuS0q_QF7Z9VAymjtQ%3D%3D?uid=0&filename=photo%20101015-179.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=20739602&hid=9760d5cc85ee22a6a1c5f105c6024b67&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=82dbfae17fbecfd18f7136abf67e8ec1",
+      "extensionLabel": "19,8 МБ"
+    },
+    {
+      "label": "photo 101015-185.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/9e447685dd30de018065e8716636739b2ef1f678d1eb7b941be1778f2c130e73/6b269d2a/X1l9ek4XNxYzXSLJdvqEzqQkl-QnF84ZS6wo0FIx32aNEqXucSZaYJAEt4R7unbtNCED4TQCLu1och4_RCoHVA%3D%3D?uid=0&filename=photo%20101015-185.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=22797213&hid=061ec599f18815a837f267bab4dce0d8&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=1d8e71f32f61f279409b232a555e8e49",
+      "extensionLabel": "21,7 МБ"
+    },
+    {
+      "label": "photo 101015-187.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/82d0bdfd2691ec48e186fffe483048ff068eff4d1457274ec1cf38d8a5ddcfea/6b269d2a/X1l9ek4XNxYzXSLJdvqEzuluqmxrrqHCYuMh1xvSQiH_QE5kIfXW0u0lsbWg2RYfygGMXjfYVxhSqewW8BJVww%3D%3D?uid=0&filename=photo%20101015-187.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=21354482&hid=a05e71cd54fefeb218dab08b5f404e2e&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=389bbb19493b548248487ef07d8a57d7",
+      "extensionLabel": "20,4 МБ"
+    },
+    {
+      "label": "photo 101015-297.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/684c01e6cd584331f4f8dcb7b3c0328921a7a94db47a3d0800eefb10918e9a10/6b269d2a/X1l9ek4XNxYzXSLJdvqEzomYdTyzylR2lGN_Noi4ngIcgpONF8wL1uKfvY0Um4ioiLhf7_rUysTXw_vJv4WANw%3D%3D?uid=0&filename=photo%20101015-297.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=23965281&hid=7e12fb76dc1de88fce691c62f75581b6&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=80981005f5a430b8d8363a4e1a707674",
+      "extensionLabel": "22,9 МБ"
+    },
+    {
+      "label": "photo 101015-95.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/f88a7c99d37f9509edabecdf0cfb8ed2f8d32725dc465fa580b5f44021fff5ca/6b269d2a/X1l9ek4XNxYzXSLJdvqEzu6DIqhBseVJnr9VeKkeYlYg4n3Ec87Fd4pQvldBj9Nt9f1_4w_A83vKeyuDcp6p8g%3D%3D?uid=0&filename=photo%20101015-95.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=29097760&hid=99b594080c8577db038c7d3b2033062b&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=efc962df44c4a027e4f03de570ebb869",
+      "extensionLabel": "27,7 МБ"
+    },
+    {
+      "label": "photo 101015-96.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/cb4c7a5030bd66595f5a5d483ec02d8fb300380485fc5f27fb986a0a85f6c91b/6b269d2a/X1l9ek4XNxYzXSLJdvqEzoCTO3MEZuzlIkWcYjiLLVWYdztxEtWKt1RcztOptBz3WPmGHkWOHAZIl-Ij_6rjbg%3D%3D?uid=0&filename=photo%20101015-96.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=20918962&hid=7ec3cb7efabe0254c50ecd3ed5c6466d&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=905f53c8a16f9a0a1b03baf960c2a984",
+      "extensionLabel": "19,9 МБ"
+    }
+  ]
+}

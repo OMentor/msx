@@ -1,0 +1,22 @@
+{
+  "name": "июнь 2022",
+  "type": "list",
+  "headline": "июнь 2022",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-black-soft",
+    "icon": "folder",
+    "progress": -1
+  },
+  "items": [
+    {
+      "label": "IMG_20220528_083109.jpg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/ccd6de696e02797bf21417a057616b608f10a7479f9e21c89490f964cdacd094/6b269d21/X1l9ek4XNxYzXSLJdvqEzsXdhVFzxLkqbOHW-5i_un3y_IEz62QYfCKSUpMWGdwdvd6xOtJakywwfTKYWs226w%3D%3D?uid=0&filename=IMG_20220528_083109.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=3352700&hid=f24f1ea1710ec9b08d95a70e30b31d1e&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=d93e9aed331b81fd0094a8f31b138c07",
+      "extensionLabel": "3,2 МБ"
+    }
+  ]
+}

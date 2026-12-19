@@ -1,0 +1,34 @@
+{
+  "name": "Свадьба В+К",
+  "type": "list",
+  "headline": "Свадьба В+К",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-black-soft",
+    "icon": "folder",
+    "progress": -1
+  },
+  "items": [
+    {
+      "label": "Из Загса",
+      "icon": "folder",
+      "action": "content:https://OMentor.github.io/msx/data/yandex/3408d7d1a1d7e0bc.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    },
+    {
+      "label": "с телефонов",
+      "icon": "folder",
+      "action": "content:https://OMentor.github.io/msx/data/yandex/536c52908b848b95.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    },
+    {
+      "label": "фото",
+      "icon": "folder",
+      "action": "content:https://OMentor.github.io/msx/data/yandex/654df7bbf96f3573.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    }
+  ]
+}

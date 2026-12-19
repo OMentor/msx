@@ -1,0 +1,52 @@
+{
+  "name": "Осенний праздник ",
+  "type": "list",
+  "headline": "Осенний праздник ",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-black-soft",
+    "icon": "folder",
+    "progress": -1
+  },
+  "items": [
+    {
+      "label": "IMG_6905.mov",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/cf66a027f24279a57706826dfe455bc2d1ea91d9e7679b104e71a544b58cd8fc/6b269d1a/uLaQpEDUdxTvwyeOh8Nv3-pp9M-vThgpcRWJCqLEZK4m45VYaPfHtyO6OU0Kd6bXGnOtXk8cGvS7xdQesFWl2A%3D%3D?uid=0&filename=IMG_6905.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=177565586&hid=40288f36c2ec0ccd35132f3363bd2483&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=fee43efa76e4bb56cb5d32958d4ca773",
+      "extensionLabel": "169,3 МБ"
+    },
+    {
+      "label": "IMG_6906.jpeg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/92796cbadecae7d4cfefe9cc22c7e97e5561250b075109265cb4830b053626c9/6b269d1a/uLaQpEDUdxTvwyeOh8Nv37lJ4M1OqWYT7D1oY8UglIASvMzpxbqgjW3TBRnh5BlN50GfcU061PUVkuSJz02G2Q%3D%3D?uid=0&filename=IMG_6906.jpeg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=4011750&hid=86fb268388c4a609041f23965e822a03&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=c20d8d143d09f816af187bd551bf7a2b",
+      "extensionLabel": "3,8 МБ"
+    },
+    {
+      "label": "IMG_6908.mov",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/99184c7619f620a87c0d796ea3d698758e77686054a0894bf76f7b6e2c0a50af/6b269d1a/uLaQpEDUdxTvwyeOh8Nv33_0XRmGrGuenw5LzP6zL6nV06fEroYvRe6g_l80wbhv94YhESZKl1N3UhS0-5dp6A%3D%3D?uid=0&filename=IMG_6908.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=495521886&hid=39a50bd5fdd3af4494f661b2eac38429&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=0a4aaf226e07e0de9766cf339085692f",
+      "extensionLabel": "472,6 МБ"
+    },
+    {
+      "label": "IMG_6909.mov",
+      "icon": "movie",
+      "action": "video:https://downloader.disk.yandex.ru/disk/2a21fc0bd5fa769c3580d42b91381f9112b96dd97640e24cd6fcb298d6ab6683/6b269d1a/uLaQpEDUdxTvwyeOh8Nv3yrK3PKrVyDzbp6WagimYQ0dC4-NljuHG5R42wIWn21ZKwI0VIu99J7Wtjp-nP92fQ%3D%3D?uid=0&filename=IMG_6909.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=261001119&hid=6397b652c786a62746a45cce1f0862f8&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=826fef277f7e084a4326e3b50fca330b",
+      "extensionLabel": "248,9 МБ"
+    },
+    {
+      "label": "IMG_6911.jpeg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/e741e80d918f458581c5da28cb5bd7706bf8755f8dce60f713b69f0a9e6a129d/6b269d1a/uLaQpEDUdxTvwyeOh8Nv37vgdLLVBYpbicinujjNWI9oGVLvKlisYQ3jKOdnB3x8nIvdJ2_67-q8Nh7FcJov8Q%3D%3D?uid=0&filename=IMG_6911.jpeg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=4214234&hid=d40634dcf5f6e4b0f4dd05a51fa28c5e&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=71165608020fc3f7b293c83b6b7558a9",
+      "extensionLabel": "4,0 МБ"
+    },
+    {
+      "label": "IMG_6914.jpeg",
+      "icon": "image",
+      "action": "image:https://downloader.disk.yandex.ru/disk/98a3c18baeb2d700d3d17eeffe19fcf90af165bbd1c61cdfe1dadbdfdfbf92f9/6b269d1a/uLaQpEDUdxTvwyeOh8Nv3_9ga55Lpfmcid4B0j1ZI84eQQKjx5F5ymq9CSDnaUMAy7wVwYwwqqsTn06MTnVVNg%3D%3D?uid=0&filename=IMG_6914.jpeg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=4701041&hid=08a890c952ca80285c7227d865af22e7&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=11804c15c8594132fb147cafde15aa07",
+      "extensionLabel": "4,5 МБ"
+    }
+  ]
+}

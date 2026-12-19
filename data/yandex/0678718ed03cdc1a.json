@@ -1,0 +1,22 @@
+{
+  "name": "Видео",
+  "type": "list",
+  "headline": "Видео",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-black-soft",
+    "icon": "folder",
+    "progress": -1
+  },
+  "items": [
+    {
+      "type": "default",
+      "label": "Пусто",
+      "icon": "info",
+      "action": "info:Папка пуста"
+    }
+  ]
+}
