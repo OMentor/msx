@@ -116,7 +116,20 @@ function num(v, def) {
     var n = parseFloat(v);
     return isNaN(n) ? def : n;
 }
-function saveProgress(info, state) {
+/* MSX can deliver video data in several shapes:
+   - events:       data.info / data.data
+   - commit:       data.data.action (settings)
+   - execute:video:request:interaction: data.video.info / data.video.data
+   - request call: handleRequest(id, data, callback) with the same video bundle */
+function pickInfo(d) {
+    d = d || {};
+    return (d.video && d.video.info) || d.info || (d.data && d.data.info) || null;
+}
+function pickState(d) {
+    d = d || {};
+    return (d.video && d.video.data) || d.data || (d.state || null);
+}
+function saveProgress(info, state, forceWatched) {
     if (!info || !info.url) return;
     var url = realUrl(info.url);
     if (!url || url.indexOf(".m3u8") >= 0 || url.indexOf("yandex") >= 0) return;
@@ -126,7 +139,7 @@ function saveProgress(info, state) {
     if (!dur && old) dur = num(old.duration, 0);
     if (dur <= 0) return; /* live streams / unknown length are not tracked */
     var ratio = dur > 0 ? pos / dur : 0;
-    var watched = (old && old.watched === true) || ratio >= 0.9 || (state && state.ended === true) || pos >= dur - 5;
+    var watched = forceWatched === true || (old && old.watched === true) || ratio >= 0.9 || (state && state.ended === true) || pos >= dur - 5;
     var rec = {
         url: url,
         label: info.label || (old && old.label) || url.split("/").pop(),
@@ -324,10 +337,10 @@ function CompanionHandler() {
     this.handleEvent = function (data) {
         var d = data || {}, ev = d.event;
         if (ev === "video:load") {
-            currentInfo = d.info || null;
-            if (d.data) saveProgress(currentInfo, d.data);
+            currentInfo = pickInfo(d);
+            if (pickState(d)) saveProgress(currentInfo, pickState(d));
         } else if (ev === "video:play" || ev === "video:pause" || ev === "video:stop" || ev === "video:seek") {
-            if (d.data) saveProgress(currentInfo || d.info || null, d.data);
+            if (pickState(d)) saveProgress(currentInfo || pickInfo(d), pickState(d));
         } else if (ev === "app:resume") {
             if (getAuto()) {
                 pageCache = {};
@@ -340,6 +353,11 @@ function CompanionHandler() {
         var d = data || {};
         var payload = d.data || {};
         var action = payload.action || d.action || d.message || "";
+        if (action === "markwatched" || action === "progress") {
+            var ai = pickInfo(d), as = pickState(d) || {};
+            if (ai && ai.url) { saveProgress(ai, as, action === "markwatched"); currentInfo = ai; }
+            return;
+        }
         if (typeof action === "string") {
             if (action === "theme:dark" || action === "theme:light") {
                 sset(THEME_KEY, action.substr(6));
@@ -371,11 +389,10 @@ function CompanionHandler() {
             }
         }
         /* Progress reports sent by trigger actions (execute:video:request:interaction:...). */
-        var info = d.info || payload.info || (payload.data && payload.data.info);
-        var state = (payload.data && payload.data.data) || d.state || payload.state || null;
+        var info = pickInfo(d), state = pickState(d);
         if (info && info.url) {
             saveProgress(info, state || {});
-            if (d.info && d.info.url) currentInfo = d.info;
+            currentInfo = info;
         }
     };
 
@@ -383,7 +400,15 @@ function CompanionHandler() {
         if (dataId === "settings") { callback(buildSettings()); return; }
         if (dataId === "continue") { callback(buildContinue()); return; }
         if (dataId === "watched") { callback(buildWatched()); return; }
-        if (dataId === "markwatched" || dataId === "progress") { callback({}); return; }
+        if (dataId === "markwatched" || dataId === "progress") {
+            var pinfo = pickInfo(data), pstate = pickState(data) || {};
+            if (pinfo && pinfo.url) {
+                saveProgress(pinfo, pstate, dataId === "markwatched");
+                currentInfo = pinfo;
+            }
+            callback({});
+            return;
+        }
         if (dataId === "refresh") {
             pageCache = {};
             try { TVXInteractionPlugin.executeAction("reload:content"); } catch (e) { /* ignore */ }
