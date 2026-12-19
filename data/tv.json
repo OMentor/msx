@@ -7,7 +7,9 @@
   "template": {
     "type": "control",
     "layout": "0,0,12,1",
-    "color": "msx-black-soft",
+    "color": "msx-glass",
+    "icon": "live-tv",
+    "imageFiller": "height-left",
     "progress": -1
   },
   "items": [
@@ -16,35 +18,49 @@
       "icon": "newspaper",
       "action": "content:https://OMentor.github.io/msx/data/tv/news.json",
       "extensionIcon": "msx-white-soft:chevron-right",
-      "extensionLabel": "4"
+      "extensionLabel": "6"
     },
     {
       "label": "Музыкальные",
       "icon": "music-note",
       "action": "content:https://OMentor.github.io/msx/data/tv/music.json",
       "extensionIcon": "msx-white-soft:chevron-right",
-      "extensionLabel": "2"
+      "extensionLabel": "10"
     },
     {
-      "label": "Мультфильмы",
+      "label": "Мультфильмы и дети",
       "icon": "child-care",
       "action": "content:https://OMentor.github.io/msx/data/tv/kids.json",
       "extensionIcon": "msx-white-soft:chevron-right",
-      "extensionLabel": "1"
+      "extensionLabel": "5"
+    },
+    {
+      "label": "Кино и сериалы",
+      "icon": "movie",
+      "action": "content:https://OMentor.github.io/msx/data/tv/movies.json",
+      "extensionIcon": "msx-white-soft:chevron-right",
+      "extensionLabel": "10"
     },
     {
       "label": "Развлекательные",
-      "icon": "movie-filter",
+      "icon": "sentiment-satisfied",
       "action": "content:https://OMentor.github.io/msx/data/tv/ent.json",
       "extensionIcon": "msx-white-soft:chevron-right",
-      "extensionLabel": "2"
+      "extensionLabel": "7"
     },
     {
       "label": "Познавательные",
       "icon": "school",
       "action": "content:https://OMentor.github.io/msx/data/tv/know.json",
       "extensionIcon": "msx-white-soft:chevron-right",
-      "extensionLabel": "1"
+      "extensionLabel": "7"
+    },
+    {
+      "label": "Спорт",
+      "icon": "sports-soccer",
+      "action": "content:https://OMentor.github.io/msx/data/tv/sport.json",
+      "extensionIcon": "msx-white-soft:chevron-right",
+      "extensionLabel": "10"
     }
   ]
 }

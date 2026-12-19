@@ -7,21 +7,46 @@
   "template": {
     "type": "control",
     "layout": "0,0,12,1",
-    "color": "msx-black-soft",
+    "color": "msx-glass",
+    "icon": "live-tv",
+    "imageFiller": "height-left",
     "progress": -1
   },
   "items": [
     {
-      "label": "Пятница",
-      "icon": "movie-filter",
-      "action": "video:https://vod.tuva.ru/friday/index.m3u8",
-      "extensionLabel": "HLS"
+      "label": "Пятница! (576p)",
+      "icon": "live-tv",
+      "action": "video:https://vod.tuva.ru/friday/index.m3u8"
     },
     {
-      "label": "Кино ТВ",
-      "icon": "movie-filter",
-      "action": "video:https://vod.tuva.ru/kinotv/index.m3u8",
-      "extensionLabel": "HLS"
+      "label": "2x2 (576i)",
+      "icon": "live-tv",
+      "action": "video:https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https"
+    },
+    {
+      "label": "Che! (576p)",
+      "icon": "live-tv",
+      "action": "video:http://flussonic.linkintel.ru/che/index.m3u8"
+    },
+    {
+      "label": "ANTENNA Action Comedy",
+      "icon": "live-tv",
+      "action": "video:https://live.antenna-tv.com/komedii-boeviki/index.m3u8"
+    },
+    {
+      "label": "ANTENNA Comedy",
+      "icon": "live-tv",
+      "action": "video:https://live.antenna-tv.com/komedii/index.m3u8"
+    },
+    {
+      "label": "ANTENNA Horror Comedy",
+      "icon": "live-tv",
+      "action": "video:https://live.antenna-tv.com/komedii-uzhasov/index.m3u8"
+    },
+    {
+      "label": "Твое ТВ Юмор (1080p)",
+      "icon": "live-tv",
+      "action": "video:http://tvoetv.space:8080/tvoetv_humor/index.m3u8"
     }
   ]
 }

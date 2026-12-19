@@ -7,21 +7,61 @@
   "template": {
     "type": "control",
     "layout": "0,0,12,1",
-    "color": "msx-black-soft",
+    "color": "msx-glass",
+    "icon": "live-tv",
+    "imageFiller": "height-left",
     "progress": -1
   },
   "items": [
     {
-      "label": "МузСоюз",
-      "icon": "music-note",
-      "action": "video:https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8",
-      "extensionLabel": "HLS"
+      "label": "Muzhskoy HD (1080p)",
+      "icon": "live-tv",
+      "action": "video:https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8"
     },
     {
-      "label": "RU.TV Kids",
-      "icon": "music-note",
-      "action": "video:https://rutvkids.ru/live/efir/index.m3u8",
-      "extensionLabel": "HLS"
+      "label": "BRIDGE Classic (576p)",
+      "icon": "live-tv",
+      "action": "video:https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv"
+    },
+    {
+      "label": "BRIDGE Rock (576p)",
+      "icon": "live-tv",
+      "action": "video:http://178.134.1.158:8081/BRIDGEROCK/index.m3u8"
+    },
+    {
+      "label": "RU.TV Kids (720p)",
+      "icon": "live-tv",
+      "action": "video:https://rutvkids.ru/live/efir/index.m3u8"
+    },
+    {
+      "label": "Russia-1 HD (1080p)",
+      "icon": "live-tv",
+      "action": "video:https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8"
+    },
+    {
+      "label": "Europa Plus TV (576p)",
+      "icon": "live-tv",
+      "action": "video:https://fs.uplink.kz/europa_plus/mono.m3u8?token=onlinetv"
+    },
+    {
+      "label": "Радио Шансон (720p)",
+      "icon": "live-tv",
+      "action": "video:http://chanson-video.hostingradio.ru:8080/hls/chansonabr/live.m3u8"
+    },
+    {
+      "label": "SONGTV Russia",
+      "icon": "live-tv",
+      "action": "video:https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8"
+    },
+    {
+      "label": "Муз союз (576p)",
+      "icon": "live-tv",
+      "action": "video:https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8"
+    },
+    {
+      "label": "1HD Music Television (1080p)",
+      "icon": "live-tv",
+      "action": "video:http://176.118.197.101/1HD/index.m3u8"
     }
   ]
 }

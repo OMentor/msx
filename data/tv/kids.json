@@ -1,21 +1,42 @@
 {
-  "name": "Мультфильмы",
+  "name": "Мультфильмы и дети",
   "type": "list",
-  "headline": "Мультфильмы",
+  "headline": "Мультфильмы и дети",
   "cache": false,
   "restore": true,
   "template": {
     "type": "control",
     "layout": "0,0,12,1",
-    "color": "msx-black-soft",
+    "color": "msx-glass",
+    "icon": "live-tv",
+    "imageFiller": "height-left",
     "progress": -1
   },
   "items": [
     {
       "label": "ANTENNA Cartoons",
-      "icon": "child-care",
-      "action": "video:https://live.antenna-tv.com/multfilmy/index.m3u8",
-      "extensionLabel": "HLS"
+      "icon": "live-tv",
+      "action": "video:https://live.antenna-tv.com/multfilmy/index.m3u8"
+    },
+    {
+      "label": "ANTENNA Anime",
+      "icon": "live-tv",
+      "action": "video:https://live.antenna-tv.com/anime/index.m3u8"
+    },
+    {
+      "label": "Baby Time (576p)",
+      "icon": "live-tv",
+      "action": "video:https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv"
+    },
+    {
+      "label": "ANTENNA Kids",
+      "icon": "live-tv",
+      "action": "video:https://live.antenna-tv.com/detskoe/index.m3u8"
+    },
+    {
+      "label": "Cartoon Classics",
+      "icon": "live-tv",
+      "action": "video:http://88.218.242.237:8001/Cartoon_Classics"
     }
   ]
 }

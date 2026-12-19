@@ -1,0 +1,67 @@
+{
+  "name": "Спорт",
+  "type": "list",
+  "headline": "Спорт",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-glass",
+    "icon": "live-tv",
+    "imageFiller": "height-left",
+    "progress": -1
+  },
+  "items": [
+    {
+      "label": "Match! Planeta (576p)",
+      "icon": "live-tv",
+      "action": "video:https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv"
+    },
+    {
+      "label": "KHL (576p)",
+      "icon": "live-tv",
+      "action": "video:https://fs.uplink.kz/telekanal_khl/mono.m3u8?token=onlinetv"
+    },
+    {
+      "label": "Extreme Sports Channel (576p)",
+      "icon": "live-tv",
+      "action": "video:https://fs.uplink.kz/extreme_sports/mono.m3u8?token=onlinetv"
+    },
+    {
+      "label": "viju+ Sport (576p)",
+      "icon": "live-tv",
+      "action": "video:https://fs.uplink.kz/viju_sport/mono.m3u8?token=onlinetv"
+    },
+    {
+      "label": "Sportivnyy (1080p)",
+      "icon": "live-tv",
+      "action": "video:https://live-3.otcnet.ru/sportivny/index.m3u8"
+    },
+    {
+      "label": "Астрахань.Ru Sport (720p)",
+      "icon": "live-tv",
+      "action": "video:https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8"
+    },
+    {
+      "label": "Match! Ultra (576p)",
+      "icon": "live-tv",
+      "action": "video:https://fs.uplink.kz/match/mono.m3u8?token=onlinetv"
+    },
+    {
+      "label": "Extreme Sports Channel (576p)",
+      "icon": "live-tv",
+      "action": "video:http://46.32.176.50/extremesport/index.m3u8"
+    },
+    {
+      "label": "Match! Premier (576p)",
+      "icon": "live-tv",
+      "action": "video:http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8"
+    },
+    {
+      "label": "Match! Strana (576p)",
+      "icon": "live-tv",
+      "action": "video:http://ukr.ukrainske.tv/134/keytvainua/video.m3u8"
+    }
+  ]
+}

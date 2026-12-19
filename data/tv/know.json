@@ -7,15 +7,46 @@
   "template": {
     "type": "control",
     "layout": "0,0,12,1",
-    "color": "msx-black-soft",
+    "color": "msx-glass",
+    "icon": "live-tv",
+    "imageFiller": "height-left",
     "progress": -1
   },
   "items": [
     {
-      "label": "Наука",
-      "icon": "school",
-      "action": "video:https://vod.tuva.ru/nauka2/index.m3u8",
-      "extensionLabel": "HLS"
+      "label": "Наука (576p)",
+      "icon": "live-tv",
+      "action": "video:https://vod.tuva.ru/nauka2/index.m3u8"
+    },
+    {
+      "label": "Открытый мир. Здоровье (576p)",
+      "icon": "live-tv",
+      "action": "video:https://v4.proofix.ru/0mir/index.m3u8"
+    },
+    {
+      "label": "viju Explore (576p)",
+      "icon": "live-tv",
+      "action": "video:https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv"
+    },
+    {
+      "label": "viju Nature (576p)",
+      "icon": "live-tv",
+      "action": "video:https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv"
+    },
+    {
+      "label": "viju History (576p)",
+      "icon": "live-tv",
+      "action": "video:https://fs.uplink.kz/viju_history/mono.m3u8?token=onlinetv"
+    },
+    {
+      "label": "Travel+Adventure HD (1080p)",
+      "icon": "live-tv",
+      "action": "video:http://77.232.131.211/TravelAdventureHD/index.m3u8"
+    },
+    {
+      "label": "viju History (576p)",
+      "icon": "live-tv",
+      "action": "video:http://178.124.179.122:8080/HistoryHD/index.m3u8"
     }
   ]
 }

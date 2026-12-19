@@ -14,14 +14,19 @@
       "data": "https://OMentor.github.io/msx/data/series.json"
     },
     {
-      "icon": "cloud",
-      "label": "Яндекс.Диск",
-      "data": "https://OMentor.github.io/msx/data/yandex.json"
-    },
-    {
       "icon": "live-tv",
       "label": "ТВ",
       "data": "https://OMentor.github.io/msx/data/tv.json"
+    },
+    {
+      "icon": "cloud",
+      "label": "Яндекс",
+      "data": "https://OMentor.github.io/msx/data/yandex.json"
+    },
+    {
+      "icon": "settings",
+      "label": "Настройки",
+      "data": "https://OMentor.github.io/msx/data/settings.json"
     }
   ]
 }

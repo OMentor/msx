@@ -7,33 +7,41 @@
   "template": {
     "type": "control",
     "layout": "0,0,12,1",
-    "color": "msx-black-soft",
+    "color": "msx-glass",
+    "icon": "live-tv",
+    "imageFiller": "height-left",
     "progress": -1
   },
   "items": [
     {
-      "label": "360 Новости",
-      "icon": "newspaper",
-      "action": "video:https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8",
-      "extensionLabel": "HLS"
+      "label": "Известия (1080p)",
+      "icon": "live-tv",
+      "action": "video:http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8"
     },
     {
-      "label": "Известия",
-      "icon": "newspaper",
-      "action": "video:https://uiptv.do.am/1ufc/701293058/playlist.m3u8",
-      "extensionLabel": "HLS"
+      "label": "РБК (576p)",
+      "icon": "live-tv",
+      "action": "video:https://uiptv.do.am/1ufc/701293058/playlist.m3u8"
     },
     {
-      "label": "РБК",
-      "icon": "newspaper",
-      "action": "video:https://online-video.rbc.ru/spb/rbctv_spb.m3u8",
-      "extensionLabel": "HLS"
+      "label": "Мир 24 (1080p)",
+      "icon": "live-tv",
+      "action": "video:http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8"
     },
     {
-      "label": "Мир 24",
-      "icon": "newspaper",
-      "action": "video:https://uiptv.do.am/1ufc/000000006/playlist.m3u8",
-      "extensionLabel": "HLS"
+      "label": "Россия 24 (576p)",
+      "icon": "live-tv",
+      "action": "video:https://uiptv.do.am/1ufc/000000006/playlist.m3u8"
+    },
+    {
+      "label": "360° (1080p)",
+      "icon": "live-tv",
+      "action": "video:https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8"
+    },
+    {
+      "label": "360° Новости (1080p)",
+      "icon": "live-tv",
+      "action": "video:https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8"
     }
   ]
 }
