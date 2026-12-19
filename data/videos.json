@@ -7,15 +7,13 @@
   "pages": [
     {
       "headline": "download",
-      "template": {
-        "type": "separate",
-        "layout": "0,0,2,4",
-        "icon": "msx-white-soft:movie",
-        "color": "msx-glass",
-        "truncation": "title"
-      },
       "items": [
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Best.Pancakes.In.The.County.2026.1080p.AMZN-New-Team",
           "titleHeader": "Фильм",
           "titleFooter": "4,6 ГБ",
@@ -23,6 +21,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/172.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Caught Stealing (2025) WEB-DL 2160p HDR DV",
           "titleHeader": "Фильм",
           "titleFooter": "21,9 ГБ",
@@ -30,6 +33,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/180.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Heart.Of.The.Beast.2026.x265.WEB-DL.2160p.HDR-DV",
           "titleHeader": "Фильм",
           "titleFooter": "19,4 ГБ",
@@ -37,6 +45,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/183.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Insidious.Out.of.the.Further.2026.2160p.WEB-DL.DDP5.1.DV.HDR.H.265",
           "titleHeader": "Фильм",
           "titleFooter": "18,9 ГБ",
@@ -44,6 +57,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/184.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Interstellar.2014.BDRip.2160p.SDR.HEVC.5xRus.Eng",
           "titleHeader": "Фильм",
           "titleFooter": "31,9 ГБ",
@@ -51,6 +69,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/185.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "The.Man.With.The.Bag.2026.x265.WEB-DL.2160p.SDR",
           "titleHeader": "Фильм",
           "titleFooter": "12,4 ГБ",
@@ -58,6 +81,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/193.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "The.Odyssey_2026_1080p_[scarfilm]",
           "titleHeader": "Фильм",
           "titleFooter": "18,4 ГБ",
@@ -65,6 +93,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/194.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "The.Wrecking.Crew.2026.WEB-DL.2160p.DD5.1.Atmos.DV.HDR-DVT",
           "titleHeader": "Фильм",
           "titleFooter": "14,2 ГБ",
@@ -72,6 +105,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/195.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Tropic.Thunder.2008.WEB-DL.2160p.DDP5.1.HDR.DoVi.Hybrid.P8.by.DVT",
           "titleHeader": "Фильм",
           "titleFooter": "19,9 ГБ",
@@ -79,6 +117,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/196.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Wicker.2026.x265.WEB-DL.2160p.SDR",
           "titleHeader": "Фильм",
           "titleFooter": "12,1 ГБ",
@@ -86,6 +129,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/197.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Парни.из.женской.общаги.2002.WEB-DL.1080p",
           "titleHeader": "Фильм",
           "titleFooter": "10,9 ГБ",
@@ -93,6 +141,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/203.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Рок-н-рольщик (2008) BDRip 1080p [HEVC] 10bit by Spartanec",
           "titleHeader": "Фильм",
           "titleFooter": "10,0 ГБ",
@@ -103,15 +156,13 @@
     },
     {
       "headline": "Black.Bird.S01.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
-      "template": {
-        "type": "separate",
-        "layout": "0,0,2,4",
-        "icon": "msx-white-soft:movie",
-        "color": "msx-glass",
-        "truncation": "title"
-      },
       "items": [
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Black.Bird.S01E01.Pilot.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
           "titleHeader": "Фильм",
           "titleFooter": "4,7 ГБ",
@@ -119,6 +170,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/174.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Black.Bird.S01E02.We.Are.Coming.Father.Abraham.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
           "titleHeader": "Фильм",
           "titleFooter": "4,8 ГБ",
@@ -126,6 +182,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/175.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Black.Bird.S01E03.Hand.to.Mouth.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
           "titleHeader": "Фильм",
           "titleFooter": "4,7 ГБ",
@@ -133,6 +194,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/176.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Black.Bird.S01E04.WhatsHerName.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
           "titleHeader": "Фильм",
           "titleFooter": "4,8 ГБ",
@@ -140,6 +206,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/177.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Black.Bird.S01E05.The.Place.I.Lie.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
           "titleHeader": "Фильм",
           "titleFooter": "4,4 ГБ",
@@ -147,6 +218,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/178.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Black.Bird.S01E06.You.Promised.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
           "titleHeader": "Фильм",
           "titleFooter": "4,9 ГБ",
@@ -157,15 +233,13 @@
     },
     {
       "headline": "[QA Studio] Ручное тестирование ПО (2022)",
-      "template": {
-        "type": "separate",
-        "layout": "0,0,2,4",
-        "icon": "msx-white-soft:movie",
-        "color": "msx-glass",
-        "truncation": "title"
-      },
       "items": [
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "001 Клиент Серверная архитектура",
           "titleHeader": "Фильм",
           "titleFooter": "548,5 МБ",
@@ -173,6 +247,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/23.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "002. REST, JSON, Devtools",
           "titleHeader": "Фильм",
           "titleFooter": "596,7 МБ",
@@ -180,6 +259,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/24.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "003. Апи и Postman",
           "titleHeader": "Фильм",
           "titleFooter": "561,9 МБ",
@@ -187,6 +271,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/25.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "004  Виды тестирования и техники тест дизайна",
           "titleHeader": "Фильм",
           "titleFooter": "688,5 МБ",
@@ -194,6 +283,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/26.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "005  Багрепорт, тест кейс и ТМС",
           "titleHeader": "Фильм",
           "titleFooter": "460,2 МБ",
@@ -201,6 +295,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/27.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "006  Чек лист и Тест план",
           "titleHeader": "Фильм",
           "titleFooter": "562,2 МБ",
@@ -208,6 +307,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/28.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "007. HTML, CSS, Charles",
           "titleHeader": "Фильм",
           "titleFooter": "693,7 МБ",
@@ -215,6 +319,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/29.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "008. Терминал и Git",
           "titleHeader": "Фильм",
           "titleFooter": "572,8 МБ",
@@ -222,6 +331,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/30.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "009. SQL и Agile",
           "titleHeader": "Фильм",
           "titleFooter": "654,2 МБ",
@@ -229,6 +343,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/31.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "010. CI CD и Жизненный цикл",
           "titleHeader": "Фильм",
           "titleFooter": "610,8 МБ",
@@ -236,6 +355,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/32.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "011. Телеграм бот и мобилки",
           "titleHeader": "Фильм",
           "titleFooter": "714,6 МБ",
@@ -243,6 +367,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/33.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "012. Cypress и Локализация бага",
           "titleHeader": "Фильм",
           "titleFooter": "615,3 МБ",
@@ -250,6 +379,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/34.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "013. Автотесты на Python + Requests",
           "titleHeader": "Фильм",
           "titleFooter": "268,8 МБ",
@@ -257,6 +391,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/35.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "014. Python + Selenium",
           "titleHeader": "Фильм",
           "titleFooter": "426,5 МБ",
@@ -264,6 +403,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/36.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "015. Подготовка к собесам",
           "titleHeader": "Фильм",
           "titleFooter": "627,3 МБ",
@@ -274,15 +418,13 @@
     },
     {
       "headline": "download",
-      "template": {
-        "type": "separate",
-        "layout": "0,0,2,4",
-        "icon": "msx-white-soft:movie",
-        "color": "msx-glass",
-        "truncation": "title"
-      },
       "items": [
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Barashek.Shon.i.Chudische.Lohmatoe.2026.WEB-DL.1080p.ELEKTRI4KA",
           "titleHeader": "Фильм",
           "titleFooter": "3,4 ГБ",
@@ -290,6 +432,23 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/223.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
+          "title": "Barbarian.2022.x265.WEB-DL.2160p.HDR-DV",
+          "titleHeader": "Фильм",
+          "titleFooter": "19,0 ГБ",
+          "playerLabel": "Barbarian.2022.x265.WEB-DL.2160p.HDR-DV",
+          "action": "video:http://192.168.1.1:8200/MediaItems/247.mkv"
+        },
+        {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Best.Pancakes.In.The.County.2026.1080p.AMZN-New-Team",
           "titleHeader": "Фильм",
           "titleFooter": "4,6 ГБ",
@@ -297,6 +456,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/134.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Bitva.motorov.2026.WEB-DL.2160p.SDR",
           "titleHeader": "Фильм",
           "titleFooter": "16,4 ГБ",
@@ -304,6 +468,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/227.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Caught Stealing (2025) WEB-DL 2160p HDR DV",
           "titleHeader": "Фильм",
           "titleFooter": "21,9 ГБ",
@@ -311,6 +480,23 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/142.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
+          "title": "Ditja.tmy.2009_HDRip__[scarabey.org]",
+          "titleHeader": "Фильм",
+          "titleFooter": "1,5 ГБ",
+          "playerLabel": "Ditja.tmy.2009_HDRip__[scarabey.org]",
+          "action": "video:http://192.168.1.1:8200/MediaItems/246.avi"
+        },
+        {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Heart.Of.The.Beast.2026.x265.WEB-DL.2160p.HDR-DV",
           "titleHeader": "Фильм",
           "titleFooter": "19,4 ГБ",
@@ -318,6 +504,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/145.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "How.to.Rob.a.Bank.2026.1080p.AMZN-New-Team",
           "titleHeader": "Фильм",
           "titleFooter": "9,1 ГБ",
@@ -325,6 +516,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/222.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Interstellar.2014.BDRip.2160p.SDR.HEVC.5xRus.Eng",
           "titleHeader": "Фильм",
           "titleFooter": "31,9 ГБ",
@@ -332,6 +528,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/147.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Krasniy.selk.2025.WEB-DL.1080p.ExKinoRay",
           "titleHeader": "Фильм",
           "titleFooter": "5,8 ГБ",
@@ -339,6 +540,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/226.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Leto84BDRip1080p",
           "titleHeader": "Фильм",
           "titleFooter": "11,7 ГБ",
@@ -346,6 +552,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/245.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "No.Other.Choice.2025.1080p.WEB-DL.DDP5.1.H.264",
           "titleHeader": "Фильм",
           "titleFooter": "8,6 ГБ",
@@ -353,6 +564,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/241.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Project.Hail.Mary.2026.x265.WEB-DL.2160p.SDR",
           "titleHeader": "Фильм",
           "titleFooter": "24,2 ГБ",
@@ -360,6 +576,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/221.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Steps.2026.1080p.NF.WEB-DL.H.264-EniaHD",
           "titleHeader": "Фильм",
           "titleFooter": "5,2 ГБ",
@@ -367,6 +588,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/225.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "The.Housemaid.2025.WEB-DL.2160p.SDR.HEVC.2xRus.Eng",
           "titleHeader": "Фильм",
           "titleFooter": "15,6 ГБ",
@@ -374,6 +600,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/232.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "The.Odyssey_2026_1080p_[scarfilm]",
           "titleHeader": "Фильм",
           "titleFooter": "18,4 ГБ",
@@ -381,6 +612,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/156.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "The.Wrecking.Crew.2026.WEB-DL.2160p.DD5.1.Atmos.DV.HDR-DVT",
           "titleHeader": "Фильм",
           "titleFooter": "14,2 ГБ",
@@ -388,6 +624,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/157.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Tropic.Thunder.2008.WEB-DL.2160p.DDP5.1.HDR.DoVi.Hybrid.P8.by.DVT",
           "titleHeader": "Фильм",
           "titleFooter": "19,9 ГБ",
@@ -395,6 +636,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/158.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Wicker.2026.x265.WEB-DL.2160p.SDR",
           "titleHeader": "Фильм",
           "titleFooter": "12,1 ГБ",
@@ -402,6 +648,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/159.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Wildwood.2026.x265.WEB-DL.2160p.HDR-DV",
           "titleHeader": "Фильм",
           "titleFooter": "23,0 ГБ",
@@ -409,6 +660,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/228.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Zhivaya.kniga.2026.WEB-DL.1080p.ExKinoRay",
           "titleHeader": "Фильм",
           "titleFooter": "3,5 ГБ",
@@ -416,6 +672,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/224.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Парни.из.женской.общаги.2002.WEB-DL.1080p",
           "titleHeader": "Фильм",
           "titleFooter": "10,9 ГБ",
@@ -423,6 +684,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/165.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Рок-н-рольщик (2008) BDRip 1080p [HEVC] 10bit by Spartanec",
           "titleHeader": "Фильм",
           "titleFooter": "10,0 ГБ",
@@ -430,6 +696,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/166.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "С широко закрытыми глазами.1999.BDRip.1080p.Rus.Eng",
           "titleHeader": "Фильм",
           "titleFooter": "7,8 ГБ",
@@ -440,15 +711,13 @@
     },
     {
       "headline": "Допы",
-      "template": {
-        "type": "separate",
-        "layout": "0,0,2,4",
-        "icon": "msx-white-soft:movie",
-        "color": "msx-glass",
-        "truncation": "title"
-      },
       "items": [
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "cypress",
           "titleHeader": "Фильм",
           "titleFooter": "471,3 МБ",
@@ -456,6 +725,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/40.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "grpc",
           "titleHeader": "Фильм",
           "titleFooter": "203,9 МБ",
@@ -463,6 +737,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/41.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "NoSQL",
           "titleHeader": "Фильм",
           "titleFooter": "136,8 МБ",
@@ -470,6 +749,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/39.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Автотесты_на_мобилках",
           "titleHeader": "Фильм",
           "titleFooter": "209,2 МБ",
@@ -480,15 +764,13 @@
     },
     {
       "headline": "01 Подготовка к проекту и первый тест",
-      "template": {
-        "type": "separate",
-        "layout": "0,0,2,4",
-        "icon": "msx-white-soft:movie",
-        "color": "msx-glass",
-        "truncation": "title"
-      },
       "items": [
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "001 Введение",
           "titleHeader": "Фильм",
           "titleFooter": "9,0 МБ",
@@ -496,6 +778,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/45.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "002 Обзор проекта Selenium",
           "titleHeader": "Фильм",
           "titleFooter": "21,9 МБ",
@@ -503,6 +790,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/46.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "003 Технологии необходимые для курса",
           "titleHeader": "Фильм",
           "titleFooter": "13,5 МБ",
@@ -510,6 +802,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/47.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "004 Создание проекта и добавление зависимостей",
           "titleHeader": "Фильм",
           "titleFooter": "29,6 МБ",
@@ -517,6 +814,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/48.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "005 Инициализация драйвера и первый тест",
           "titleHeader": "Фильм",
           "titleFooter": "95,8 МБ",
@@ -527,15 +829,13 @@
     },
     {
       "headline": "02 DOM и CSS, XPath локаторы",
-      "template": {
-        "type": "separate",
-        "layout": "0,0,2,4",
-        "icon": "msx-white-soft:movie",
-        "color": "msx-glass",
-        "truncation": "title"
-      },
       "items": [
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "006 DOM. Объектная модель документа",
           "titleHeader": "Фильм",
           "titleFooter": "56,7 МБ",
@@ -543,6 +843,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/51.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "007 Локаторы_ способы поиска элементов",
           "titleHeader": "Фильм",
           "titleFooter": "18,9 МБ",
@@ -550,6 +855,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/52.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "008 CSS селекторы_ тег, класс, идентификатор и атрибут",
           "titleHeader": "Фильм",
           "titleFooter": "93,8 МБ",
@@ -557,6 +867,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/53.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "009 CSS селекторы_ родственные, псевдо-классы",
           "titleHeader": "Фильм",
           "titleFooter": "64,5 МБ",
@@ -564,6 +879,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/54.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "010 Локаторы_ основы XPath",
           "titleHeader": "Фильм",
           "titleFooter": "39,6 МБ",
@@ -571,6 +891,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/55.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "011 XPath_ базовая практика",
           "titleHeader": "Фильм",
           "titleFooter": "142,9 МБ",
@@ -578,6 +903,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/56.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "012 Оси XPath",
           "titleHeader": "Фильм",
           "titleFooter": "59,4 МБ",
@@ -585,6 +915,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/57.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "013 Функции XPath",
           "titleHeader": "Фильм",
           "titleFooter": "92,9 МБ",
@@ -595,15 +930,13 @@
     },
     {
       "headline": "03 Selenium команды, действия и ожидания",
-      "template": {
-        "type": "separate",
-        "layout": "0,0,2,4",
-        "icon": "msx-white-soft:movie",
-        "color": "msx-glass",
-        "truncation": "title"
-      },
       "items": [
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "014 Классификация Selenium команд",
           "titleHeader": "Фильм",
           "titleFooter": "25,6 МБ",
@@ -611,6 +944,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/60.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "015 Основные методы, часть 1",
           "titleHeader": "Фильм",
           "titleFooter": "94,8 МБ",
@@ -618,6 +956,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/61.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "016 Основные методы, часть 2",
           "titleHeader": "Фильм",
           "titleFooter": "118,2 МБ",
@@ -625,6 +968,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/62.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "017 Действия со страницей",
           "titleHeader": "Фильм",
           "titleFooter": "39,8 МБ",
@@ -632,6 +980,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/63.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "018 Действия с Cookie",
           "titleHeader": "Фильм",
           "titleFooter": "117,8 МБ",
@@ -639,6 +992,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/64.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "019 UI элементы и действия с ними",
           "titleHeader": "Фильм",
           "titleFooter": "24,0 МБ",
@@ -646,6 +1004,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/65.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "020 Действия click и submit",
           "titleHeader": "Фильм",
           "titleFooter": "76,0 МБ",
@@ -653,6 +1016,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/66.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "021 Действия sendKeys и clear",
           "titleHeader": "Фильм",
           "titleFooter": "59,2 МБ",
@@ -660,6 +1028,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/67.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "022 Получение свойств элементов",
           "titleHeader": "Фильм",
           "titleFooter": "88,5 МБ",
@@ -667,6 +1040,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/68.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "023 Определение состояний элементов",
           "titleHeader": "Фильм",
           "titleFooter": "48,6 МБ",
@@ -674,6 +1052,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/69.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "024 Действия с окном и логи браузера",
           "titleHeader": "Фильм",
           "titleFooter": "105,9 МБ",
@@ -681,6 +1064,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/70.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "025 Виды ожиданий элементов",
           "titleHeader": "Фильм",
           "titleFooter": "18,1 МБ",
@@ -688,6 +1076,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/71.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "026 Действия с ожиданиями элементов",
           "titleHeader": "Фильм",
           "titleFooter": "73,0 МБ",
@@ -695,6 +1088,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/72.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "027 Ожидание наличия и отсутствия элемента",
           "titleHeader": "Фильм",
           "titleFooter": "84,6 МБ",
@@ -702,6 +1100,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/73.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "028 Ожидание исчезновения элемента",
           "titleHeader": "Фильм",
           "titleFooter": "63,3 МБ",
@@ -709,6 +1112,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/74.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "029 Ожидание видимости элемента",
           "titleHeader": "Фильм",
           "titleFooter": "93,1 МБ",
@@ -716,6 +1124,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/75.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "030 Другие условия ожиданий",
           "titleHeader": "Фильм",
           "titleFooter": "27,4 МБ",
@@ -723,6 +1136,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/76.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "031 Действия с алертами, поп-апами",
           "titleHeader": "Фильм",
           "titleFooter": "101,7 МБ",
@@ -730,6 +1148,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/77.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "032 Действия с фреймами",
           "titleHeader": "Фильм",
           "titleFooter": "141,3 МБ",
@@ -740,15 +1163,13 @@
     },
     {
       "headline": "04 Demo проект на Selenium",
-      "template": {
-        "type": "separate",
-        "layout": "0,0,2,4",
-        "icon": "msx-white-soft:movie",
-        "color": "msx-glass",
-        "truncation": "title"
-      },
       "items": [
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "033 Page Object и Page Factory, часть 1",
           "titleHeader": "Фильм",
           "titleFooter": "26,4 МБ",
@@ -756,6 +1177,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/80.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "034 Page Object и Page Factory, часть 2",
           "titleHeader": "Фильм",
           "titleFooter": "41,5 МБ",
@@ -763,6 +1189,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/81.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "035 Про demo проект",
           "titleHeader": "Фильм",
           "titleFooter": "4,4 МБ",
@@ -770,6 +1201,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/82.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "036 Чеклист и тестовые данные",
           "titleHeader": "Фильм",
           "titleFooter": "5,1 МБ",
@@ -777,6 +1213,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/83.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "037 Структура проекта",
           "titleHeader": "Фильм",
           "titleFooter": "16,0 МБ",
@@ -784,6 +1225,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/84.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "038 38. Обновляем pom.xml файл",
           "titleHeader": "Фильм",
           "titleFooter": "58,2 МБ",
@@ -791,6 +1237,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/85.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "039 Создаем драйвер в CommonActions",
           "titleHeader": "Фильм",
           "titleFooter": "36,3 МБ",
@@ -798,6 +1249,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/86.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "040 Работа с BaseTest и Config",
           "titleHeader": "Фильм",
           "titleFooter": "44,2 МБ",
@@ -805,6 +1261,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/87.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "041 Работа с BasePage",
           "titleHeader": "Фильм",
           "titleFooter": "11,2 МБ",
@@ -812,6 +1273,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/88.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "042 Создаем тест для MobilePayment",
           "titleHeader": "Фильм",
           "titleFooter": "102,0 МБ",
@@ -819,6 +1285,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/89.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "043 Параллельный запуск тестов",
           "titleHeader": "Фильм",
           "titleFooter": "89,8 МБ",
@@ -826,6 +1297,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/90.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "044 Генерация Allure отчета",
           "titleHeader": "Фильм",
           "titleFooter": "23,4 МБ",
@@ -833,6 +1309,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/91.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "045 Дополняем проект тестами",
           "titleHeader": "Фильм",
           "titleFooter": "177,1 МБ",
@@ -840,6 +1321,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/92.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "046 Добавляем скриншоты",
           "titleHeader": "Фильм",
           "titleFooter": "117,6 МБ",
@@ -847,6 +1333,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/93.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "047 Очищаем директории от старых результатов",
           "titleHeader": "Фильм",
           "titleFooter": "70,0 МБ",
@@ -854,6 +1345,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/94.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "048 Заключение_ Добавляем скриншоты в отчет Allure",
           "titleHeader": "Фильм",
           "titleFooter": "33,7 МБ",
@@ -864,15 +1360,13 @@
     },
     {
       "headline": "05 Selenide",
-      "template": {
-        "type": "separate",
-        "layout": "0,0,2,4",
-        "icon": "msx-white-soft:movie",
-        "color": "msx-glass",
-        "truncation": "title"
-      },
       "items": [
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "049 Про Selenide",
           "titleHeader": "Фильм",
           "titleFooter": "40,8 МБ",
@@ -880,6 +1374,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/97.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "050 Первый тест на Selenide",
           "titleHeader": "Фильм",
           "titleFooter": "76,6 МБ",
@@ -887,6 +1386,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/98.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "051 Изменяем BasePage",
           "titleHeader": "Фильм",
           "titleFooter": "20,8 МБ",
@@ -894,6 +1398,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/99.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "052 Изменяем Pages",
           "titleHeader": "Фильм",
           "titleFooter": "86,3 МБ",
@@ -901,6 +1410,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/100.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "053 Изменяем Listener и CommonActions",
           "titleHeader": "Фильм",
           "titleFooter": "51,7 МБ",
@@ -908,6 +1422,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/101.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "054 Завершаем переход на Selenide",
           "titleHeader": "Фильм",
           "titleFooter": "100,4 МБ",
@@ -918,15 +1437,13 @@
     },
     {
       "headline": "1 - Подготовка и установка необходимых приложении",
-      "template": {
-        "type": "separate",
-        "layout": "0,0,2,4",
-        "icon": "msx-white-soft:movie",
-        "color": "msx-glass",
-        "truncation": "title"
-      },
       "items": [
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "1 - Цели курса",
           "titleHeader": "Фильм",
           "titleFooter": "13,0 МБ",
@@ -934,6 +1451,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/105.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "2 - Что такое REST Assured",
           "titleHeader": "Фильм",
           "titleFooter": "26,6 МБ",
@@ -941,6 +1463,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/106.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "3 - Короткии обзор официальнои документации Rest Assured",
           "titleHeader": "Фильм",
           "titleFooter": "37,9 МБ",
@@ -948,6 +1475,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/107.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "4 - Необходимыи софт и технологии в курсе",
           "titleHeader": "Фильм",
           "titleFooter": "27,7 МБ",
@@ -955,6 +1487,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/108.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "5 - Описание тестового проекта курса и получение API Token",
           "titleHeader": "Фильм",
           "titleFooter": "78,2 МБ",
@@ -965,15 +1502,13 @@
     },
     {
       "headline": "2 - Основнои функционал REST Assured и первыи тест",
-      "template": {
-        "type": "separate",
-        "layout": "0,0,2,4",
-        "icon": "msx-white-soft:movie",
-        "color": "msx-glass",
-        "truncation": "title"
-      },
       "items": [
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "10 - Запросы методом GET и query parameters",
           "titleHeader": "Фильм",
           "titleFooter": "42,5 МБ",
@@ -981,6 +1516,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/111.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "11 - Запросы PUT и DELETE",
           "titleHeader": "Фильм",
           "titleFooter": "52,7 МБ",
@@ -988,6 +1528,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/112.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "12 - Запросы POST с JSON и XML body parameters",
           "titleHeader": "Фильм",
           "titleFooter": "63,3 МБ",
@@ -995,6 +1540,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/113.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "13 - Знакомство с RequestSpecification",
           "titleHeader": "Фильм",
           "titleFooter": "74,3 МБ",
@@ -1002,6 +1552,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/114.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "14 - Знакомство с ResponseSpecification",
           "titleHeader": "Фильм",
           "titleFooter": "36,5 МБ",
@@ -1009,6 +1564,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/115.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "15 - Assertions для ответов с Java библиотекои Hamcrest",
           "titleHeader": "Фильм",
           "titleFooter": "92,8 МБ",
@@ -1016,6 +1576,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/116.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "16 - Извлечение body headers cookie и других данных из ответа с помощью extract",
           "titleHeader": "Фильм",
           "titleFooter": "68,3 МБ",
@@ -1023,6 +1588,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/117.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "17 - Валидация ответа с помощью JSON Schema",
           "titleHeader": "Фильм",
           "titleFooter": "112,0 МБ",
@@ -1030,6 +1600,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/118.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "18 - Валидация ответа с помощью JSON Schema",
           "titleHeader": "Фильм",
           "titleFooter": "71,2 МБ",
@@ -1037,6 +1612,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/119.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "19 - Использование Groovy GPath",
           "titleHeader": "Фильм",
           "titleFooter": "85,2 МБ",
@@ -1044,6 +1624,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/120.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "6 - Создание Intellij Project и установка REST Assured",
           "titleHeader": "Фильм",
           "titleFooter": "24,3 МБ",
@@ -1051,6 +1636,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/121.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "7 - Первыи REST Assured Test",
           "titleHeader": "Фильм",
           "titleFooter": "22,0 МБ",
@@ -1058,6 +1648,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/122.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "8 - Создание конфигурационного класса",
           "titleHeader": "Фильм",
           "titleFooter": "56,7 МБ",
@@ -1065,6 +1660,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/123.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "9 - Добавление Logging RequestResponse",
           "titleHeader": "Фильм",
           "titleFooter": "34,9 МБ",
@@ -1075,15 +1675,13 @@
     },
     {
       "headline": "3 - Создание финальнои структуры проекта и наполнение тестами",
-      "template": {
-        "type": "separate",
-        "layout": "0,0,2,4",
-        "icon": "msx-white-soft:movie",
-        "color": "msx-glass",
-        "truncation": "title"
-      },
       "items": [
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "20 - О структуре проекта",
           "titleHeader": "Фильм",
           "titleFooter": "18,9 МБ",
@@ -1091,6 +1689,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/126.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "21 - Создание структуры проекта",
           "titleHeader": "Фильм",
           "titleFooter": "32,9 МБ",
@@ -1098,6 +1701,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/127.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "22 - Добавление Lombock JSONObject и создание NetworkCore",
           "titleHeader": "Фильм",
           "titleFooter": "51,7 МБ",
@@ -1105,6 +1713,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/128.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "23 - Создание RequestModel",
           "titleHeader": "Фильм",
           "titleFooter": "81,2 МБ",
@@ -1112,6 +1725,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/129.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "24 - Создание DataProvider для теста",
           "titleHeader": "Фильм",
           "titleFooter": "37,0 МБ",
@@ -1119,6 +1737,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/130.mp4"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "25 - Добавление FileReader и выполнение теста",
           "titleHeader": "Фильм",
           "titleFooter": "74,2 МБ",
@@ -1129,15 +1752,13 @@
     },
     {
       "headline": "Black.Bird.S01.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
-      "template": {
-        "type": "separate",
-        "layout": "0,0,2,4",
-        "icon": "msx-white-soft:movie",
-        "color": "msx-glass",
-        "truncation": "title"
-      },
       "items": [
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Black.Bird.S01E01.Pilot.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
           "titleHeader": "Фильм",
           "titleFooter": "4,7 ГБ",
@@ -1145,6 +1766,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/136.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Black.Bird.S01E02.We.Are.Coming.Father.Abraham.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
           "titleHeader": "Фильм",
           "titleFooter": "4,8 ГБ",
@@ -1152,6 +1778,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/137.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Black.Bird.S01E03.Hand.to.Mouth.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
           "titleHeader": "Фильм",
           "titleFooter": "4,7 ГБ",
@@ -1159,6 +1790,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/138.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Black.Bird.S01E04.WhatsHerName.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
           "titleHeader": "Фильм",
           "titleFooter": "4,8 ГБ",
@@ -1166,6 +1802,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/139.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Black.Bird.S01E05.The.Place.I.Lie.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
           "titleHeader": "Фильм",
           "titleFooter": "4,4 ГБ",
@@ -1173,6 +1814,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/140.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Black.Bird.S01E06.You.Promised.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
           "titleHeader": "Фильм",
           "titleFooter": "4,9 ГБ",
@@ -1183,15 +1829,13 @@
     },
     {
       "headline": "Daredevil Born Again (Season 2) DV HDR10 WEB-DL 2160p",
-      "template": {
-        "type": "separate",
-        "layout": "0,0,2,4",
-        "icon": "msx-white-soft:movie",
-        "color": "msx-glass",
-        "truncation": "title"
-      },
       "items": [
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Daredevil.Born.Again.S02E01.WEB-DL.2160p.DV.HDR10.RGzsRutracker",
           "titleHeader": "Фильм",
           "titleFooter": "6,5 ГБ",
@@ -1199,6 +1843,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/216.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Daredevil.Born.Again.S02E02.WEB-DL.2160p.DV.HDR10.RGzsRutracker",
           "titleHeader": "Фильм",
           "titleFooter": "5,9 ГБ",
@@ -1206,6 +1855,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/218.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Daredevil.Born.Again.S02E03.WEB-DL.2160p.DV.HDR10.RGzsRutracker",
           "titleHeader": "Фильм",
           "titleFooter": "6,1 ГБ",
@@ -1213,6 +1867,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/219.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Daredevil.Born.Again.S02E04.WEB-DL.2160p.DV.HDR10.RGzsRutracker",
           "titleHeader": "Фильм",
           "titleFooter": "6,5 ГБ",
@@ -1220,6 +1879,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/217.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Daredevil.Born.Again.S02E05.WEB-DL.2160p.DV.HDR10.RGzsRutracker",
           "titleHeader": "Фильм",
           "titleFooter": "6,7 ГБ",
@@ -1227,6 +1891,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/215.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Daredevil.Born.Again.S02E06.WEB-DL.2160p.DV.HDR10.RGzsRutracker",
           "titleHeader": "Фильм",
           "titleFooter": "5,6 ГБ",
@@ -1234,6 +1903,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/213.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Daredevil.Born.Again.S02E07.WEB-DL.2160p.DV.HDR10.RGzsRutracker",
           "titleHeader": "Фильм",
           "titleFooter": "5,8 ГБ",
@@ -1241,6 +1915,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/220.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Daredevil.Born.Again.S02E08.WEB-DL.2160p.DV.HDR10.RGzsRutracker",
           "titleHeader": "Фильм",
           "titleFooter": "6,7 ГБ",
@@ -1251,15 +1930,13 @@
     },
     {
       "headline": "Golden Axe",
-      "template": {
-        "type": "separate",
-        "layout": "0,0,2,4",
-        "icon": "msx-white-soft:movie",
-        "color": "msx-glass",
-        "truncation": "title"
-      },
       "items": [
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Golden.Axe.S01E01",
           "titleHeader": "Фильм",
           "titleFooter": "653,9 МБ",
@@ -1267,6 +1944,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/230.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Golden.Axe.S01E010",
           "titleHeader": "Фильм",
           "titleFooter": "895,3 МБ",
@@ -1274,6 +1956,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/235.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Golden.Axe.S01E02",
           "titleHeader": "Фильм",
           "titleFooter": "867,6 МБ",
@@ -1281,6 +1968,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/238.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Golden.Axe.S01E03",
           "titleHeader": "Фильм",
           "titleFooter": "717,3 МБ",
@@ -1288,6 +1980,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/236.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Golden.Axe.S01E04",
           "titleHeader": "Фильм",
           "titleFooter": "790,4 МБ",
@@ -1295,6 +1992,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/233.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Golden.Axe.S01E05",
           "titleHeader": "Фильм",
           "titleFooter": "766,2 МБ",
@@ -1302,6 +2004,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/234.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Golden.Axe.S01E06",
           "titleHeader": "Фильм",
           "titleFooter": "757,6 МБ",
@@ -1309,6 +2016,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/237.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Golden.Axe.S01E07",
           "titleHeader": "Фильм",
           "titleFooter": "807,8 МБ",
@@ -1316,6 +2028,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/239.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Golden.Axe.S01E08",
           "titleHeader": "Фильм",
           "titleFooter": "715,9 МБ",
@@ -1323,6 +2040,11 @@
           "action": "video:http://192.168.1.1:8200/MediaItems/231.mkv"
         },
         {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass",
+          "truncation": "title",
           "title": "Golden.Axe.S01E09",
           "titleHeader": "Фильм",
           "titleFooter": "781,0 МБ",

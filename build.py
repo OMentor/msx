@@ -1,4 +1,4 @@
-"""Build Media Station X JSON files from the router's MiniDLNA library.
+﻿"""Build Media Station X JSON files from the router's MiniDLNA library.
 
 Run once on the PC. Generated JSON files are static and can be uploaded to
 GitHub Pages (repo named "msx"). Video links point directly to the router's
@@ -101,19 +101,14 @@ def make_pages(root_id=ROOT_ID):
         if not items:
             continue
         items.sort(key=lambda x: x["title"].lower())
-        page = {
-            "headline": label,
-            "template": {
+        page_items = []
+        for item in items:
+            page_items.append({
                 "type": "separate",
                 "layout": "0,0,2,4",
                 "icon": "msx-white-soft:movie",
                 "color": "msx-glass",
                 "truncation": "title",
-            },
-            "items": [],
-        }
-        for item in items:
-            page["items"].append({
                 "title": item["title"],
                 "titleHeader": "Фильм",
                 "titleFooter": human(item["size"]),
@@ -121,7 +116,7 @@ def make_pages(root_id=ROOT_ID):
                 "action": "video:" + item["url"],
             })
             total += 1
-        pages.append(page)
+        pages.append({"headline": label, "items": page_items})
     return pages, total
 
 
