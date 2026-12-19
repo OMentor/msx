@@ -1,13 +1,15 @@
 {
-  "headline": "Диск роутера",
+  "headline": "Кинозал",
+  "style": "overlay",
+  "background": "https://msx.benzac.de/img/bg1.jpg",
   "menu": [
     {
-      "icon": "movie",
+      "icon": "local-movies",
       "label": "Фильмы с диска",
       "data": "https://OMentor.github.io/msx/data/movies.json"
     },
     {
-      "icon": "view-stream",
+      "icon": "video-library",
       "label": "Все видео",
       "data": "https://OMentor.github.io/msx/data/videos.json"
     }

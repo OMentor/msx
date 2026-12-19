@@ -85,39 +85,69 @@ def human(size):
     return str(size)
 
 
-def make_pages(root_id=ROOT_ID):
-    pages = []
-    todo = [(root_id, "Фильмы")]
+def collect_items(root_id):
+    items = []
+    todo = [root_id]
     seen = set()
-    total = 0
     while todo:
-        oid, label = todo.pop(0)
+        oid = todo.pop(0)
         if oid in seen:
             continue
         seen.add(oid)
-        containers, items = browse(oid)
-        for child_id, child_title in containers:
-            todo.append((child_id, child_title))
-        if not items:
-            continue
-        items.sort(key=lambda x: x["title"].lower())
-        page_items = []
-        for item in items:
-            page_items.append({
-                "type": "separate",
-                "layout": "0,0,2,4",
-                "icon": "msx-white-soft:movie",
-                "color": "msx-glass",
-                "truncation": "title",
-                "title": item["title"],
-                "titleHeader": "Фильм",
-                "titleFooter": human(item["size"]),
-                "playerLabel": item["title"],
-                "action": "video:" + item["url"],
-            })
-            total += 1
-        pages.append({"headline": label, "items": page_items})
-    return pages, total
+        containers, found = browse(oid)
+        for child_id, _ in containers:
+            todo.append(child_id)
+        items.extend(found)
+    items.sort(key=lambda x: x["title"].lower())
+    return items
+
+
+def make_items(root_id):
+    result = []
+    for item in collect_items(root_id):
+        result.append({
+            "title": item["title"],
+            "titleFooter": human(item["size"]),
+            "badge": "HD",
+            "badgeColor": "msx-blue-soft",
+            "stamp": "{ico:play-arrow}",
+            "stampColor": "msx-black-soft",
+            "playerLabel": item["title"],
+            "action": "video:" + item["url"],
+        })
+    return result
+
+
+def content(name, headline, items):
+    return {
+        "name": name,
+        "version": "1.0.2",
+        "type": "pages",
+        "headline": headline,
+        "cache": False,
+        "restore": False,
+        "preload": "next",
+        "background": "https://msx.benzac.de/img/bg1.jpg",
+        "template": {
+            "type": "separate",
+            "layout": "0,0,2,3",
+            "color": "msx-black-soft",
+            "imageFiller": "cover",
+            "image": "",
+            "icon": "msx-white-soft:movie",
+            "iconSize": "large",
+            "titleHeader": "{col:msx-white-soft}?????",
+            "titleFooter": "",
+            "badge": "",
+            "badgeColor": "msx-blue-soft",
+            "stamp": "{ico:play-arrow}",
+            "stampColor": "msx-black-soft",
+            "truncation": "title",
+            "wrapperColor": "msx-black",
+            "progress": -1,
+        },
+        "items": items,
+    }
 
 
 def write_json(path, obj):
@@ -128,32 +158,35 @@ def write_json(path, obj):
 
 def main():
     os.makedirs(os.path.join(OUT, "data"), exist_ok=True)
-    pages, total = make_pages(ROOT_ID)
-    movies, movie_total = make_pages("2$15$1")
+    all_items = make_items(ROOT_ID)
+    movie_items = make_items("2$15$1")
     write_json(os.path.join(OUT, "start.json"), {
-        "name": "Диск роутера",
-        "version": "1.0.0",
+        "name": "Кинозал",
+        "version": "1.0.1",
         "parameter": f"menu:{MENU_URL}",
-        "welcome": "start",
-        "launcher": {"icon": "movie", "color": "msx-black-soft"},
+        "welcome": "none",
+        "launcher": {"icon": "local-movies", "color": "msx-black-soft"},
     })
     write_json(os.path.join(OUT, "data", "menu.json"), {
-        "headline": "Диск роутера",
+        "headline": "Кинозал",
+        "style": "overlay",
+        "background": "https://msx.benzac.de/img/bg1.jpg",
         "menu": [
-            {"icon": "movie", "label": "Фильмы с диска", "data": MOVIES_URL},
-            {"icon": "view-stream", "label": "Все видео", "data": PAGES_URL},
+            {
+                "icon": "local-movies",
+                "label": "Фильмы с диска",
+                "data": MOVIES_URL,
+            },
+            {
+                "icon": "video-library",
+                "label": "Все видео",
+                "data": PAGES_URL,
+            },
         ],
     })
-    for filename, content in (("videos.json", pages), ("movies.json", movies)):
-        write_json(os.path.join(OUT, "data", filename), {
-            "name": "Видео",
-            "version": "1.0.0",
-            "type": "pages",
-            "cache": False,
-            "restore": False,
-            "pages": content,
-        })
-    print(f"all: pages={len(pages)} videos={total}; movies: pages={len(movies)} videos={movie_total}")
+    write_json(os.path.join(OUT, "data", "movies.json"), content("Фильмы", "Фильмы с диска", movie_items))
+    write_json(os.path.join(OUT, "data", "videos.json"), content("Видео", "Все видео", all_items))
+    print(f"all={len(all_items)} movies={len(movie_items)}")
 
 
 if __name__ == "__main__":

@@ -1,235 +1,210 @@
 {
-  "name": "Видео",
-  "version": "1.0.0",
+  "name": "Фильмы",
+  "version": "1.0.2",
   "type": "pages",
+  "headline": "Фильмы с диска",
   "cache": false,
   "restore": false,
-  "pages": [
+  "preload": "next",
+  "background": "https://msx.benzac.de/img/bg1.jpg",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,2,3",
+    "color": "msx-black-soft",
+    "imageFiller": "cover",
+    "image": "",
+    "icon": "msx-white-soft:movie",
+    "iconSize": "large",
+    "titleHeader": "{col:msx-white-soft}?????",
+    "titleFooter": "",
+    "badge": "",
+    "badgeColor": "msx-blue-soft",
+    "stamp": "{ico:play-arrow}",
+    "stampColor": "msx-black-soft",
+    "truncation": "title",
+    "wrapperColor": "msx-black",
+    "progress": -1
+  },
+  "items": [
     {
-      "headline": "Фильмы",
-      "items": [
-        {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass",
-          "truncation": "title",
-          "title": "Best.Pancakes.In.The.County.2026.1080p.AMZN-New-Team",
-          "titleHeader": "Фильм",
-          "titleFooter": "4,6 ГБ",
-          "playerLabel": "Best.Pancakes.In.The.County.2026.1080p.AMZN-New-Team",
-          "action": "video:http://192.168.1.1:8200/MediaItems/172.mkv"
-        },
-        {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass",
-          "truncation": "title",
-          "title": "Caught Stealing (2025) WEB-DL 2160p HDR DV",
-          "titleHeader": "Фильм",
-          "titleFooter": "21,9 ГБ",
-          "playerLabel": "Caught Stealing (2025) WEB-DL 2160p HDR DV",
-          "action": "video:http://192.168.1.1:8200/MediaItems/180.mkv"
-        },
-        {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass",
-          "truncation": "title",
-          "title": "Heart.Of.The.Beast.2026.x265.WEB-DL.2160p.HDR-DV",
-          "titleHeader": "Фильм",
-          "titleFooter": "19,4 ГБ",
-          "playerLabel": "Heart.Of.The.Beast.2026.x265.WEB-DL.2160p.HDR-DV",
-          "action": "video:http://192.168.1.1:8200/MediaItems/183.mkv"
-        },
-        {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass",
-          "truncation": "title",
-          "title": "Insidious.Out.of.the.Further.2026.2160p.WEB-DL.DDP5.1.DV.HDR.H.265",
-          "titleHeader": "Фильм",
-          "titleFooter": "18,9 ГБ",
-          "playerLabel": "Insidious.Out.of.the.Further.2026.2160p.WEB-DL.DDP5.1.DV.HDR.H.265",
-          "action": "video:http://192.168.1.1:8200/MediaItems/184.mkv"
-        },
-        {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass",
-          "truncation": "title",
-          "title": "Interstellar.2014.BDRip.2160p.SDR.HEVC.5xRus.Eng",
-          "titleHeader": "Фильм",
-          "titleFooter": "31,9 ГБ",
-          "playerLabel": "Interstellar.2014.BDRip.2160p.SDR.HEVC.5xRus.Eng",
-          "action": "video:http://192.168.1.1:8200/MediaItems/185.mkv"
-        },
-        {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass",
-          "truncation": "title",
-          "title": "The.Man.With.The.Bag.2026.x265.WEB-DL.2160p.SDR",
-          "titleHeader": "Фильм",
-          "titleFooter": "12,4 ГБ",
-          "playerLabel": "The.Man.With.The.Bag.2026.x265.WEB-DL.2160p.SDR",
-          "action": "video:http://192.168.1.1:8200/MediaItems/193.mkv"
-        },
-        {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass",
-          "truncation": "title",
-          "title": "The.Odyssey_2026_1080p_[scarfilm]",
-          "titleHeader": "Фильм",
-          "titleFooter": "18,4 ГБ",
-          "playerLabel": "The.Odyssey_2026_1080p_[scarfilm]",
-          "action": "video:http://192.168.1.1:8200/MediaItems/194.mkv"
-        },
-        {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass",
-          "truncation": "title",
-          "title": "The.Wrecking.Crew.2026.WEB-DL.2160p.DD5.1.Atmos.DV.HDR-DVT",
-          "titleHeader": "Фильм",
-          "titleFooter": "14,2 ГБ",
-          "playerLabel": "The.Wrecking.Crew.2026.WEB-DL.2160p.DD5.1.Atmos.DV.HDR-DVT",
-          "action": "video:http://192.168.1.1:8200/MediaItems/195.mkv"
-        },
-        {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass",
-          "truncation": "title",
-          "title": "Tropic.Thunder.2008.WEB-DL.2160p.DDP5.1.HDR.DoVi.Hybrid.P8.by.DVT",
-          "titleHeader": "Фильм",
-          "titleFooter": "19,9 ГБ",
-          "playerLabel": "Tropic.Thunder.2008.WEB-DL.2160p.DDP5.1.HDR.DoVi.Hybrid.P8.by.DVT",
-          "action": "video:http://192.168.1.1:8200/MediaItems/196.mkv"
-        },
-        {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass",
-          "truncation": "title",
-          "title": "Wicker.2026.x265.WEB-DL.2160p.SDR",
-          "titleHeader": "Фильм",
-          "titleFooter": "12,1 ГБ",
-          "playerLabel": "Wicker.2026.x265.WEB-DL.2160p.SDR",
-          "action": "video:http://192.168.1.1:8200/MediaItems/197.mkv"
-        },
-        {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass",
-          "truncation": "title",
-          "title": "Парни.из.женской.общаги.2002.WEB-DL.1080p",
-          "titleHeader": "Фильм",
-          "titleFooter": "10,9 ГБ",
-          "playerLabel": "Парни.из.женской.общаги.2002.WEB-DL.1080p",
-          "action": "video:http://192.168.1.1:8200/MediaItems/203.mkv"
-        },
-        {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass",
-          "truncation": "title",
-          "title": "Рок-н-рольщик (2008) BDRip 1080p [HEVC] 10bit by Spartanec",
-          "titleHeader": "Фильм",
-          "titleFooter": "10,0 ГБ",
-          "playerLabel": "Рок-н-рольщик (2008) BDRip 1080p [HEVC] 10bit by Spartanec",
-          "action": "video:http://192.168.1.1:8200/MediaItems/204.mkv"
-        }
-      ]
+      "title": "Best.Pancakes.In.The.County.2026.1080p.AMZN-New-Team",
+      "titleFooter": "4,6 ГБ",
+      "badge": "HD",
+      "badgeColor": "msx-blue-soft",
+      "stamp": "{ico:play-arrow}",
+      "stampColor": "msx-black-soft",
+      "playerLabel": "Best.Pancakes.In.The.County.2026.1080p.AMZN-New-Team",
+      "action": "video:http://192.168.1.1:8200/MediaItems/172.mkv"
     },
     {
-      "headline": "Black.Bird.S01.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
-      "items": [
-        {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass",
-          "truncation": "title",
-          "title": "Black.Bird.S01E01.Pilot.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
-          "titleHeader": "Фильм",
-          "titleFooter": "4,7 ГБ",
-          "playerLabel": "Black.Bird.S01E01.Pilot.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
-          "action": "video:http://192.168.1.1:8200/MediaItems/174.mkv"
-        },
-        {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass",
-          "truncation": "title",
-          "title": "Black.Bird.S01E02.We.Are.Coming.Father.Abraham.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
-          "titleHeader": "Фильм",
-          "titleFooter": "4,8 ГБ",
-          "playerLabel": "Black.Bird.S01E02.We.Are.Coming.Father.Abraham.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
-          "action": "video:http://192.168.1.1:8200/MediaItems/175.mkv"
-        },
-        {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass",
-          "truncation": "title",
-          "title": "Black.Bird.S01E03.Hand.to.Mouth.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
-          "titleHeader": "Фильм",
-          "titleFooter": "4,7 ГБ",
-          "playerLabel": "Black.Bird.S01E03.Hand.to.Mouth.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
-          "action": "video:http://192.168.1.1:8200/MediaItems/176.mkv"
-        },
-        {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass",
-          "truncation": "title",
-          "title": "Black.Bird.S01E04.WhatsHerName.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
-          "titleHeader": "Фильм",
-          "titleFooter": "4,8 ГБ",
-          "playerLabel": "Black.Bird.S01E04.WhatsHerName.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
-          "action": "video:http://192.168.1.1:8200/MediaItems/177.mkv"
-        },
-        {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass",
-          "truncation": "title",
-          "title": "Black.Bird.S01E05.The.Place.I.Lie.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
-          "titleHeader": "Фильм",
-          "titleFooter": "4,4 ГБ",
-          "playerLabel": "Black.Bird.S01E05.The.Place.I.Lie.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
-          "action": "video:http://192.168.1.1:8200/MediaItems/178.mkv"
-        },
-        {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass",
-          "truncation": "title",
-          "title": "Black.Bird.S01E06.You.Promised.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
-          "titleHeader": "Фильм",
-          "titleFooter": "4,9 ГБ",
-          "playerLabel": "Black.Bird.S01E06.You.Promised.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
-          "action": "video:http://192.168.1.1:8200/MediaItems/179.mkv"
-        }
-      ]
+      "title": "Black.Bird.S01E01.Pilot.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
+      "titleFooter": "4,7 ГБ",
+      "badge": "HD",
+      "badgeColor": "msx-blue-soft",
+      "stamp": "{ico:play-arrow}",
+      "stampColor": "msx-black-soft",
+      "playerLabel": "Black.Bird.S01E01.Pilot.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
+      "action": "video:http://192.168.1.1:8200/MediaItems/174.mkv"
+    },
+    {
+      "title": "Black.Bird.S01E02.We.Are.Coming.Father.Abraham.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
+      "titleFooter": "4,8 ГБ",
+      "badge": "HD",
+      "badgeColor": "msx-blue-soft",
+      "stamp": "{ico:play-arrow}",
+      "stampColor": "msx-black-soft",
+      "playerLabel": "Black.Bird.S01E02.We.Are.Coming.Father.Abraham.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
+      "action": "video:http://192.168.1.1:8200/MediaItems/175.mkv"
+    },
+    {
+      "title": "Black.Bird.S01E03.Hand.to.Mouth.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
+      "titleFooter": "4,7 ГБ",
+      "badge": "HD",
+      "badgeColor": "msx-blue-soft",
+      "stamp": "{ico:play-arrow}",
+      "stampColor": "msx-black-soft",
+      "playerLabel": "Black.Bird.S01E03.Hand.to.Mouth.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
+      "action": "video:http://192.168.1.1:8200/MediaItems/176.mkv"
+    },
+    {
+      "title": "Black.Bird.S01E04.WhatsHerName.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
+      "titleFooter": "4,8 ГБ",
+      "badge": "HD",
+      "badgeColor": "msx-blue-soft",
+      "stamp": "{ico:play-arrow}",
+      "stampColor": "msx-black-soft",
+      "playerLabel": "Black.Bird.S01E04.WhatsHerName.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
+      "action": "video:http://192.168.1.1:8200/MediaItems/177.mkv"
+    },
+    {
+      "title": "Black.Bird.S01E05.The.Place.I.Lie.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
+      "titleFooter": "4,4 ГБ",
+      "badge": "HD",
+      "badgeColor": "msx-blue-soft",
+      "stamp": "{ico:play-arrow}",
+      "stampColor": "msx-black-soft",
+      "playerLabel": "Black.Bird.S01E05.The.Place.I.Lie.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
+      "action": "video:http://192.168.1.1:8200/MediaItems/178.mkv"
+    },
+    {
+      "title": "Black.Bird.S01E06.You.Promised.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
+      "titleFooter": "4,9 ГБ",
+      "badge": "HD",
+      "badgeColor": "msx-blue-soft",
+      "stamp": "{ico:play-arrow}",
+      "stampColor": "msx-black-soft",
+      "playerLabel": "Black.Bird.S01E06.You.Promised.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
+      "action": "video:http://192.168.1.1:8200/MediaItems/179.mkv"
+    },
+    {
+      "title": "Caught Stealing (2025) WEB-DL 2160p HDR DV",
+      "titleFooter": "21,9 ГБ",
+      "badge": "HD",
+      "badgeColor": "msx-blue-soft",
+      "stamp": "{ico:play-arrow}",
+      "stampColor": "msx-black-soft",
+      "playerLabel": "Caught Stealing (2025) WEB-DL 2160p HDR DV",
+      "action": "video:http://192.168.1.1:8200/MediaItems/180.mkv"
+    },
+    {
+      "title": "Heart.Of.The.Beast.2026.x265.WEB-DL.2160p.HDR-DV",
+      "titleFooter": "19,4 ГБ",
+      "badge": "HD",
+      "badgeColor": "msx-blue-soft",
+      "stamp": "{ico:play-arrow}",
+      "stampColor": "msx-black-soft",
+      "playerLabel": "Heart.Of.The.Beast.2026.x265.WEB-DL.2160p.HDR-DV",
+      "action": "video:http://192.168.1.1:8200/MediaItems/183.mkv"
+    },
+    {
+      "title": "Insidious.Out.of.the.Further.2026.2160p.WEB-DL.DDP5.1.DV.HDR.H.265",
+      "titleFooter": "18,9 ГБ",
+      "badge": "HD",
+      "badgeColor": "msx-blue-soft",
+      "stamp": "{ico:play-arrow}",
+      "stampColor": "msx-black-soft",
+      "playerLabel": "Insidious.Out.of.the.Further.2026.2160p.WEB-DL.DDP5.1.DV.HDR.H.265",
+      "action": "video:http://192.168.1.1:8200/MediaItems/184.mkv"
+    },
+    {
+      "title": "Interstellar.2014.BDRip.2160p.SDR.HEVC.5xRus.Eng",
+      "titleFooter": "31,9 ГБ",
+      "badge": "HD",
+      "badgeColor": "msx-blue-soft",
+      "stamp": "{ico:play-arrow}",
+      "stampColor": "msx-black-soft",
+      "playerLabel": "Interstellar.2014.BDRip.2160p.SDR.HEVC.5xRus.Eng",
+      "action": "video:http://192.168.1.1:8200/MediaItems/185.mkv"
+    },
+    {
+      "title": "The.Man.With.The.Bag.2026.x265.WEB-DL.2160p.SDR",
+      "titleFooter": "12,4 ГБ",
+      "badge": "HD",
+      "badgeColor": "msx-blue-soft",
+      "stamp": "{ico:play-arrow}",
+      "stampColor": "msx-black-soft",
+      "playerLabel": "The.Man.With.The.Bag.2026.x265.WEB-DL.2160p.SDR",
+      "action": "video:http://192.168.1.1:8200/MediaItems/193.mkv"
+    },
+    {
+      "title": "The.Odyssey_2026_1080p_[scarfilm]",
+      "titleFooter": "18,4 ГБ",
+      "badge": "HD",
+      "badgeColor": "msx-blue-soft",
+      "stamp": "{ico:play-arrow}",
+      "stampColor": "msx-black-soft",
+      "playerLabel": "The.Odyssey_2026_1080p_[scarfilm]",
+      "action": "video:http://192.168.1.1:8200/MediaItems/194.mkv"
+    },
+    {
+      "title": "The.Wrecking.Crew.2026.WEB-DL.2160p.DD5.1.Atmos.DV.HDR-DVT",
+      "titleFooter": "14,2 ГБ",
+      "badge": "HD",
+      "badgeColor": "msx-blue-soft",
+      "stamp": "{ico:play-arrow}",
+      "stampColor": "msx-black-soft",
+      "playerLabel": "The.Wrecking.Crew.2026.WEB-DL.2160p.DD5.1.Atmos.DV.HDR-DVT",
+      "action": "video:http://192.168.1.1:8200/MediaItems/195.mkv"
+    },
+    {
+      "title": "Tropic.Thunder.2008.WEB-DL.2160p.DDP5.1.HDR.DoVi.Hybrid.P8.by.DVT",
+      "titleFooter": "19,9 ГБ",
+      "badge": "HD",
+      "badgeColor": "msx-blue-soft",
+      "stamp": "{ico:play-arrow}",
+      "stampColor": "msx-black-soft",
+      "playerLabel": "Tropic.Thunder.2008.WEB-DL.2160p.DDP5.1.HDR.DoVi.Hybrid.P8.by.DVT",
+      "action": "video:http://192.168.1.1:8200/MediaItems/196.mkv"
+    },
+    {
+      "title": "Wicker.2026.x265.WEB-DL.2160p.SDR",
+      "titleFooter": "12,1 ГБ",
+      "badge": "HD",
+      "badgeColor": "msx-blue-soft",
+      "stamp": "{ico:play-arrow}",
+      "stampColor": "msx-black-soft",
+      "playerLabel": "Wicker.2026.x265.WEB-DL.2160p.SDR",
+      "action": "video:http://192.168.1.1:8200/MediaItems/197.mkv"
+    },
+    {
+      "title": "Парни.из.женской.общаги.2002.WEB-DL.1080p",
+      "titleFooter": "10,9 ГБ",
+      "badge": "HD",
+      "badgeColor": "msx-blue-soft",
+      "stamp": "{ico:play-arrow}",
+      "stampColor": "msx-black-soft",
+      "playerLabel": "Парни.из.женской.общаги.2002.WEB-DL.1080p",
+      "action": "video:http://192.168.1.1:8200/MediaItems/203.mkv"
+    },
+    {
+      "title": "Рок-н-рольщик (2008) BDRip 1080p [HEVC] 10bit by Spartanec",
+      "titleFooter": "10,0 ГБ",
+      "badge": "HD",
+      "badgeColor": "msx-blue-soft",
+      "stamp": "{ico:play-arrow}",
+      "stampColor": "msx-black-soft",
+      "playerLabel": "Рок-н-рольщик (2008) BDRip 1080p [HEVC] 10bit by Spartanec",
+      "action": "video:http://192.168.1.1:8200/MediaItems/204.mkv"
     }
   ]
 }

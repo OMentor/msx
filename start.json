@@ -1,10 +1,10 @@
 {
-  "name": "Диск роутера",
-  "version": "1.0.0",
+  "name": "Кинозал",
+  "version": "1.0.1",
   "parameter": "menu:https://OMentor.github.io/msx/data/menu.json",
-  "welcome": "start",
+  "welcome": "none",
   "launcher": {
-    "icon": "movie",
+    "icon": "local-movies",
     "color": "msx-black-soft"
   }
 }
