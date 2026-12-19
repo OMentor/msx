@@ -1,0 +1,21 @@
+{
+  "name": "Мультфильмы",
+  "type": "list",
+  "headline": "Мультфильмы",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-black-soft",
+    "progress": -1
+  },
+  "items": [
+    {
+      "label": "ANTENNA Cartoons",
+      "icon": "child-care",
+      "action": "video:https://live.antenna-tv.com/multfilmy/index.m3u8",
+      "extensionLabel": "HLS"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Развлекательные",
+  "type": "list",
+  "headline": "Развлекательные",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-black-soft",
+    "progress": -1
+  },
+  "items": [
+    {
+      "label": "Пятница",
+      "icon": "movie-filter",
+      "action": "video:https://vod.tuva.ru/friday/index.m3u8",
+      "extensionLabel": "HLS"
+    },
+    {
+      "label": "Кино ТВ",
+      "icon": "movie-filter",
+      "action": "video:https://vod.tuva.ru/kinotv/index.m3u8",
+      "extensionLabel": "HLS"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Познавательные",
+  "type": "list",
+  "headline": "Познавательные",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-black-soft",
+    "progress": -1
+  },
+  "items": [
+    {
+      "label": "Наука",
+      "icon": "school",
+      "action": "video:https://vod.tuva.ru/nauka2/index.m3u8",
+      "extensionLabel": "HLS"
+    }
+  ]
+}

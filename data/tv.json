@@ -1,22 +1,50 @@
 {
   "name": "ТВ",
   "type": "list",
-  "headline": "ТВ (тест)",
+  "headline": "ТВ каналы",
   "cache": false,
   "restore": true,
   "template": {
     "type": "control",
     "layout": "0,0,12,1",
     "color": "msx-black-soft",
-    "icon": "movie",
     "progress": -1
   },
   "items": [
     {
-      "label": "Тестовый канал (MUX)",
-      "icon": "live-tv",
-      "action": "video:https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
-      "extensionLabel": "HLS тест"
+      "label": "Новости",
+      "icon": "newspaper",
+      "action": "content:https://OMentor.github.io/msx/data/tv/news.json",
+      "extensionIcon": "msx-white-soft:chevron-right",
+      "extensionLabel": "4"
+    },
+    {
+      "label": "Музыкальные",
+      "icon": "music-note",
+      "action": "content:https://OMentor.github.io/msx/data/tv/music.json",
+      "extensionIcon": "msx-white-soft:chevron-right",
+      "extensionLabel": "2"
+    },
+    {
+      "label": "Мультфильмы",
+      "icon": "child-care",
+      "action": "content:https://OMentor.github.io/msx/data/tv/kids.json",
+      "extensionIcon": "msx-white-soft:chevron-right",
+      "extensionLabel": "1"
+    },
+    {
+      "label": "Развлекательные",
+      "icon": "movie-filter",
+      "action": "content:https://OMentor.github.io/msx/data/tv/ent.json",
+      "extensionIcon": "msx-white-soft:chevron-right",
+      "extensionLabel": "2"
+    },
+    {
+      "label": "Познавательные",
+      "icon": "school",
+      "action": "content:https://OMentor.github.io/msx/data/tv/know.json",
+      "extensionIcon": "msx-white-soft:chevron-right",
+      "extensionLabel": "1"
     }
   ]
 }
