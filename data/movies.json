@@ -13,148 +13,172 @@
   },
   "items": [
     {
-      "label": "Barashek.Shon.i.Chudische.Lohmatoe.2026.WEB-DL.1080p.ELEKTRI4KA.mkv",
+      "label": "Barashek Shon i Chudische Lohmatoe 2026",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/223.mkv",
-      "extensionLabel": "3,4 ГБ"
+      "extensionLabel": "3,4 ГБ",
+      "playerLabel": "Barashek Shon i Chudische Lohmatoe 2026"
     },
     {
-      "label": "Barbarian.2022.x265.WEB-DL.2160p.HDR-DV.mkv",
+      "label": "Barbarian 2022",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/247.mkv",
-      "extensionLabel": "19,0 ГБ"
+      "extensionLabel": "19,0 ГБ",
+      "playerLabel": "Barbarian 2022"
     },
     {
-      "label": "Best.Pancakes.In.The.County.2026.1080p.AMZN-New-Team.mkv",
+      "label": "Best Pancakes In The County 2026",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/172.mkv",
-      "extensionLabel": "4,6 ГБ"
+      "extensionLabel": "4,6 ГБ",
+      "playerLabel": "Best Pancakes In The County 2026"
     },
     {
-      "label": "Bitva.motorov.2026.WEB-DL.2160p.SDR.mkv",
+      "label": "Bitva motorov 2026",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/227.mkv",
-      "extensionLabel": "16,4 ГБ"
+      "extensionLabel": "16,4 ГБ",
+      "playerLabel": "Bitva motorov 2026"
     },
     {
-      "label": "Caught Stealing (2025) WEB-DL 2160p HDR DV.mkv",
+      "label": "Caught Stealing (2025)",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/180.mkv",
-      "extensionLabel": "21,9 ГБ"
+      "extensionLabel": "21,9 ГБ",
+      "playerLabel": "Caught Stealing (2025)"
     },
     {
-      "label": "Ditja.tmy.2009_HDRip__[scarabey.org].avi",
+      "label": "Ditja tmy 2009",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/246.avi",
-      "extensionLabel": "1,5 ГБ"
+      "extensionLabel": "1,5 ГБ",
+      "playerLabel": "Ditja tmy 2009"
     },
     {
-      "label": "Heart.Of.The.Beast.2026.x265.WEB-DL.2160p.HDR-DV.mkv",
+      "label": "Heart Of The Beast 2026",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/183.mkv",
-      "extensionLabel": "19,4 ГБ"
+      "extensionLabel": "19,4 ГБ",
+      "playerLabel": "Heart Of The Beast 2026"
     },
     {
-      "label": "How.to.Rob.a.Bank.2026.1080p.AMZN-New-Team.mkv",
+      "label": "How to Rob a Bank 2026",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/222.mkv",
-      "extensionLabel": "9,1 ГБ"
+      "extensionLabel": "9,1 ГБ",
+      "playerLabel": "How to Rob a Bank 2026"
     },
     {
-      "label": "Interstellar.2014.BDRip.2160p.SDR.HEVC.5xRus.Eng.mkv",
+      "label": "Interstellar 2014 5xRus Eng",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/185.mkv",
-      "extensionLabel": "31,9 ГБ"
+      "extensionLabel": "31,9 ГБ",
+      "playerLabel": "Interstellar 2014 5xRus Eng"
     },
     {
-      "label": "Krasniy.selk.2025.WEB-DL.1080p.ExKinoRay.mkv",
+      "label": "Krasniy selk 2025",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/226.mkv",
-      "extensionLabel": "5,8 ГБ"
+      "extensionLabel": "5,8 ГБ",
+      "playerLabel": "Krasniy selk 2025"
     },
     {
-      "label": "Leto84BDRip1080p.mkv",
+      "label": "Leto84BDRip1080p",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/245.mkv",
-      "extensionLabel": "11,7 ГБ"
+      "extensionLabel": "11,7 ГБ",
+      "playerLabel": "Leto84BDRip1080p"
     },
     {
-      "label": "No.Other.Choice.2025.1080p.WEB-DL.DDP5.1.H.264.mkv",
+      "label": "No Other Choice 2025 H 264",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/241.mkv",
-      "extensionLabel": "8,6 ГБ"
+      "extensionLabel": "8,6 ГБ",
+      "playerLabel": "No Other Choice 2025 H 264"
     },
     {
-      "label": "Project.Hail.Mary.2026.x265.WEB-DL.2160p.SDR.mkv",
+      "label": "Project Hail Mary 2026",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/221.mkv",
-      "extensionLabel": "24,2 ГБ"
+      "extensionLabel": "24,2 ГБ",
+      "playerLabel": "Project Hail Mary 2026"
     },
     {
-      "label": "Steps.2026.1080p.NF.WEB-DL.H.264-EniaHD.mkv",
+      "label": "Steps 2026 H 264",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/225.mkv",
-      "extensionLabel": "5,2 ГБ"
+      "extensionLabel": "5,2 ГБ",
+      "playerLabel": "Steps 2026 H 264"
     },
     {
-      "label": "The.Housemaid.2025.WEB-DL.2160p.SDR.HEVC.2xRus.Eng.mkv",
+      "label": "The Housemaid 2025 2xRus Eng",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/232.mkv",
-      "extensionLabel": "15,6 ГБ"
+      "extensionLabel": "15,6 ГБ",
+      "playerLabel": "The Housemaid 2025 2xRus Eng"
     },
     {
-      "label": "The.Odyssey_2026_1080p_[scarfilm].mkv",
+      "label": "The Odyssey 2026",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/194.mkv",
-      "extensionLabel": "18,4 ГБ"
+      "extensionLabel": "18,4 ГБ",
+      "playerLabel": "The Odyssey 2026"
     },
     {
-      "label": "The.Wrecking.Crew.2026.WEB-DL.2160p.DD5.1.Atmos.DV.HDR-DVT.mkv",
+      "label": "The Wrecking Crew 2026",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/195.mkv",
-      "extensionLabel": "14,2 ГБ"
+      "extensionLabel": "14,2 ГБ",
+      "playerLabel": "The Wrecking Crew 2026"
     },
     {
-      "label": "Tropic.Thunder.2008.WEB-DL.2160p.DDP5.1.HDR.DoVi.Hybrid.P8.by.DVT.mkv",
+      "label": "Tropic Thunder 2008 by",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/196.mkv",
-      "extensionLabel": "19,9 ГБ"
+      "extensionLabel": "19,9 ГБ",
+      "playerLabel": "Tropic Thunder 2008 by"
     },
     {
-      "label": "Wicker.2026.x265.WEB-DL.2160p.SDR.mkv",
+      "label": "Wicker 2026",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/197.mkv",
-      "extensionLabel": "12,1 ГБ"
+      "extensionLabel": "12,1 ГБ",
+      "playerLabel": "Wicker 2026"
     },
     {
-      "label": "Wildwood.2026.x265.WEB-DL.2160p.HDR-DV.mkv",
+      "label": "Wildwood 2026",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/228.mkv",
-      "extensionLabel": "23,0 ГБ"
+      "extensionLabel": "23,0 ГБ",
+      "playerLabel": "Wildwood 2026"
     },
     {
-      "label": "Zhivaya.kniga.2026.WEB-DL.1080p.ExKinoRay.mkv",
+      "label": "Zhivaya kniga 2026",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/224.mkv",
-      "extensionLabel": "3,5 ГБ"
+      "extensionLabel": "3,5 ГБ",
+      "playerLabel": "Zhivaya kniga 2026"
     },
     {
-      "label": "Парни.из.женской.общаги.2002.WEB-DL.1080p.mkv",
+      "label": "Парни из женской общаги 2002",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/203.mkv",
-      "extensionLabel": "10,9 ГБ"
+      "extensionLabel": "10,9 ГБ",
+      "playerLabel": "Парни из женской общаги 2002"
     },
     {
-      "label": "Рок-н-рольщик (2008) BDRip 1080p [HEVC] 10bit by Spartanec.mkv",
+      "label": "Рок-н-рольщик (2008) by",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/204.mkv",
-      "extensionLabel": "10,0 ГБ"
+      "extensionLabel": "10,0 ГБ",
+      "playerLabel": "Рок-н-рольщик (2008) by"
     },
     {
-      "label": "С широко закрытыми глазами.1999.BDRip.1080p.Rus.Eng.mkv",
+      "label": "С широко закрытыми глазами 1999 Rus Eng",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/244.mkv",
-      "extensionLabel": "7,8 ГБ"
+      "extensionLabel": "7,8 ГБ",
+      "playerLabel": "С широко закрытыми глазами 1999 Rus Eng"
     }
   ]
 }

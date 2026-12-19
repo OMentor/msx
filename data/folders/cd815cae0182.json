@@ -13,40 +13,46 @@
   },
   "items": [
     {
-      "label": "Black.Bird.S01E01.Pilot.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD.mkv",
+      "label": "Black Bird S01E01 Pilot H 264",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/136.mkv",
-      "extensionLabel": "4,7 ГБ"
+      "extensionLabel": "4,7 ГБ",
+      "playerLabel": "Black Bird S01E01 Pilot H 264"
     },
     {
-      "label": "Black.Bird.S01E02.We.Are.Coming.Father.Abraham.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD.mkv",
+      "label": "Black Bird S01E02 We Are Coming Father Abraham H 264",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/137.mkv",
-      "extensionLabel": "4,8 ГБ"
+      "extensionLabel": "4,8 ГБ",
+      "playerLabel": "Black Bird S01E02 We Are Coming Father Abraham H 264"
     },
     {
-      "label": "Black.Bird.S01E03.Hand.to.Mouth.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD.mkv",
+      "label": "Black Bird S01E03 Hand to Mouth H 264",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/138.mkv",
-      "extensionLabel": "4,7 ГБ"
+      "extensionLabel": "4,7 ГБ",
+      "playerLabel": "Black Bird S01E03 Hand to Mouth H 264"
     },
     {
-      "label": "Black.Bird.S01E04.WhatsHerName.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD.mkv",
+      "label": "Black Bird S01E04 WhatsHerName H 264",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/139.mkv",
-      "extensionLabel": "4,8 ГБ"
+      "extensionLabel": "4,8 ГБ",
+      "playerLabel": "Black Bird S01E04 WhatsHerName H 264"
     },
     {
-      "label": "Black.Bird.S01E05.The.Place.I.Lie.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD.mkv",
+      "label": "Black Bird S01E05 The Place I Lie H 264",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/140.mkv",
-      "extensionLabel": "4,4 ГБ"
+      "extensionLabel": "4,4 ГБ",
+      "playerLabel": "Black Bird S01E05 The Place I Lie H 264"
     },
     {
-      "label": "Black.Bird.S01E06.You.Promised.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD.mkv",
+      "label": "Black Bird S01E06 You Promised H 264",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/141.mkv",
-      "extensionLabel": "4,9 ГБ"
+      "extensionLabel": "4,9 ГБ",
+      "playerLabel": "Black Bird S01E06 You Promised H 264"
     }
   ]
 }

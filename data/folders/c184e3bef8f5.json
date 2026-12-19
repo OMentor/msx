@@ -13,64 +13,74 @@
   },
   "items": [
     {
-      "label": "Golden.Axe.S01E01.mkv",
+      "label": "Golden Axe S01E01",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/230.mkv",
-      "extensionLabel": "653,9 МБ"
+      "extensionLabel": "653,9 МБ",
+      "playerLabel": "Golden Axe S01E01"
     },
     {
-      "label": "Golden.Axe.S01E010.mkv",
+      "label": "Golden Axe S01E010",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/235.mkv",
-      "extensionLabel": "895,3 МБ"
+      "extensionLabel": "895,3 МБ",
+      "playerLabel": "Golden Axe S01E010"
     },
     {
-      "label": "Golden.Axe.S01E02.mkv",
+      "label": "Golden Axe S01E02",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/238.mkv",
-      "extensionLabel": "867,6 МБ"
+      "extensionLabel": "867,6 МБ",
+      "playerLabel": "Golden Axe S01E02"
     },
     {
-      "label": "Golden.Axe.S01E03.mkv",
+      "label": "Golden Axe S01E03",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/236.mkv",
-      "extensionLabel": "717,3 МБ"
+      "extensionLabel": "717,3 МБ",
+      "playerLabel": "Golden Axe S01E03"
     },
     {
-      "label": "Golden.Axe.S01E04.mkv",
+      "label": "Golden Axe S01E04",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/233.mkv",
-      "extensionLabel": "790,4 МБ"
+      "extensionLabel": "790,4 МБ",
+      "playerLabel": "Golden Axe S01E04"
     },
     {
-      "label": "Golden.Axe.S01E05.mkv",
+      "label": "Golden Axe S01E05",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/234.mkv",
-      "extensionLabel": "766,2 МБ"
+      "extensionLabel": "766,2 МБ",
+      "playerLabel": "Golden Axe S01E05"
     },
     {
-      "label": "Golden.Axe.S01E06.mkv",
+      "label": "Golden Axe S01E06",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/237.mkv",
-      "extensionLabel": "757,6 МБ"
+      "extensionLabel": "757,6 МБ",
+      "playerLabel": "Golden Axe S01E06"
     },
     {
-      "label": "Golden.Axe.S01E07.mkv",
+      "label": "Golden Axe S01E07",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/239.mkv",
-      "extensionLabel": "807,8 МБ"
+      "extensionLabel": "807,8 МБ",
+      "playerLabel": "Golden Axe S01E07"
     },
     {
-      "label": "Golden.Axe.S01E08.mkv",
+      "label": "Golden Axe S01E08",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/231.mkv",
-      "extensionLabel": "715,9 МБ"
+      "extensionLabel": "715,9 МБ",
+      "playerLabel": "Golden Axe S01E08"
     },
     {
-      "label": "Golden.Axe.S01E09.mkv",
+      "label": "Golden Axe S01E09",
       "icon": "movie",
       "action": "video:http://192.168.1.1:8200/MediaItems/240.mkv",
-      "extensionLabel": "781,0 МБ"
+      "extensionLabel": "781,0 МБ",
+      "playerLabel": "Golden Axe S01E09"
     }
   ]
 }

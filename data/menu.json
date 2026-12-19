@@ -1,6 +1,7 @@
-{
+﻿{
   "headline": "Кинозал",
-  "style": "default",
+  "style": "overlay",
+  "transparent": 2,
   "menu": [
     {
       "icon": "movie",
@@ -11,6 +12,11 @@
       "icon": "folder",
       "label": "Сериалы",
       "data": "https://OMentor.github.io/msx/data/series.json"
+    },
+    {
+      "icon": "cloud",
+      "label": "Яндекс.Диск",
+      "data": "https://OMentor.github.io/msx/data/yandex.json"
     },
     {
       "icon": "live-tv",

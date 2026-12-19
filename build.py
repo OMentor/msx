@@ -80,6 +80,17 @@ def collect_all_dlna():
         by_url[it['url']] = it
     return list(by_url.values())
 
+import re
+
+def clean_name(name):
+    base = os.path.splitext(name)[0]
+    s = re.sub(r'[._]+', ' ', base).strip()
+    s = re.sub(r'\b(2160p|1080p|720p|480p|WEB[- ]?DL|WEBRip|HDRip|BDRip|HDR|DV|SDR|HEVC|H\.?264|H\.?265|x264|x265|AVC|DDP?\s?5[ .]?1|DD5[ .]?1|Atmos|TrueHD|AAC|MA|10bit|HDR10|Hybrid|AMZN|NF|ATVP|DoVi|P8|DVT|EniaHD|New-Team|scarfilm|ExKinoRay|scarabey\.org|Spartanec|RGzsRutracker|ELEKTRI4KA)\b', '', s, flags=re.I)
+    s = re.sub(r'\[[^\]]*\]', '', s)
+    s = re.sub(r'\(([^)]*)\)', lambda m: '' if re.search(r'2160p|1080p|720p|WEB|HDR|DV|BDRip|HDRip|x265|x264|HEVC', m.group(1), re.I) else m.group(0), s)
+    s = re.sub(r'\s{2,}', ' ', s).strip(' -.')
+    return s or base
+
 def norm(s):
     return os.path.splitext(s)[0].strip().lower()
 
@@ -112,7 +123,7 @@ def list_page(name, headline, items):
     }
 
 def file_item(name, url, size):
-    return {"label": name, "icon": "movie", "action": "video:" + url, "extensionLabel": human(size)}
+    return {"label": clean_name(name), "icon": "movie", "action": "video:" + url, "extensionLabel": human(size), "playerLabel": clean_name(name)}
 
 def folder_item(name, rel_path):
     return {"label": name, "icon": "folder", "action": "content:" + BASE + "/folders/" + safe_name(rel_path) + ".json", "extensionIcon": "msx-white-soft:chevron-right"}

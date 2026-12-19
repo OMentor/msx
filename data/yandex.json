@@ -1,0 +1,21 @@
+﻿{
+  "name": "Яндекс.Диск",
+  "type": "list",
+  "headline": "Яндекс.Диск",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-black-soft",
+    "progress": -1
+  },
+  "items": [
+    {
+      "type": "default",
+      "label": "Яндекс.Диск пока не подключён",
+      "icon": "cloud-off",
+      "action": "info:Нужна настройка доступа к Яндекс.Диску (публичная ссылка или токен)."
+    }
+  ]
+}
