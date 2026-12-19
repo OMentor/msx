@@ -1,0 +1,76 @@
+{
+  "name": "Golden Axe",
+  "type": "list",
+  "headline": "Golden Axe",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-black-soft",
+    "icon": "movie",
+    "progress": -1
+  },
+  "items": [
+    {
+      "label": "Golden.Axe.S01E01.mkv",
+      "icon": "movie",
+      "action": "video:http://192.168.1.1:8200/MediaItems/230.mkv",
+      "extensionLabel": "653,9 МБ"
+    },
+    {
+      "label": "Golden.Axe.S01E010.mkv",
+      "icon": "movie",
+      "action": "video:http://192.168.1.1:8200/MediaItems/235.mkv",
+      "extensionLabel": "895,3 МБ"
+    },
+    {
+      "label": "Golden.Axe.S01E02.mkv",
+      "icon": "movie",
+      "action": "video:http://192.168.1.1:8200/MediaItems/238.mkv",
+      "extensionLabel": "867,6 МБ"
+    },
+    {
+      "label": "Golden.Axe.S01E03.mkv",
+      "icon": "movie",
+      "action": "video:http://192.168.1.1:8200/MediaItems/236.mkv",
+      "extensionLabel": "717,3 МБ"
+    },
+    {
+      "label": "Golden.Axe.S01E04.mkv",
+      "icon": "movie",
+      "action": "video:http://192.168.1.1:8200/MediaItems/233.mkv",
+      "extensionLabel": "790,4 МБ"
+    },
+    {
+      "label": "Golden.Axe.S01E05.mkv",
+      "icon": "movie",
+      "action": "video:http://192.168.1.1:8200/MediaItems/234.mkv",
+      "extensionLabel": "766,2 МБ"
+    },
+    {
+      "label": "Golden.Axe.S01E06.mkv",
+      "icon": "movie",
+      "action": "video:http://192.168.1.1:8200/MediaItems/237.mkv",
+      "extensionLabel": "757,6 МБ"
+    },
+    {
+      "label": "Golden.Axe.S01E07.mkv",
+      "icon": "movie",
+      "action": "video:http://192.168.1.1:8200/MediaItems/239.mkv",
+      "extensionLabel": "807,8 МБ"
+    },
+    {
+      "label": "Golden.Axe.S01E08.mkv",
+      "icon": "movie",
+      "action": "video:http://192.168.1.1:8200/MediaItems/231.mkv",
+      "extensionLabel": "715,9 МБ"
+    },
+    {
+      "label": "Golden.Axe.S01E09.mkv",
+      "icon": "movie",
+      "action": "video:http://192.168.1.1:8200/MediaItems/240.mkv",
+      "extensionLabel": "781,0 МБ"
+    }
+  ]
+}

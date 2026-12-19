@@ -15,7 +15,19 @@
     {
       "label": "Black.Bird.S01.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/folders/411537847e71.json",
+      "action": "content:https://OMentor.github.io/msx/data/folders/cd815cae0182.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    },
+    {
+      "label": "Daredevil Born Again (Season 2) DV HDR10 WEB-DL 2160p",
+      "icon": "folder",
+      "action": "content:https://OMentor.github.io/msx/data/folders/33681caa4d30.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    },
+    {
+      "label": "Golden Axe",
+      "icon": "folder",
+      "action": "content:https://OMentor.github.io/msx/data/folders/c184e3bef8f5.json",
       "extensionIcon": "msx-white-soft:chevron-right"
     }
   ]
