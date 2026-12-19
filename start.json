@@ -1,6 +1,6 @@
 {
   "name": "Кинозал",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "parameter": "menu:https://OMentor.github.io/msx/data/menu.json",
   "welcome": "none",
   "launcher": {

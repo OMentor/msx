@@ -1,0 +1,22 @@
+{
+  "name": "Сериалы",
+  "type": "list",
+  "headline": "Сериалы",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-black-soft",
+    "icon": "movie",
+    "progress": -1
+  },
+  "items": [
+    {
+      "label": "Black.Bird.S01.1080p.ATVP.WEB-DL.DDP5.1.H.264-EniaHD",
+      "icon": "folder",
+      "action": "content:https://OMentor.github.io/msx/data/folders/411537847e71.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    }
+  ]
+}

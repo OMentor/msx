@@ -1,17 +1,21 @@
 {
   "headline": "Кинозал",
-  "style": "overlay",
-  "background": "https://msx.benzac.de/img/bg1.jpg",
+  "style": "default",
   "menu": [
     {
-      "icon": "local-movies",
-      "label": "Фильмы с диска",
+      "icon": "movie",
+      "label": "Фильмы",
       "data": "https://OMentor.github.io/msx/data/movies.json"
     },
     {
-      "icon": "video-library",
-      "label": "Все видео",
-      "data": "https://OMentor.github.io/msx/data/videos.json"
+      "icon": "folder",
+      "label": "Сериалы",
+      "data": "https://OMentor.github.io/msx/data/series.json"
+    },
+    {
+      "icon": "live-tv",
+      "label": "ТВ",
+      "data": "https://OMentor.github.io/msx/data/tv.json"
     }
   ]
 }
