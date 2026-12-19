@@ -15,44 +15,74 @@
     {
       "label": "Black Bird S01E01 Pilot H 264",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/136.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/136.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "4,7 ГБ",
-      "playerLabel": "Black Bird S01E01 Pilot H 264"
+      "playerLabel": "Black Bird S01E01 Pilot H 264",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Black Bird S01E02 We Are Coming Father Abraham H 264",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/137.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/137.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "4,8 ГБ",
-      "playerLabel": "Black Bird S01E02 We Are Coming Father Abraham H 264"
+      "playerLabel": "Black Bird S01E02 We Are Coming Father Abraham H 264",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Black Bird S01E03 Hand to Mouth H 264",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/138.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/138.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "4,7 ГБ",
-      "playerLabel": "Black Bird S01E03 Hand to Mouth H 264"
+      "playerLabel": "Black Bird S01E03 Hand to Mouth H 264",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Black Bird S01E04 WhatsHerName H 264",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/139.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/139.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "4,8 ГБ",
-      "playerLabel": "Black Bird S01E04 WhatsHerName H 264"
+      "playerLabel": "Black Bird S01E04 WhatsHerName H 264",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Black Bird S01E05 The Place I Lie H 264",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/140.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/140.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "4,4 ГБ",
-      "playerLabel": "Black Bird S01E05 The Place I Lie H 264"
+      "playerLabel": "Black Bird S01E05 The Place I Lie H 264",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Black Bird S01E06 You Promised H 264",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/141.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/141.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "4,9 ГБ",
-      "playerLabel": "Black Bird S01E06 You Promised H 264"
+      "playerLabel": "Black Bird S01E06 You Promised H 264",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     }
   ]
 }

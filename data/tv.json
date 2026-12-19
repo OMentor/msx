@@ -16,49 +16,49 @@
     {
       "label": "Новости",
       "icon": "newspaper",
-      "action": "content:https://OMentor.github.io/msx/data/tv/news.json",
+      "action": "content:request:interaction:tv:news@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right",
       "extensionLabel": "6"
     },
     {
       "label": "Музыкальные",
       "icon": "music-note",
-      "action": "content:https://OMentor.github.io/msx/data/tv/music.json",
+      "action": "content:request:interaction:tv:music@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right",
       "extensionLabel": "10"
     },
     {
       "label": "Мультфильмы и дети",
       "icon": "child-care",
-      "action": "content:https://OMentor.github.io/msx/data/tv/kids.json",
+      "action": "content:request:interaction:tv:kids@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right",
       "extensionLabel": "5"
     },
     {
       "label": "Кино и сериалы",
       "icon": "movie",
-      "action": "content:https://OMentor.github.io/msx/data/tv/movies.json",
+      "action": "content:request:interaction:tv:movies@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right",
       "extensionLabel": "10"
     },
     {
       "label": "Развлекательные",
       "icon": "sentiment-satisfied",
-      "action": "content:https://OMentor.github.io/msx/data/tv/ent.json",
+      "action": "content:request:interaction:tv:ent@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right",
       "extensionLabel": "7"
     },
     {
       "label": "Познавательные",
       "icon": "school",
-      "action": "content:https://OMentor.github.io/msx/data/tv/know.json",
+      "action": "content:request:interaction:tv:know@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right",
       "extensionLabel": "7"
     },
     {
       "label": "Спорт",
       "icon": "sports-soccer",
-      "action": "content:https://OMentor.github.io/msx/data/tv/sport.json",
+      "action": "content:request:interaction:tv:sport@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right",
       "extensionLabel": "10"
     }

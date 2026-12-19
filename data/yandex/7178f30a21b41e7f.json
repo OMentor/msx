@@ -15,13 +15,13 @@
     {
       "label": "Видео",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/0678718ed03cdc1a.json",
+      "action": "content:request:interaction:yandex:0678718ed03cdc1a@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     },
     {
       "label": "Фото",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/b99a7103e08d568a.json",
+      "action": "content:request:interaction:yandex:b99a7103e08d568a@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     }
   ]

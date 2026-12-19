@@ -6,27 +6,37 @@
     {
       "icon": "movie",
       "label": "Фильмы",
-      "data": "https://OMentor.github.io/msx/data/movies.json"
+      "data": "request:interaction:movies@https://omentor.github.io/msx/plugin.html"
     },
     {
       "icon": "folder",
       "label": "Сериалы",
-      "data": "https://OMentor.github.io/msx/data/series.json"
+      "data": "request:interaction:series@https://omentor.github.io/msx/plugin.html"
+    },
+    {
+      "icon": "replay",
+      "label": "Продолжить",
+      "data": "request:interaction:continue@https://omentor.github.io/msx/plugin.html"
+    },
+    {
+      "icon": "check",
+      "label": "Просмотрено",
+      "data": "request:interaction:watched@https://omentor.github.io/msx/plugin.html"
     },
     {
       "icon": "live-tv",
       "label": "ТВ",
-      "data": "https://OMentor.github.io/msx/data/tv.json"
+      "data": "request:interaction:tv@https://omentor.github.io/msx/plugin.html"
     },
     {
       "icon": "cloud",
       "label": "Яндекс",
-      "data": "https://OMentor.github.io/msx/data/yandex.json"
+      "data": "request:interaction:yandex@https://omentor.github.io/msx/plugin.html"
     },
     {
       "icon": "settings",
       "label": "Настройки",
-      "data": "https://OMentor.github.io/msx/data/settings.json"
+      "data": "request:interaction:settings@https://omentor.github.io/msx/plugin.html"
     }
   ]
 }

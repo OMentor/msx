@@ -15,170 +15,290 @@
     {
       "label": "Barashek Shon i Chudische Lohmatoe 2026",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/223.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/223.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "3,4 ГБ",
-      "playerLabel": "Barashek Shon i Chudische Lohmatoe 2026"
+      "playerLabel": "Barashek Shon i Chudische Lohmatoe 2026",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Barbarian 2022",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/247.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/247.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "19,0 ГБ",
-      "playerLabel": "Barbarian 2022"
+      "playerLabel": "Barbarian 2022",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Best Pancakes In The County 2026",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/172.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/172.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "4,6 ГБ",
-      "playerLabel": "Best Pancakes In The County 2026"
+      "playerLabel": "Best Pancakes In The County 2026",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Bitva motorov 2026",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/227.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/227.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "16,4 ГБ",
-      "playerLabel": "Bitva motorov 2026"
+      "playerLabel": "Bitva motorov 2026",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Caught Stealing (2025)",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/180.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/180.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "21,9 ГБ",
-      "playerLabel": "Caught Stealing (2025)"
+      "playerLabel": "Caught Stealing (2025)",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Ditja tmy 2009",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/246.avi",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/246.avi@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "1,5 ГБ",
-      "playerLabel": "Ditja tmy 2009"
+      "playerLabel": "Ditja tmy 2009",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Heart Of The Beast 2026",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/183.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/183.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "19,4 ГБ",
-      "playerLabel": "Heart Of The Beast 2026"
+      "playerLabel": "Heart Of The Beast 2026",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "How to Rob a Bank 2026",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/222.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/222.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "9,1 ГБ",
-      "playerLabel": "How to Rob a Bank 2026"
+      "playerLabel": "How to Rob a Bank 2026",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Interstellar 2014 5xRus Eng",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/185.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/185.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "31,9 ГБ",
-      "playerLabel": "Interstellar 2014 5xRus Eng"
+      "playerLabel": "Interstellar 2014 5xRus Eng",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Krasniy selk 2025",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/226.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/226.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "5,8 ГБ",
-      "playerLabel": "Krasniy selk 2025"
+      "playerLabel": "Krasniy selk 2025",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Leto84BDRip1080p",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/245.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/245.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "11,7 ГБ",
-      "playerLabel": "Leto84BDRip1080p"
+      "playerLabel": "Leto84BDRip1080p",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "No Other Choice 2025 H 264",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/241.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/241.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "8,6 ГБ",
-      "playerLabel": "No Other Choice 2025 H 264"
+      "playerLabel": "No Other Choice 2025 H 264",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Project Hail Mary 2026",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/221.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/221.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "24,2 ГБ",
-      "playerLabel": "Project Hail Mary 2026"
+      "playerLabel": "Project Hail Mary 2026",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Steps 2026 H 264",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/225.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/225.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "5,2 ГБ",
-      "playerLabel": "Steps 2026 H 264"
+      "playerLabel": "Steps 2026 H 264",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "The Housemaid 2025 2xRus Eng",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/232.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/232.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "15,6 ГБ",
-      "playerLabel": "The Housemaid 2025 2xRus Eng"
+      "playerLabel": "The Housemaid 2025 2xRus Eng",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "The Odyssey 2026",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/194.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/194.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "18,4 ГБ",
-      "playerLabel": "The Odyssey 2026"
+      "playerLabel": "The Odyssey 2026",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "The Wrecking Crew 2026",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/195.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/195.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "14,2 ГБ",
-      "playerLabel": "The Wrecking Crew 2026"
+      "playerLabel": "The Wrecking Crew 2026",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Tropic Thunder 2008 by",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/196.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/196.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "19,9 ГБ",
-      "playerLabel": "Tropic Thunder 2008 by"
+      "playerLabel": "Tropic Thunder 2008 by",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Wicker 2026",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/197.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/197.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "12,1 ГБ",
-      "playerLabel": "Wicker 2026"
+      "playerLabel": "Wicker 2026",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Wildwood 2026",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/228.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/228.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "23,0 ГБ",
-      "playerLabel": "Wildwood 2026"
+      "playerLabel": "Wildwood 2026",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Zhivaya kniga 2026",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/224.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/224.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "3,5 ГБ",
-      "playerLabel": "Zhivaya kniga 2026"
+      "playerLabel": "Zhivaya kniga 2026",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Парни из женской общаги 2002",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/203.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/203.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "10,9 ГБ",
-      "playerLabel": "Парни из женской общаги 2002"
+      "playerLabel": "Парни из женской общаги 2002",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Рок-н-рольщик (2008) by",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/204.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/204.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "10,0 ГБ",
-      "playerLabel": "Рок-н-рольщик (2008) by"
+      "playerLabel": "Рок-н-рольщик (2008) by",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "С широко закрытыми глазами 1999 Rus Eng",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/244.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/244.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "7,8 ГБ",
-      "playerLabel": "С широко закрытыми глазами 1999 Rus Eng"
+      "playerLabel": "С широко закрытыми глазами 1999 Rus Eng",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     }
   ]
 }

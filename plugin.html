@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>MSX Companion</title>
+<script type="text/javascript" src="//msx.benzac.de/js/tvx-plugin.min.js"></script>
+<script type="text/javascript">
+/*
+ * MSX Companion plugin for omentor.github.io/msx
+ * ES5 only (Samsung Tizen browsers do not reliably support ES6).
+ *
+ * Features:
+ *  - persistent theme (dark / light) and player choice (via play:player storage)
+ *  - progress tracking + "watched 90%" marks
+ *  - "Continue watching" and "Watched" pages
+ *  - fresh (cache-busted) loading of static JSON pages -> list auto-refresh
+ */
+var PLUGIN_URL = "https://omentor.github.io/msx/plugin.html";
+var PLAY_URL = "http://msx.benzac.de/interaction/play.html";
+var BASE = "https://omentor.github.io/msx/data/";
+var THEME_KEY = "msx:theme";
+var AUTO_KEY = "msx:autoRefresh";
+var PLAYER_KEY = "play:player";
+var PROG_PREFIX = "msx:prog:";
+var PROG_INDEX = "msx:prog:index";
+var MAX_RECORDS = 120;
+
+var pageCache = {};
+var currentInfo = null;
+
+/* ---------- storage helpers ---------- */
+function sget(key, def) {
+    var v = null;
+    try {
+        if (typeof TVXServices !== "undefined" && TVXServices.storage) {
+            v = TVXServices.storage.getFullStr ? TVXServices.storage.getFullStr(key, null) : TVXServices.storage.get(key);
+        }
+    } catch (e) { v = null; }
+    if (v === null || v === undefined || v === "") {
+        try { v = window.localStorage.getItem(key); } catch (e2) { v = null; }
+    }
+    return (v === null || v === undefined || v === "") ? def : v;
+}
+function sset(key, value) {
+    var v = String(value);
+    try {
+        if (typeof TVXServices !== "undefined" && TVXServices.storage) {
+            TVXServices.storage.set(key, v);
+            return;
+        }
+    } catch (e) { /* fallback */ }
+    try { window.localStorage.setItem(key, v); } catch (e2) { /* ignore */ }
+}
+function sremove(key) {
+    try {
+        if (typeof TVXServices !== "undefined" && TVXServices.storage) TVXServices.storage.remove(key);
+    } catch (e) { /* fallback */ }
+    try { window.localStorage.removeItem(key); } catch (e2) { /* ignore */ }
+}
+function hashKey(s) {
+    var h = 0, i;
+    for (i = 0; i < s.length; i++) { h = (h * 31 + s.charCodeAt(i)) | 0; }
+    return (h >>> 0).toString(36);
+}
+function getTheme() { return sget(THEME_KEY, "dark") === "light" ? "light" : "dark"; }
+function getPlayer() { return sget(PLAYER_KEY, "auto") || "auto"; }
+function getAuto() { return sget(AUTO_KEY, "true") !== "false"; }
+function themeColor() { return getTheme() === "light" ? "msx-white-soft" : "msx-black-soft"; }
+
+/* ---------- progress ---------- */
+function getIndex() {
+    var raw = sget(PROG_INDEX, "[]"), arr;
+    try { arr = JSON.parse(raw); } catch (e) { arr = []; }
+    return (arr && arr instanceof Array) ? arr : [];
+}
+function setIndex(arr) { sset(PROG_INDEX, JSON.stringify(arr.slice(0, MAX_RECORDS))); }
+function getProg(url) {
+    var raw = sget(PROG_PREFIX + hashKey(url), null), o;
+    if (!raw) return null;
+    try { o = JSON.parse(raw); } catch (e) { return null; }
+    return o;
+}
+function setProg(url, rec) {
+    sset(PROG_PREFIX + hashKey(url), JSON.stringify(rec));
+    var idx = getIndex(), pos = -1, i;
+    for (i = 0; i < idx.length; i++) { if (idx[i] === url) { pos = i; break; } }
+    if (pos >= 0) idx.splice(pos, 1);
+    idx.unshift(url);
+    setIndex(idx);
+}
+function allProgs() {
+    var idx = getIndex(), out = [], i, r;
+    for (i = 0; i < idx.length; i++) {
+        r = getProg(idx[i]);
+        if (r) out.push(r);
+    }
+    return out;
+}
+function realUrl(url) {
+    if (!url) return url;
+    if (url.indexOf("url=") >= 0) {
+        var q = url.split("?")[1];
+        if (q) {
+            var parts = q.split("&"), i, p;
+            for (i = 0; i < parts.length; i++) {
+                p = parts[i];
+                if (p.indexOf("url=") === 0) {
+                    try { return decodeURIComponent(p.substr(4)); } catch (e) { return p.substr(4); }
+                }
+            }
+        }
+    }
+    return url;
+}
+function num(v, def) {
+    var n = parseFloat(v);
+    return isNaN(n) ? def : n;
+}
+function saveProgress(info, state) {
+    if (!info || !info.url) return;
+    var url = realUrl(info.url);
+    if (!url || url.indexOf(".m3u8") >= 0 || url.indexOf("yandex") >= 0) return;
+    var pos = num(state && state.position, 0);
+    var dur = num(state && state.duration, 0);
+    var old = getProg(url);
+    if (!dur && old) dur = num(old.duration, 0);
+    if (dur <= 0) return; /* live streams / unknown length are not tracked */
+    var ratio = dur > 0 ? pos / dur : 0;
+    var watched = (old && old.watched === true) || ratio >= 0.9 || (state && state.ended === true) || pos >= dur - 5;
+    var rec = {
+        url: url,
+        label: info.label || (old && old.label) || url.split("/").pop(),
+        position: Math.max(0, Math.floor(pos)),
+        duration: Math.floor(dur),
+        watched: watched,
+        updated: Date.now()
+    };
+    setProg(url, rec);
+}
+function isWatched(url) {
+    var r = getProg(realUrl(url));
+    return !!(r && r.watched);
+}
+function fmtTime(sec) {
+    sec = Math.max(0, Math.floor(num(sec, 0)));
+    var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+    if (h > 0) return h + ":" + (m < 10 ? "0" : "") + m + ":" + (s < 10 ? "0" : "") + s;
+    return m + ":" + (s < 10 ? "0" : "") + s;
+}
+
+/* ---------- actions / pages ---------- */
+function playAction(url) {
+    if (!url || url.indexOf("@") >= 0) return "video:" + url;
+    return "video:resolve:request:interaction:" + url + "@" + PLAY_URL;
+}
+function basePage(name, headline, items) {
+    return {
+        name: name,
+        type: "list",
+        headline: headline,
+        cache: false,
+        restore: true,
+        template: {
+            type: "control",
+            layout: "0,0,12,1",
+            color: themeColor(),
+            icon: "live-tv",
+            progress: -1
+        },
+        items: items
+    };
+}
+function choice(label, icon, actionName, selected) {
+    return {
+        label: label,
+        icon: icon,
+        action: "interaction:commit",
+        data: { action: actionName },
+        extensionIcon: selected ? "check" : "blank"
+    };
+}
+function buildSettings() {
+    var theme = getTheme(), player = getPlayer(), auto = getAuto();
+    var items = [
+        choice("Тема: тёмная", "dark-mode", "theme:dark", theme === "dark"),
+        choice("Тема: светлая", "light-mode", "theme:light", theme === "light"),
+        { type: "separator", label: "Плеер (сохраняется автоматически)" },
+        choice("Плеер: авто (системный на ТВ)", "settings", "player:auto", player === "auto"),
+        choice("Плеер: HTML5X", "smart-display", "player:html5x", player === "html5x"),
+        choice("Плеер: HLS (hls.js)", "ondemand-video", "player:hls", player === "hls"),
+        choice("Плеер: Shaka", "smart-display", "player:shaka", player === "shaka"),
+        choice("Плеер: Video.js", "smart-display", "player:videojs", player === "videojs"),
+        choice("Плеер: DASH", "smart-display", "player:dash", player === "dash"),
+        choice("Плеер: системный Samsung", "tv", "player:samsung", player === "samsung"),
+        { type: "separator", label: "Список и история" },
+        choice("Обновлять список при включении ТВ", "refresh", "autorefresh:toggle", auto),
+        { label: "Обновить список сейчас", icon: "refresh", action: "interaction:commit", data: { action: "refresh" } },
+        { label: "Очистить историю просмотра", icon: "delete", action: "interaction:commit", data: { action: "history:clear" } },
+        { label: "О меню", icon: "info-outline", action: "info:Меню GitHub Pages. Фильмы/сериалы по LAN через MiniDLNA. ТВ и Яндекс.Диск — интернет." }
+    ];
+    return basePage("Настройки", "Настройки", items);
+}
+function progressItem(r) {
+    var pct = r.duration > 0 ? Math.floor(100 * r.position / r.duration) : 0;
+    var item = {
+        label: r.label + (r.watched ? " ✓" : " (" + pct + "%)"),
+        icon: r.watched ? "check" : "play-circle-filled",
+        action: playAction(r.url),
+        extensionLabel: fmtTime(r.position) + " / " + fmtTime(r.duration),
+        playerLabel: r.label
+    };
+    item.properties = r.watched ?
+        { "resume:key": "url", "resume:position": "none" } :
+        { "resume:key": "url", "resume:position": String(r.position) };
+    return item;
+}
+function buildContinue() {
+    var recs = allProgs(), out = [], i, r;
+    recs.sort(function (a, b) { return b.updated - a.updated; });
+    for (i = 0; i < recs.length && out.length < 30; i++) {
+        r = recs[i];
+        if (r.watched) continue;
+        if (r.position < 10 || r.duration <= 0) continue;
+        if (r.position / r.duration >= 0.95) continue;
+        out.push(progressItem(r));
+    }
+    if (!out.length) out.push({ type: "default", label: "Нет незавершённых", icon: "info", action: "info:Начните просмотр — здесь появится продолжение." });
+    return basePage("Продолжить", "Продолжить просмотр", out);
+}
+function buildWatched() {
+    var recs = allProgs(), out = [], i, r;
+    recs.sort(function (a, b) { return b.updated - a.updated; });
+    for (i = 0; i < recs.length && out.length < 30; i++) {
+        r = recs[i];
+        if (!r.watched) continue;
+        out.push(progressItem(r));
+    }
+    if (!out.length) out.push({ type: "default", label: "Просмотренных нет", icon: "info", action: "info:Отметка ставится на 90% или в конце фильма." });
+    return basePage("Просмотрено", "Просмотрено", out);
+}
+
+/* ---------- static page loader / transformer ---------- */
+function loadPage(file, callback, force) {
+    if (!force && pageCache[file]) { callback(pageCache[file]); return; }
+    var xhr = null;
+    try { xhr = new XMLHttpRequest(); } catch (e) { callback(null); return; }
+    try {
+        xhr.open("GET", BASE + file + "?v=" + Date.now(), true);
+        xhr.onreadystatechange = function () {
+            if (xhr.readyState !== 4) return;
+            if (xhr.status !== 200 && xhr.status !== 0) { callback(null); return; }
+            var obj = null;
+            try { obj = JSON.parse(xhr.responseText); } catch (e2) { callback(null); return; }
+            pageCache[file] = obj;
+            callback(obj);
+        };
+        xhr.send();
+    } catch (e3) { callback(null); }
+}
+function applyTheme(obj) {
+    if (!obj) return;
+    var color = themeColor();
+    if (obj.template) obj.template.color = color;
+    if (obj.pages) {
+        for (var i = 0; i < obj.pages.length; i++) {
+            if (obj.pages[i] && obj.pages[i].template) obj.pages[i].template.color = color;
+        }
+    }
+}
+function decorateItem(item, skipProgress) {
+    if (!item) return;
+    var a = item.action, prefix = "content:" + BASE, rest, m, mediaUrl = null;
+    if (typeof a === "string" && a.indexOf(prefix) === 0) {
+        rest = a.substr(prefix.length);
+        m = /^folders\/([^\/]+)\.json$/.exec(rest);
+        if (m) { item.action = "content:request:interaction:folder:" + m[1] + "@" + PLUGIN_URL; a = item.action; }
+        else {
+            m = /^yandex\/([^\/]+)\.json$/.exec(rest);
+            if (m) { item.action = "content:request:interaction:yandex:" + m[1] + "@" + PLUGIN_URL; a = item.action; }
+            else {
+                m = /^tv\/([^\/]+)\.json$/.exec(rest);
+                if (m) { item.action = "content:request:interaction:tv:" + m[1] + "@" + PLUGIN_URL; a = item.action; }
+            }
+        }
+    }
+    if (typeof a === "string" && a.indexOf("video:") === 0 && a.indexOf("resolve:request") < 0) {
+        var url = a.substr(6);
+        mediaUrl = realUrl(url);
+        item.action = playAction(url);
+        if (!skipProgress) {
+            var p = item.properties || {};
+            if (!p["resume:key"]) p["resume:key"] = "url";
+            if (!p["trigger:90%"]) p["trigger:90%"] = "shot:execute:video:request:interaction:markwatched@" + PLUGIN_URL;
+            if (!p["trigger:stop"]) p["trigger:stop"] = "execute:video:request:interaction:progress@" + PLUGIN_URL;
+            item.properties = p;
+        }
+        a = item.action;
+    }
+    if (mediaUrl && isWatched(mediaUrl)) item.extensionIcon = "check";
+}
+function transform(obj, skipProgress) {
+    if (!obj) return obj;
+    obj.cache = false;
+    applyTheme(obj);
+    var i, j;
+    if (obj.items) { for (i = 0; i < obj.items.length; i++) decorateItem(obj.items[i], skipProgress); }
+    if (obj.pages) {
+        for (i = 0; i < obj.pages.length; i++) {
+            if (obj.pages[i] && obj.pages[i].items) {
+                for (j = 0; j < obj.pages[i].items.length; j++) decorateItem(obj.pages[i].items[j], skipProgress);
+            }
+        }
+    }
+    return obj;
+}
+
+/* ---------- handler ---------- */
+function CompanionHandler() {
+    var self = this;
+
+    this.init = function () { /* no-op */ };
+    this.ready = function () { /* no-op */ };
+
+    this.handleEvent = function (data) {
+        var d = data || {}, ev = d.event;
+        if (ev === "video:load") {
+            currentInfo = d.info || null;
+            if (d.data) saveProgress(currentInfo, d.data);
+        } else if (ev === "video:play" || ev === "video:pause" || ev === "video:stop" || ev === "video:seek") {
+            if (d.data) saveProgress(currentInfo || d.info || null, d.data);
+        } else if (ev === "app:resume") {
+            if (getAuto()) {
+                pageCache = {};
+                try { TVXInteractionPlugin.executeAction("reload:content"); } catch (e) { /* ignore */ }
+            }
+        }
+    };
+
+    this.handleData = function (data) {
+        var d = data || {};
+        var payload = d.data || {};
+        var action = payload.action || d.action || d.message || "";
+        if (typeof action === "string") {
+            if (action === "theme:dark" || action === "theme:light") {
+                sset(THEME_KEY, action.substr(6));
+                pageCache = {};
+                try { TVXInteractionPlugin.executeAction("reload:content"); } catch (e) { /* ignore */ }
+                return;
+            }
+            if (action.indexOf("player:") === 0) {
+                sset(PLAYER_KEY, action.substr(7));
+                try { TVXInteractionPlugin.executeAction("reload:content"); } catch (e) { /* ignore */ }
+                return;
+            }
+            if (action === "autorefresh:toggle") {
+                sset(AUTO_KEY, getAuto() ? "false" : "true");
+                try { TVXInteractionPlugin.executeAction("reload:content"); } catch (e) { /* ignore */ }
+                return;
+            }
+            if (action === "refresh") {
+                pageCache = {};
+                try { TVXInteractionPlugin.executeAction("reload:content"); } catch (e) { /* ignore */ }
+                return;
+            }
+            if (action === "history:clear") {
+                var idx = getIndex(), i;
+                for (i = 0; i < idx.length; i++) sremove(PROG_PREFIX + hashKey(idx[i]));
+                sremove(PROG_INDEX);
+                try { TVXInteractionPlugin.executeAction("reload:content"); } catch (e) { /* ignore */ }
+                return;
+            }
+        }
+        /* Progress reports sent by trigger actions (execute:video:request:interaction:...). */
+        var info = d.info || payload.info || (payload.data && payload.data.info);
+        var state = (payload.data && payload.data.data) || d.state || payload.state || null;
+        if (info && info.url) {
+            saveProgress(info, state || {});
+            if (d.info && d.info.url) currentInfo = d.info;
+        }
+    };
+
+    this.handleRequest = function (dataId, data, callback) {
+        if (dataId === "settings") { callback(buildSettings()); return; }
+        if (dataId === "continue") { callback(buildContinue()); return; }
+        if (dataId === "watched") { callback(buildWatched()); return; }
+        if (dataId === "markwatched" || dataId === "progress") { callback({}); return; }
+        if (dataId === "refresh") {
+            pageCache = {};
+            try { TVXInteractionPlugin.executeAction("reload:content"); } catch (e) { /* ignore */ }
+            callback(buildSettings());
+            return;
+        }
+        var file = null, skip = false;
+        if (dataId === "movies") file = "movies.json";
+        else if (dataId === "series") file = "series.json";
+        else if (dataId === "tv") { file = "tv.json"; skip = true; }
+        else if (dataId === "yandex") file = "yandex.json";
+        else if (dataId.indexOf("folder:") === 0) file = "folders/" + dataId.substr(7) + ".json";
+        else if (dataId.indexOf("tv:") === 0) { file = "tv/" + dataId.substr(3) + ".json"; skip = true; }
+        else if (dataId.indexOf("yandex:") === 0) file = "yandex/" + dataId.substr(7) + ".json";
+
+        if (!file) { callback(null); return; }
+        loadPage(file, function (obj) { callback(obj ? transform(obj, skip) : null); });
+    };
+}
+
+TVXPluginTools.onReady(function () {
+    TVXInteractionPlugin.setupHandler(new CompanionHandler());
+    TVXInteractionPlugin.init();
+});
+</script>
+</head>
+<body style="margin:0;background:transparent;"></body>
+</html>

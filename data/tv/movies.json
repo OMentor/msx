@@ -16,52 +16,52 @@
     {
       "label": "КИНОТВ (576p)",
       "icon": "live-tv",
-      "action": "video:https://vod.tuva.ru/kinotv/index.m3u8"
+      "action": "video:resolve:request:interaction:https://vod.tuva.ru/kinotv/index.m3u8@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "Kino 24 (720p)",
       "icon": "live-tv",
-      "action": "video:http://sirius.greenhosting.ru/Kino24Ru/video.m3u8"
+      "action": "video:resolve:request:interaction:http://sirius.greenhosting.ru/Kino24Ru/video.m3u8@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "Star Cinema",
       "icon": "live-tv",
-      "action": "video:https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8"
+      "action": "video:resolve:request:interaction:https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "Velvet. European Movies (1080p)",
       "icon": "live-tv",
-      "action": "video:https://cdn.rostelekom-tv.xyz/live/LQ3j0n7j0Kq4OQm8.m3u8"
+      "action": "video:resolve:request:interaction:https://cdn.rostelekom-tv.xyz/live/LQ3j0n7j0Kq4OQm8.m3u8@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "ANTENNA 2000s Movies",
       "icon": "live-tv",
-      "action": "video:https://live.antenna-tv.com/2000s/index.m3u8"
+      "action": "video:resolve:request:interaction:https://live.antenna-tv.com/2000s/index.m3u8@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "ANTENNA 70s Movies",
       "icon": "live-tv",
-      "action": "video:https://live.antenna-tv.com/70s/index.m3u8"
+      "action": "video:resolve:request:interaction:https://live.antenna-tv.com/70s/index.m3u8@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "ANTENNA 80s Movies",
       "icon": "live-tv",
-      "action": "video:https://live.antenna-tv.com/80s/index.m3u8"
+      "action": "video:resolve:request:interaction:https://live.antenna-tv.com/80s/index.m3u8@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "ANTENNA Disaster Movies",
       "icon": "live-tv",
-      "action": "video:https://live.antenna-tv.com/katastrofy/index.m3u8"
+      "action": "video:resolve:request:interaction:https://live.antenna-tv.com/katastrofy/index.m3u8@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "ANTENNA German Cinema",
       "icon": "live-tv",
-      "action": "video:https://live.antenna-tv.com/nemeckoe/index.m3u8"
+      "action": "video:resolve:request:interaction:https://live.antenna-tv.com/nemeckoe/index.m3u8@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "ANTENNA History Movies",
       "icon": "live-tv",
-      "action": "video:https://live.antenna-tv.com/istoriya/index.m3u8"
+      "action": "video:resolve:request:interaction:https://live.antenna-tv.com/istoriya/index.m3u8@http://msx.benzac.de/interaction/play.html"
     }
   ]
 }

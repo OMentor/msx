@@ -15,19 +15,19 @@
     {
       "label": "Из Загса",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/3408d7d1a1d7e0bc.json",
+      "action": "content:request:interaction:yandex:3408d7d1a1d7e0bc@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     },
     {
       "label": "с телефонов",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/536c52908b848b95.json",
+      "action": "content:request:interaction:yandex:536c52908b848b95@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     },
     {
       "label": "фото",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/654df7bbf96f3573.json",
+      "action": "content:request:interaction:yandex:654df7bbf96f3573@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     }
   ]

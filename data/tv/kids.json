@@ -16,27 +16,27 @@
     {
       "label": "ANTENNA Cartoons",
       "icon": "live-tv",
-      "action": "video:https://live.antenna-tv.com/multfilmy/index.m3u8"
+      "action": "video:resolve:request:interaction:https://live.antenna-tv.com/multfilmy/index.m3u8@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "ANTENNA Anime",
       "icon": "live-tv",
-      "action": "video:https://live.antenna-tv.com/anime/index.m3u8"
+      "action": "video:resolve:request:interaction:https://live.antenna-tv.com/anime/index.m3u8@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "Baby Time (576p)",
       "icon": "live-tv",
-      "action": "video:https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv"
+      "action": "video:resolve:request:interaction:https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "ANTENNA Kids",
       "icon": "live-tv",
-      "action": "video:https://live.antenna-tv.com/detskoe/index.m3u8"
+      "action": "video:resolve:request:interaction:https://live.antenna-tv.com/detskoe/index.m3u8@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "Cartoon Classics",
       "icon": "live-tv",
-      "action": "video:http://88.218.242.237:8001/Cartoon_Classics"
+      "action": "video:resolve:request:interaction:http://88.218.242.237:8001/Cartoon_Classics@http://msx.benzac.de/interaction/play.html"
     }
   ]
 }

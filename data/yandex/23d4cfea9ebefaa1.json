@@ -15,7 +15,7 @@
     {
       "label": "Видео",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/ef7212b8780b4895.json",
+      "action": "content:request:interaction:yandex:ef7212b8780b4895@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     }
   ]

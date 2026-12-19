@@ -15,13 +15,13 @@
     {
       "label": "июнь 2022",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/880b432ed931abd2.json",
+      "action": "content:request:interaction:yandex:880b432ed931abd2@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     },
     {
       "label": "Крестины Леры",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/9828616d493471cb.json",
+      "action": "content:request:interaction:yandex:9828616d493471cb@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     },
     {

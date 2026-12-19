@@ -15,72 +15,122 @@
     {
       "label": "Golden Axe S01E01",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/230.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/230.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "653,9 МБ",
-      "playerLabel": "Golden Axe S01E01"
+      "playerLabel": "Golden Axe S01E01",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Golden Axe S01E010",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/235.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/235.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "895,3 МБ",
-      "playerLabel": "Golden Axe S01E010"
+      "playerLabel": "Golden Axe S01E010",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Golden Axe S01E02",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/238.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/238.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "867,6 МБ",
-      "playerLabel": "Golden Axe S01E02"
+      "playerLabel": "Golden Axe S01E02",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Golden Axe S01E03",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/236.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/236.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "717,3 МБ",
-      "playerLabel": "Golden Axe S01E03"
+      "playerLabel": "Golden Axe S01E03",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Golden Axe S01E04",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/233.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/233.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "790,4 МБ",
-      "playerLabel": "Golden Axe S01E04"
+      "playerLabel": "Golden Axe S01E04",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Golden Axe S01E05",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/234.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/234.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "766,2 МБ",
-      "playerLabel": "Golden Axe S01E05"
+      "playerLabel": "Golden Axe S01E05",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Golden Axe S01E06",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/237.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/237.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "757,6 МБ",
-      "playerLabel": "Golden Axe S01E06"
+      "playerLabel": "Golden Axe S01E06",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Golden Axe S01E07",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/239.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/239.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "807,8 МБ",
-      "playerLabel": "Golden Axe S01E07"
+      "playerLabel": "Golden Axe S01E07",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Golden Axe S01E08",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/231.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/231.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "715,9 МБ",
-      "playerLabel": "Golden Axe S01E08"
+      "playerLabel": "Golden Axe S01E08",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Golden Axe S01E09",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/240.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/240.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "781,0 МБ",
-      "playerLabel": "Golden Axe S01E09"
+      "playerLabel": "Golden Axe S01E09",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     }
   ]
 }

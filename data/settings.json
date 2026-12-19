@@ -13,36 +13,14 @@
   },
   "items": [
     {
-      "label": "Тема: тёмная",
-      "icon": "dark-mode",
-      "action": "info:Тёмная тема используется по умолчанию. Для полноценного переключателя светлой/тёмной темы добавлю interaction plugin с сохранением в localStorage.",
-      "extensionLabel": "по умолчанию"
+      "label": "Открыть настройки",
+      "icon": "settings",
+      "action": "content:request:interaction:settings@https://omentor.github.io/msx/plugin.html"
     },
     {
-      "label": "Тема: светлая",
-      "icon": "light-mode",
-      "action": "info:Светлую тему можно сделать вторым набором стилей/фонов. Скажите — подключу переключатель."
-    },
-    {
-      "label": "Плеер: встроенный MSX",
-      "icon": "play-circle-filled",
-      "action": "info:Сейчас видео открывается встроенным плеером MSX (video:). Это основной вариант.",
-      "extensionLabel": "сейчас"
-    },
-    {
-      "label": "Плеер: альтернативный (HTML5X/HLS)",
-      "icon": "smart-display",
-      "action": "info:Второй плеер можно подключить для проблемных HLS/форматов. Нужен plugin-обработчик. Скажите какой вариант нужен — подключу."
-    },
-    {
-      "label": "Обновить меню",
+      "label": "Обновить список",
       "icon": "refresh",
-      "action": "reload:content"
-    },
-    {
-      "label": "О Media Station X",
-      "icon": "info-outline",
-      "action": "info:Меню: GitHub Pages (OMentor.github.io/msx). Фильмы/сериалы: MiniDLNA роутера по LAN. ТВ/Яндекс.Диск: интернет-ссылки."
+      "action": "content:request:interaction:refresh@https://omentor.github.io/msx/plugin.html"
     }
   ]
 }

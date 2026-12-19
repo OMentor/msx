@@ -27,32 +27,57 @@
     {
       "label": "IMG_3909.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/3396a29890988890195f39abce88b7b4420d3892b1ae3ca2596a1229881e38a9/6b269d1a/uLaQpEDUdxTvwyeOh8Nv30X2wuYaziyO5sYfvZPmo1JYODRJuZHoFpWT9FgLQjV26JeqqKkuZNUNFXnEu99w1A%3D%3D?uid=0&filename=IMG_3909.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=8066652&hid=505fccd580b2b6e6ec80e362f9b6b6e9&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=0f27ba6e09cd24c7a65ac5dda3699a8f",
-      "extensionLabel": "7,7 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/3396a29890988890195f39abce88b7b4420d3892b1ae3ca2596a1229881e38a9/6b269d1a/uLaQpEDUdxTvwyeOh8Nv30X2wuYaziyO5sYfvZPmo1JYODRJuZHoFpWT9FgLQjV26JeqqKkuZNUNFXnEu99w1A%3D%3D?uid=0&filename=IMG_3909.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=8066652&hid=505fccd580b2b6e6ec80e362f9b6b6e9&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=0f27ba6e09cd24c7a65ac5dda3699a8f@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "7,7 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3910.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/19bf1824f1c1a637ecabab0e81ac7beb3651c0e6bc8c2078a00f0c5076fdb9c0/6b269d1a/uLaQpEDUdxTvwyeOh8Nv34BLw2HdEVbHRx6GHIvlncby9nU9_ymIaeXxmhWd7eDUoTJ3kMBu7MMVxr7TaLi2EA%3D%3D?uid=0&filename=IMG_3910.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=119799093&hid=4e9fa242145e9079eca53830f93ae313&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=185fb21186d5a89fb1a671cc8956f1a4",
-      "extensionLabel": "114,2 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/19bf1824f1c1a637ecabab0e81ac7beb3651c0e6bc8c2078a00f0c5076fdb9c0/6b269d1a/uLaQpEDUdxTvwyeOh8Nv34BLw2HdEVbHRx6GHIvlncby9nU9_ymIaeXxmhWd7eDUoTJ3kMBu7MMVxr7TaLi2EA%3D%3D?uid=0&filename=IMG_3910.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=119799093&hid=4e9fa242145e9079eca53830f93ae313&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=185fb21186d5a89fb1a671cc8956f1a4@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "114,2 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3911.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/851356f1fd05d997be9ed46b08554d15cbd54bd4112fa22b0506256ca0cfd4b1/6b269d1a/uLaQpEDUdxTvwyeOh8Nv360ItB76BRYqOGULS0uw-q5bbnW4kBKLdJUJ8vuFSiA7OtkUXQXu9TbBF1Czz-cLHA%3D%3D?uid=0&filename=IMG_3911.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=202733908&hid=9f2e1c69332e647152d8dce1caeeec9d&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=d217ed41fb8357e0bf699bd8864241a7",
-      "extensionLabel": "193,3 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/851356f1fd05d997be9ed46b08554d15cbd54bd4112fa22b0506256ca0cfd4b1/6b269d1a/uLaQpEDUdxTvwyeOh8Nv360ItB76BRYqOGULS0uw-q5bbnW4kBKLdJUJ8vuFSiA7OtkUXQXu9TbBF1Czz-cLHA%3D%3D?uid=0&filename=IMG_3911.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=202733908&hid=9f2e1c69332e647152d8dce1caeeec9d&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=d217ed41fb8357e0bf699bd8864241a7@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "193,3 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3912.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/6270eaa1a7c8de94bcd69cca1d0473fb34078f294b8f568d1f1fc5e45894081f/6b269d1a/uLaQpEDUdxTvwyeOh8Nv3yh_2l1BxGGtFWryNMkMQ7p6ayFxdEF3sEaUrt7-VWJR1BRh4qVi2udVgo_EY5lVpQ%3D%3D?uid=0&filename=IMG_3912.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=146130760&hid=fe23170c4010151292b1ceac5de6afdf&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=36cdda44a2fb298659d303a35c8c11a6",
-      "extensionLabel": "139,4 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/6270eaa1a7c8de94bcd69cca1d0473fb34078f294b8f568d1f1fc5e45894081f/6b269d1a/uLaQpEDUdxTvwyeOh8Nv3yh_2l1BxGGtFWryNMkMQ7p6ayFxdEF3sEaUrt7-VWJR1BRh4qVi2udVgo_EY5lVpQ%3D%3D?uid=0&filename=IMG_3912.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=146130760&hid=fe23170c4010151292b1ceac5de6afdf&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=36cdda44a2fb298659d303a35c8c11a6@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "139,4 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3913.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/9d7c0e2abce395d4d644b31b3860217882dc5d44a606e6e802355429bba4496e/6b269d1a/uLaQpEDUdxTvwyeOh8Nv3was553PeJmvYw1bdEBMoizOjfDKVsI59vXoaD5mIyKqHTF9cBR5Z4JM0syfQRxXwQ%3D%3D?uid=0&filename=IMG_3913.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=59459320&hid=425f3c49264a5efdf2a6b0878e101cce&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=d8bd113d78d3475d1003f362dd84616d",
-      "extensionLabel": "56,7 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/9d7c0e2abce395d4d644b31b3860217882dc5d44a606e6e802355429bba4496e/6b269d1a/uLaQpEDUdxTvwyeOh8Nv3was553PeJmvYw1bdEBMoizOjfDKVsI59vXoaD5mIyKqHTF9cBR5Z4JM0syfQRxXwQ%3D%3D?uid=0&filename=IMG_3913.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=59459320&hid=425f3c49264a5efdf2a6b0878e101cce&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=d8bd113d78d3475d1003f362dd84616d@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "56,7 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3922.jpeg",
@@ -75,44 +100,79 @@
     {
       "label": "IMG_3941.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/37fccb3f4b05265203b1591d0463a8ede8cc292aeccde80f7f84f34b7e113a42/6b269d1a/uLaQpEDUdxTvwyeOh8Nv36HjY5BGAeod-D7NSn-tceXocflx087QqxCZEM0FOcy_nqMQqgd-g-kw8yn7OjlqjQ%3D%3D?uid=0&filename=IMG_3941.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=63804870&hid=26477a3df7da6ebec20844479eee3606&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=0db68198b99688679ad22b7a41212415",
-      "extensionLabel": "60,8 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/37fccb3f4b05265203b1591d0463a8ede8cc292aeccde80f7f84f34b7e113a42/6b269d1a/uLaQpEDUdxTvwyeOh8Nv36HjY5BGAeod-D7NSn-tceXocflx087QqxCZEM0FOcy_nqMQqgd-g-kw8yn7OjlqjQ%3D%3D?uid=0&filename=IMG_3941.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=63804870&hid=26477a3df7da6ebec20844479eee3606&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=0db68198b99688679ad22b7a41212415@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "60,8 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3942.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/d293277146c9710778eeb66e4c1424528f9ad8e564c7ccb27561f48220805ae6/6b269d1a/uLaQpEDUdxTvwyeOh8Nv34ihR_-Mo79lUSlU3-SfhhxJFKICDDWnM9NQ0-DMJH6_27J1g6SCEbGTNAaiRqcNFA%3D%3D?uid=0&filename=IMG_3942.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=40092658&hid=37ba6524895da6e66bd1c910826cbeba&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=647696f7b4fd6b26db29de1bfedc144d",
-      "extensionLabel": "38,2 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/d293277146c9710778eeb66e4c1424528f9ad8e564c7ccb27561f48220805ae6/6b269d1a/uLaQpEDUdxTvwyeOh8Nv34ihR_-Mo79lUSlU3-SfhhxJFKICDDWnM9NQ0-DMJH6_27J1g6SCEbGTNAaiRqcNFA%3D%3D?uid=0&filename=IMG_3942.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=40092658&hid=37ba6524895da6e66bd1c910826cbeba&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=647696f7b4fd6b26db29de1bfedc144d@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "38,2 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3943.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/47622d1bd3e0f9f384267eac6741edcca8cead20e15b71e61548e35b992e947c/6b269d1a/uLaQpEDUdxTvwyeOh8Nv32s_RJp6n0DYAoRZPxmuEh2belMq4kbPaR2FXbVZ628k2U91YaGnuiDMzHvRJFI3Lw%3D%3D?uid=0&filename=IMG_3943.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=27300956&hid=46070a22cf8ebd37795902863d2e3cdd&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=9d8d197abaa42d0103d96f9d7dc58c7c",
-      "extensionLabel": "26,0 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/47622d1bd3e0f9f384267eac6741edcca8cead20e15b71e61548e35b992e947c/6b269d1a/uLaQpEDUdxTvwyeOh8Nv32s_RJp6n0DYAoRZPxmuEh2belMq4kbPaR2FXbVZ628k2U91YaGnuiDMzHvRJFI3Lw%3D%3D?uid=0&filename=IMG_3943.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=27300956&hid=46070a22cf8ebd37795902863d2e3cdd&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=9d8d197abaa42d0103d96f9d7dc58c7c@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "26,0 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3944.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/72ae3e66d2b00ff3c1e1d9c47faafdc85af4279e2a55ba4aeea3590cc22ac2e5/6b269d1a/uLaQpEDUdxTvwyeOh8Nv34jPK343uwM2IFZZMNdaUzSo_TPG2Uc-4CDP05D_gGJsthjVl7WzCRxbJtKqGLVogw%3D%3D?uid=0&filename=IMG_3944.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=182153558&hid=34f5073af65c913f5d116fcc5a75564b&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=955e65cc6abe27200004765167074e79",
-      "extensionLabel": "173,7 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/72ae3e66d2b00ff3c1e1d9c47faafdc85af4279e2a55ba4aeea3590cc22ac2e5/6b269d1a/uLaQpEDUdxTvwyeOh8Nv34jPK343uwM2IFZZMNdaUzSo_TPG2Uc-4CDP05D_gGJsthjVl7WzCRxbJtKqGLVogw%3D%3D?uid=0&filename=IMG_3944.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=182153558&hid=34f5073af65c913f5d116fcc5a75564b&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=955e65cc6abe27200004765167074e79@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "173,7 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3945.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/13cf684100ca245ad73dd140d2cdd5754e1cb42d1edd2e5ac52815b680f22faf/6b269d1a/uLaQpEDUdxTvwyeOh8Nv3yP8hs_GSgDoI_T7FTDwdqAlWiBeQzWchIQHI_TM-WeZQFckMKeFatItFqyXUn7WdA%3D%3D?uid=0&filename=IMG_3945.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=230989744&hid=09f83c278f7480ce97e4071cd9684bf9&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=ba7b6533c62e1b237b8da76fed6324a6",
-      "extensionLabel": "220,3 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/13cf684100ca245ad73dd140d2cdd5754e1cb42d1edd2e5ac52815b680f22faf/6b269d1a/uLaQpEDUdxTvwyeOh8Nv3yP8hs_GSgDoI_T7FTDwdqAlWiBeQzWchIQHI_TM-WeZQFckMKeFatItFqyXUn7WdA%3D%3D?uid=0&filename=IMG_3945.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=230989744&hid=09f83c278f7480ce97e4071cd9684bf9&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=ba7b6533c62e1b237b8da76fed6324a6@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "220,3 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3946.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/e3ca3d38261592c693c8e50d412656d6f7c1189f84c0c50100ddbabb1307b035/6b269d1a/uLaQpEDUdxTvwyeOh8Nv37qZMo76-oMrsqNLu0QN3AYRNS5vSUSvpnw5wnNUosZz2voFZGhoKXa70Gpm3IVgWg%3D%3D?uid=0&filename=IMG_3946.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=347168309&hid=786148582b4097412564acdbab0e0480&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=b7fa14e5a3f76fd6068597f1864fb44a",
-      "extensionLabel": "331,1 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/e3ca3d38261592c693c8e50d412656d6f7c1189f84c0c50100ddbabb1307b035/6b269d1a/uLaQpEDUdxTvwyeOh8Nv37qZMo76-oMrsqNLu0QN3AYRNS5vSUSvpnw5wnNUosZz2voFZGhoKXa70Gpm3IVgWg%3D%3D?uid=0&filename=IMG_3946.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=347168309&hid=786148582b4097412564acdbab0e0480&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=b7fa14e5a3f76fd6068597f1864fb44a@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "331,1 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3948.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/7dcdc5abbb5489ff27d8d10dcf3064b1f4054fbf83a7d4802807d32f1c3a7d59/6b269d1a/uLaQpEDUdxTvwyeOh8Nv3xjbV57RUc5FNx5bTBHHK1TzcXvyDKvW6th3EGfItn12nVXTv36Cqt1WLcEPiQemLw%3D%3D?uid=0&filename=IMG_3948.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=172065172&hid=396e308079e36fc3fd5e80644901d122&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=74c481d77109a7c4f517c02b96c363d5",
-      "extensionLabel": "164,1 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/7dcdc5abbb5489ff27d8d10dcf3064b1f4054fbf83a7d4802807d32f1c3a7d59/6b269d1a/uLaQpEDUdxTvwyeOh8Nv3xjbV57RUc5FNx5bTBHHK1TzcXvyDKvW6th3EGfItn12nVXTv36Cqt1WLcEPiQemLw%3D%3D?uid=0&filename=IMG_3948.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=172065172&hid=396e308079e36fc3fd5e80644901d122&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=74c481d77109a7c4f517c02b96c363d5@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "164,1 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3950.jpeg",
@@ -129,14 +189,24 @@
     {
       "label": "IMG_3962.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/7dd295ce212b10150ec4b350b890c30aa45f281141de526bdd337fd8d087a4df/6b269d1b/uLaQpEDUdxTvwyeOh8Nv32BDImNy_duXrZoDwnz_B7xcXJ7RbyLxQ2GxZL5v0rSSVoI3uc_hHicCPYRgc_WQdw%3D%3D?uid=0&filename=IMG_3962.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=29763720&hid=a15bed640aaef0c9778470412579fa98&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=90bd0b972c5d72445441439aabc56f01",
-      "extensionLabel": "28,4 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/7dd295ce212b10150ec4b350b890c30aa45f281141de526bdd337fd8d087a4df/6b269d1b/uLaQpEDUdxTvwyeOh8Nv32BDImNy_duXrZoDwnz_B7xcXJ7RbyLxQ2GxZL5v0rSSVoI3uc_hHicCPYRgc_WQdw%3D%3D?uid=0&filename=IMG_3962.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=29763720&hid=a15bed640aaef0c9778470412579fa98&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=90bd0b972c5d72445441439aabc56f01@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "28,4 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3963.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/628e2a8dbda863a6b5ef62d0726f44494039611bcc99d1e5a2f4555b78619414/6b269d1b/uLaQpEDUdxTvwyeOh8Nv38ZTbB0t2l9fqKXzPCyDPkrx26lRq5Zx2a3UVCT3Ml0YrOQ2coRYASbL0c9-Pz5Pxg%3D%3D?uid=0&filename=IMG_3963.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=104564017&hid=09c03bac75c5347f1f6727b3bdc2adb5&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=dbbba64aa721365ed20f4044e56e8b9a",
-      "extensionLabel": "99,7 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/628e2a8dbda863a6b5ef62d0726f44494039611bcc99d1e5a2f4555b78619414/6b269d1b/uLaQpEDUdxTvwyeOh8Nv38ZTbB0t2l9fqKXzPCyDPkrx26lRq5Zx2a3UVCT3Ml0YrOQ2coRYASbL0c9-Pz5Pxg%3D%3D?uid=0&filename=IMG_3963.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=104564017&hid=09c03bac75c5347f1f6727b3bdc2adb5&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=dbbba64aa721365ed20f4044e56e8b9a@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "99,7 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3968.jpeg",
@@ -147,14 +217,24 @@
     {
       "label": "IMG_3972.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/7faaa3462505900a1aae9022808bc9cccc560a586b3ce6820e1d93da175e3916/6b269d1b/uLaQpEDUdxTvwyeOh8Nv3xAioV2l1FGq4PgmBkkj-Cr7KBM-lBk787-CKcZfjnsGyRp3pJwjFvNg6JFoQDgVwA%3D%3D?uid=0&filename=IMG_3972.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=122404465&hid=91a2af33218576270ac3e6580d849ddd&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=6549005c1dadd431ad10d029eeb05707",
-      "extensionLabel": "116,7 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/7faaa3462505900a1aae9022808bc9cccc560a586b3ce6820e1d93da175e3916/6b269d1b/uLaQpEDUdxTvwyeOh8Nv3xAioV2l1FGq4PgmBkkj-Cr7KBM-lBk787-CKcZfjnsGyRp3pJwjFvNg6JFoQDgVwA%3D%3D?uid=0&filename=IMG_3972.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=122404465&hid=91a2af33218576270ac3e6580d849ddd&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=6549005c1dadd431ad10d029eeb05707@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "116,7 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3973.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/f6fcecb3a7db6b5a19b32f40fb01f630ce01a29ac9b31a879242c9b53c8a4a5d/6b269d1b/uLaQpEDUdxTvwyeOh8Nv30VDhlP_-ICsxuFMsBEPJ1czBuR7OwLigBYb18dDasNsQ602sK86WOz2L4yMdnuYQg%3D%3D?uid=0&filename=IMG_3973.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=236830965&hid=1eb05f870a70c76acbfda8338ad7d7b0&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=10720dc6b1977be690e52f711aa006ad",
-      "extensionLabel": "225,9 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/f6fcecb3a7db6b5a19b32f40fb01f630ce01a29ac9b31a879242c9b53c8a4a5d/6b269d1b/uLaQpEDUdxTvwyeOh8Nv30VDhlP_-ICsxuFMsBEPJ1czBuR7OwLigBYb18dDasNsQ602sK86WOz2L4yMdnuYQg%3D%3D?uid=0&filename=IMG_3973.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=236830965&hid=1eb05f870a70c76acbfda8338ad7d7b0&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=10720dc6b1977be690e52f711aa006ad@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "225,9 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3974.jpeg",
@@ -165,20 +245,35 @@
     {
       "label": "IMG_3975.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/08b399c0456879003e2599fbeb14c2ae89d86de00121e4d1a56d3b06c401b48c/6b269d1b/uLaQpEDUdxTvwyeOh8Nv38x3p-FMi4XCNj6Q_c62mI3ZFhPrFwk2VViyC_uxVvHK4D8XpFQTP0kZ15052uorug%3D%3D?uid=0&filename=IMG_3975.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=359802014&hid=82d56ab8b9d4066bc05a53e21000a6a3&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=b448cbb23abdd4ad669ca40559a7a1c2",
-      "extensionLabel": "343,1 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/08b399c0456879003e2599fbeb14c2ae89d86de00121e4d1a56d3b06c401b48c/6b269d1b/uLaQpEDUdxTvwyeOh8Nv38x3p-FMi4XCNj6Q_c62mI3ZFhPrFwk2VViyC_uxVvHK4D8XpFQTP0kZ15052uorug%3D%3D?uid=0&filename=IMG_3975.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=359802014&hid=82d56ab8b9d4066bc05a53e21000a6a3&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=b448cbb23abdd4ad669ca40559a7a1c2@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "343,1 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3978.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/bd34d608691535263bfb8b126f7fb499e23abb4578b50cbd16245e067a379d3a/6b269d1b/uLaQpEDUdxTvwyeOh8Nv36afTOuKUgr54Vm_GMg9-l38jEUch8ZGIY_fcXzVXMFkMGASCGW1cOHeI2kTGg5Qow%3D%3D?uid=0&filename=IMG_3978.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=183974509&hid=94098e7b55e6fc6a972a98b8cb13e917&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=f30857c67fc429f8a3b7339184c8a4e4",
-      "extensionLabel": "175,5 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/bd34d608691535263bfb8b126f7fb499e23abb4578b50cbd16245e067a379d3a/6b269d1b/uLaQpEDUdxTvwyeOh8Nv36afTOuKUgr54Vm_GMg9-l38jEUch8ZGIY_fcXzVXMFkMGASCGW1cOHeI2kTGg5Qow%3D%3D?uid=0&filename=IMG_3978.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=183974509&hid=94098e7b55e6fc6a972a98b8cb13e917&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=f30857c67fc429f8a3b7339184c8a4e4@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "175,5 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3979.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/0e5d506c4eedcb7b030a37909beaacb63665107a3e98ec01cfce4eae8827b3d7/6b269d1b/uLaQpEDUdxTvwyeOh8Nv31lOQbvigICyTPCl10kxvtGFBfWYjQc9HOuw2J-QXoYyLO8U-Ul4bvro_p1vaKRdTQ%3D%3D?uid=0&filename=IMG_3979.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=219516243&hid=23f1c50f69bfca484c70a422efe48632&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=b0970d2d9e2eb63cd798fb6633c0249f",
-      "extensionLabel": "209,3 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/0e5d506c4eedcb7b030a37909beaacb63665107a3e98ec01cfce4eae8827b3d7/6b269d1b/uLaQpEDUdxTvwyeOh8Nv31lOQbvigICyTPCl10kxvtGFBfWYjQc9HOuw2J-QXoYyLO8U-Ul4bvro_p1vaKRdTQ%3D%3D?uid=0&filename=IMG_3979.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=219516243&hid=23f1c50f69bfca484c70a422efe48632&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=b0970d2d9e2eb63cd798fb6633c0249f@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "209,3 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_3980.jpeg",

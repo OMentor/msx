@@ -15,7 +15,7 @@
     {
       "label": "версия для просмотра и интернет",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/f89c0b92d1f18ec9.json",
+      "action": "content:request:interaction:yandex:f89c0b92d1f18ec9@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     },
     {

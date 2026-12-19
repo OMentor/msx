@@ -15,8 +15,13 @@
     {
       "label": "IMG_6905.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/cf66a027f24279a57706826dfe455bc2d1ea91d9e7679b104e71a544b58cd8fc/6b269d1a/uLaQpEDUdxTvwyeOh8Nv3-pp9M-vThgpcRWJCqLEZK4m45VYaPfHtyO6OU0Kd6bXGnOtXk8cGvS7xdQesFWl2A%3D%3D?uid=0&filename=IMG_6905.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=177565586&hid=40288f36c2ec0ccd35132f3363bd2483&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=fee43efa76e4bb56cb5d32958d4ca773",
-      "extensionLabel": "169,3 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/cf66a027f24279a57706826dfe455bc2d1ea91d9e7679b104e71a544b58cd8fc/6b269d1a/uLaQpEDUdxTvwyeOh8Nv3-pp9M-vThgpcRWJCqLEZK4m45VYaPfHtyO6OU0Kd6bXGnOtXk8cGvS7xdQesFWl2A%3D%3D?uid=0&filename=IMG_6905.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=177565586&hid=40288f36c2ec0ccd35132f3363bd2483&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=fee43efa76e4bb56cb5d32958d4ca773@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "169,3 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_6906.jpeg",
@@ -27,14 +32,24 @@
     {
       "label": "IMG_6908.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/99184c7619f620a87c0d796ea3d698758e77686054a0894bf76f7b6e2c0a50af/6b269d1a/uLaQpEDUdxTvwyeOh8Nv33_0XRmGrGuenw5LzP6zL6nV06fEroYvRe6g_l80wbhv94YhESZKl1N3UhS0-5dp6A%3D%3D?uid=0&filename=IMG_6908.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=495521886&hid=39a50bd5fdd3af4494f661b2eac38429&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=0a4aaf226e07e0de9766cf339085692f",
-      "extensionLabel": "472,6 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/99184c7619f620a87c0d796ea3d698758e77686054a0894bf76f7b6e2c0a50af/6b269d1a/uLaQpEDUdxTvwyeOh8Nv33_0XRmGrGuenw5LzP6zL6nV06fEroYvRe6g_l80wbhv94YhESZKl1N3UhS0-5dp6A%3D%3D?uid=0&filename=IMG_6908.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=495521886&hid=39a50bd5fdd3af4494f661b2eac38429&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=0a4aaf226e07e0de9766cf339085692f@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "472,6 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_6909.mov",
       "icon": "movie",
-      "action": "video:https://downloader.disk.yandex.ru/disk/2a21fc0bd5fa769c3580d42b91381f9112b96dd97640e24cd6fcb298d6ab6683/6b269d1a/uLaQpEDUdxTvwyeOh8Nv3yrK3PKrVyDzbp6WagimYQ0dC4-NljuHG5R42wIWn21ZKwI0VIu99J7Wtjp-nP92fQ%3D%3D?uid=0&filename=IMG_6909.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=261001119&hid=6397b652c786a62746a45cce1f0862f8&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=826fef277f7e084a4326e3b50fca330b",
-      "extensionLabel": "248,9 МБ"
+      "action": "video:resolve:request:interaction:https://downloader.disk.yandex.ru/disk/2a21fc0bd5fa769c3580d42b91381f9112b96dd97640e24cd6fcb298d6ab6683/6b269d1a/uLaQpEDUdxTvwyeOh8Nv3yrK3PKrVyDzbp6WagimYQ0dC4-NljuHG5R42wIWn21ZKwI0VIu99J7Wtjp-nP92fQ%3D%3D?uid=0&filename=IMG_6909.mov&disposition=attachment&hash=&limit=0&content_type=video%2Fquicktime&owner_uid=0&fsize=261001119&hid=6397b652c786a62746a45cce1f0862f8&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=826fef277f7e084a4326e3b50fca330b@http://msx.benzac.de/interaction/play.html",
+      "extensionLabel": "248,9 МБ",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "IMG_6911.jpeg",

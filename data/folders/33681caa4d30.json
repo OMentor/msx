@@ -15,58 +15,98 @@
     {
       "label": "Daredevil Born Again S02E01",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/216.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/216.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "6,5 ГБ",
-      "playerLabel": "Daredevil Born Again S02E01"
+      "playerLabel": "Daredevil Born Again S02E01",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Daredevil Born Again S02E02",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/218.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/218.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "5,9 ГБ",
-      "playerLabel": "Daredevil Born Again S02E02"
+      "playerLabel": "Daredevil Born Again S02E02",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Daredevil Born Again S02E03",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/219.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/219.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "6,1 ГБ",
-      "playerLabel": "Daredevil Born Again S02E03"
+      "playerLabel": "Daredevil Born Again S02E03",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Daredevil Born Again S02E04",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/217.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/217.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "6,5 ГБ",
-      "playerLabel": "Daredevil Born Again S02E04"
+      "playerLabel": "Daredevil Born Again S02E04",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Daredevil Born Again S02E05",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/215.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/215.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "6,7 ГБ",
-      "playerLabel": "Daredevil Born Again S02E05"
+      "playerLabel": "Daredevil Born Again S02E05",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Daredevil Born Again S02E06",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/213.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/213.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "5,6 ГБ",
-      "playerLabel": "Daredevil Born Again S02E06"
+      "playerLabel": "Daredevil Born Again S02E06",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Daredevil Born Again S02E07",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/220.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/220.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "5,8 ГБ",
-      "playerLabel": "Daredevil Born Again S02E07"
+      "playerLabel": "Daredevil Born Again S02E07",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     },
     {
       "label": "Daredevil Born Again S02E08",
       "icon": "movie",
-      "action": "video:http://192.168.1.1:8200/MediaItems/214.mkv",
+      "action": "video:resolve:request:interaction:http://192.168.1.1:8200/MediaItems/214.mkv@http://msx.benzac.de/interaction/play.html",
       "extensionLabel": "6,7 ГБ",
-      "playerLabel": "Daredevil Born Again S02E08"
+      "playerLabel": "Daredevil Born Again S02E08",
+      "properties": {
+        "resume:key": "url",
+        "trigger:90%": "shot:execute:video:request:interaction:markwatched@https://omentor.github.io/msx/plugin.html",
+        "trigger:stop": "execute:video:request:interaction:progress@https://omentor.github.io/msx/plugin.html"
+      }
     }
   ]
 }

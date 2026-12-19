@@ -16,37 +16,37 @@
     {
       "label": "Пятница! (576p)",
       "icon": "live-tv",
-      "action": "video:https://vod.tuva.ru/friday/index.m3u8"
+      "action": "video:resolve:request:interaction:https://vod.tuva.ru/friday/index.m3u8@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "2x2 (576i)",
       "icon": "live-tv",
-      "action": "video:https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https"
+      "action": "video:resolve:request:interaction:https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "Che! (576p)",
       "icon": "live-tv",
-      "action": "video:http://flussonic.linkintel.ru/che/index.m3u8"
+      "action": "video:resolve:request:interaction:http://flussonic.linkintel.ru/che/index.m3u8@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "ANTENNA Action Comedy",
       "icon": "live-tv",
-      "action": "video:https://live.antenna-tv.com/komedii-boeviki/index.m3u8"
+      "action": "video:resolve:request:interaction:https://live.antenna-tv.com/komedii-boeviki/index.m3u8@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "ANTENNA Comedy",
       "icon": "live-tv",
-      "action": "video:https://live.antenna-tv.com/komedii/index.m3u8"
+      "action": "video:resolve:request:interaction:https://live.antenna-tv.com/komedii/index.m3u8@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "ANTENNA Horror Comedy",
       "icon": "live-tv",
-      "action": "video:https://live.antenna-tv.com/komedii-uzhasov/index.m3u8"
+      "action": "video:resolve:request:interaction:https://live.antenna-tv.com/komedii-uzhasov/index.m3u8@http://msx.benzac.de/interaction/play.html"
     },
     {
       "label": "Твое ТВ Юмор (1080p)",
       "icon": "live-tv",
-      "action": "video:http://tvoetv.space:8080/tvoetv_humor/index.m3u8"
+      "action": "video:resolve:request:interaction:http://tvoetv.space:8080/tvoetv_humor/index.m3u8@http://msx.benzac.de/interaction/play.html"
     }
   ]
 }

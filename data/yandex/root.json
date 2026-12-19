@@ -15,61 +15,61 @@
     {
       "label": "iPhone XR Ксюша",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/7178f30a21b41e7f.json",
+      "action": "content:request:interaction:yandex:7178f30a21b41e7f@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     },
     {
       "label": "Богдану 6 лет ",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/32f517c7e0729e72.json",
+      "action": "content:request:interaction:yandex:32f517c7e0729e72@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     },
     {
       "label": "Выкуп Ксюши",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/23d4cfea9ebefaa1.json",
+      "action": "content:request:interaction:yandex:23d4cfea9ebefaa1@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     },
     {
       "label": "ДР бабули",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/9fca6a597fc26daf.json",
+      "action": "content:request:interaction:yandex:9fca6a597fc26daf@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     },
     {
       "label": "Лера и Богдан",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/687ef5ea1ae3fb9d.json",
+      "action": "content:request:interaction:yandex:687ef5ea1ae3fb9d@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     },
     {
       "label": "Лере 5 лет",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/0e8a35223e1f5e29.json",
+      "action": "content:request:interaction:yandex:0e8a35223e1f5e29@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     },
     {
       "label": "Роддом Богдан",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/d953807ecd87a511.json",
+      "action": "content:request:interaction:yandex:d953807ecd87a511@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     },
     {
       "label": "Свадьба В+К",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/ac68354b947163e2.json",
+      "action": "content:request:interaction:yandex:ac68354b947163e2@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     },
     {
       "label": "Юбилей мамы",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/bb736c537c5df5d1.json",
+      "action": "content:request:interaction:yandex:bb736c537c5df5d1@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     },
     {
       "label": "Юбилей папы",
       "icon": "folder",
-      "action": "content:https://OMentor.github.io/msx/data/yandex/88cfd060ab82dd65.json",
+      "action": "content:request:interaction:yandex:88cfd060ab82dd65@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right"
     }
   ]
