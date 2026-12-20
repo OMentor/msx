@@ -14,26 +14,6 @@
   },
   "items": [
     {
-      "label": "Match! Planeta (576p)",
-      "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv@http://msx.benzac.de/interaction/play.html"
-    },
-    {
-      "label": "KHL (576p)",
-      "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://fs.uplink.kz/telekanal_khl/mono.m3u8?token=onlinetv@http://msx.benzac.de/interaction/play.html"
-    },
-    {
-      "label": "Extreme Sports Channel (576p)",
-      "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://fs.uplink.kz/extreme_sports/mono.m3u8?token=onlinetv@http://msx.benzac.de/interaction/play.html"
-    },
-    {
-      "label": "viju+ Sport (576p)",
-      "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://fs.uplink.kz/viju_sport/mono.m3u8?token=onlinetv@http://msx.benzac.de/interaction/play.html"
-    },
-    {
       "label": "Sportivnyy (1080p)",
       "icon": "live-tv",
       "action": "video:resolve:request:interaction:https://live-3.otcnet.ru/sportivny/index.m3u8@http://msx.benzac.de/interaction/play.html"
@@ -44,24 +24,9 @@
       "action": "video:resolve:request:interaction:https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8@http://msx.benzac.de/interaction/play.html"
     },
     {
-      "label": "Match! Ultra (576p)",
-      "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://fs.uplink.kz/match/mono.m3u8?token=onlinetv@http://msx.benzac.de/interaction/play.html"
-    },
-    {
-      "label": "Extreme Sports Channel (576p)",
-      "icon": "live-tv",
-      "action": "video:resolve:request:interaction:http://46.32.176.50/extremesport/index.m3u8@http://msx.benzac.de/interaction/play.html"
-    },
-    {
       "label": "Match! Premier (576p)",
       "icon": "live-tv",
       "action": "video:resolve:request:interaction:http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8@http://msx.benzac.de/interaction/play.html"
-    },
-    {
-      "label": "Match! Strana (576p)",
-      "icon": "live-tv",
-      "action": "video:resolve:request:interaction:http://ukr.ukrainske.tv/134/keytvainua/video.m3u8@http://msx.benzac.de/interaction/play.html"
     }
   ]
 }

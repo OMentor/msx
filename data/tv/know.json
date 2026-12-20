@@ -22,31 +22,6 @@
       "label": "Открытый мир. Здоровье (576p)",
       "icon": "live-tv",
       "action": "video:resolve:request:interaction:https://v4.proofix.ru/0mir/index.m3u8@http://msx.benzac.de/interaction/play.html"
-    },
-    {
-      "label": "viju Explore (576p)",
-      "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv@http://msx.benzac.de/interaction/play.html"
-    },
-    {
-      "label": "viju Nature (576p)",
-      "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv@http://msx.benzac.de/interaction/play.html"
-    },
-    {
-      "label": "viju History (576p)",
-      "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://fs.uplink.kz/viju_history/mono.m3u8?token=onlinetv@http://msx.benzac.de/interaction/play.html"
-    },
-    {
-      "label": "Travel+Adventure HD (1080p)",
-      "icon": "live-tv",
-      "action": "video:resolve:request:interaction:http://77.232.131.211/TravelAdventureHD/index.m3u8@http://msx.benzac.de/interaction/play.html"
-    },
-    {
-      "label": "viju History (576p)",
-      "icon": "live-tv",
-      "action": "video:resolve:request:interaction:http://178.124.179.122:8080/HistoryHD/index.m3u8@http://msx.benzac.de/interaction/play.html"
     }
   ]
 }

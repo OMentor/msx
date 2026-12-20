@@ -19,11 +19,6 @@
       "data": "request:interaction:continue@https://omentor.github.io/msx/plugin.html"
     },
     {
-      "icon": "check",
-      "label": "Просмотрено",
-      "data": "request:interaction:watched@https://omentor.github.io/msx/plugin.html"
-    },
-    {
       "icon": "live-tv",
       "label": "ТВ",
       "data": "request:interaction:tv@https://omentor.github.io/msx/plugin.html"
@@ -32,6 +27,11 @@
       "icon": "cloud",
       "label": "Яндекс",
       "data": "request:interaction:yandex@https://omentor.github.io/msx/plugin.html"
+    },
+    {
+      "icon": "lock",
+      "label": "XXX",
+      "data": "request:interaction:xxx@https://omentor.github.io/msx/plugin.html"
     },
     {
       "icon": "settings",

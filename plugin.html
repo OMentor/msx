@@ -18,15 +18,16 @@
 var PLUGIN_URL = "https://omentor.github.io/msx/plugin.html";
 var PLAY_URL = "http://msx.benzac.de/interaction/play.html";
 var BASE = "https://omentor.github.io/msx/data/";
-var THEME_KEY = "msx:theme";
 var AUTO_KEY = "msx:autoRefresh";
 var PLAYER_KEY = "play:player";
 var PROG_PREFIX = "msx:prog:";
 var PROG_INDEX = "msx:prog:index";
+var XXX_KEY = "msx:xxx";
 var MAX_RECORDS = 120;
 
 var pageCache = {};
 var currentInfo = null;
+var xxxPin = "";
 
 /* ---------- storage helpers ---------- */
 function sget(key, def) {
@@ -62,10 +63,10 @@ function hashKey(s) {
     for (i = 0; i < s.length; i++) { h = (h * 31 + s.charCodeAt(i)) | 0; }
     return (h >>> 0).toString(36);
 }
-function getTheme() { return sget(THEME_KEY, "dark") === "light" ? "light" : "dark"; }
 function getPlayer() { return sget(PLAYER_KEY, "auto") || "auto"; }
 function getAuto() { return sget(AUTO_KEY, "true") !== "false"; }
-function themeColor() { return getTheme() === "light" ? "msx-white-soft" : "msx-black-soft"; }
+function themeColor() { return "msx-black-soft"; }
+function isAdultUnlocked() { return sget(XXX_KEY, "0") === "1"; }
 
 /* ---------- progress ---------- */
 function getIndex() {
@@ -193,10 +194,8 @@ function choice(label, icon, actionName, selected) {
     };
 }
 function buildSettings() {
-    var theme = getTheme(), player = getPlayer(), auto = getAuto();
+    var player = getPlayer(), auto = getAuto();
     var items = [
-        choice("Тема: тёмная", "dark-mode", "theme:dark", theme === "dark"),
-        choice("Тема: светлая", "light-mode", "theme:light", theme === "light"),
         { type: "separator", label: "Плеер (сохраняется автоматически)" },
         choice("Плеер: авто (системный на ТВ)", "settings", "player:auto", player === "auto"),
         choice("Плеер: HTML5X", "smart-display", "player:html5x", player === "html5x"),
@@ -209,7 +208,7 @@ function buildSettings() {
         choice("Обновлять список при включении ТВ", "refresh", "autorefresh:toggle", auto),
         { label: "Обновить список сейчас", icon: "refresh", action: "interaction:commit", data: { action: "refresh" } },
         { label: "Очистить историю просмотра", icon: "delete", action: "interaction:commit", data: { action: "history:clear" } },
-        { label: "О меню", icon: "info-outline", action: "info:Меню GitHub Pages. Фильмы/сериалы по LAN через MiniDLNA. ТВ и Яндекс.Диск — интернет." }
+        { label: "О меню", icon: "info-outline", action: "info:Меню GitHub Pages. Фильмы/сериалы по LAN через MiniDLNA. ТВ и Яндекс.Диск — интернет. Продолжение появляется после остановки фильма (смотрите хотя бы 10 секунд)." }
     ];
     return basePage("Настройки", "Настройки", items);
 }
@@ -240,16 +239,34 @@ function buildContinue() {
     if (!out.length) out.push({ type: "default", label: "Нет незавершённых", icon: "info", action: "info:Начните просмотр — здесь появится продолжение." });
     return basePage("Продолжить", "Продолжить просмотр", out);
 }
-function buildWatched() {
-    var recs = allProgs(), out = [], i, r;
-    recs.sort(function (a, b) { return b.updated - a.updated; });
-    for (i = 0; i < recs.length && out.length < 30; i++) {
-        r = recs[i];
-        if (!r.watched) continue;
-        out.push(progressItem(r));
-    }
-    if (!out.length) out.push({ type: "default", label: "Просмотренных нет", icon: "info", action: "info:Отметка ставится на 90% или в конце фильма." });
-    return basePage("Просмотрено", "Просмотрено", out);
+function buildAdultGate() {
+    var masked = xxxPin.length === 0 ? "____" : (xxxPin + "____").substr(0, 4).replace(/./g, "*");
+    var items = [
+        { type: "default", label: "Раздел XXX (18+)", icon: "lock", action: "info:Введите пароль из 4 цифр." },
+        { type: "default", label: "Пароль: " + masked, icon: "dialpad", action: "reload:content" },
+        { label: "1", icon: "looks-one", action: "interaction:commit", data: { action: "xxx:digit:1" } },
+        { label: "2", icon: "looks-two", action: "interaction:commit", data: { action: "xxx:digit:2" } },
+        { label: "3", icon: "looks-3", action: "interaction:commit", data: { action: "xxx:digit:3" } },
+        { label: "4", icon: "looks-4", action: "interaction:commit", data: { action: "xxx:digit:4" } },
+        { label: "5", icon: "looks-5", action: "interaction:commit", data: { action: "xxx:digit:5" } },
+        { label: "6", icon: "looks-6", action: "interaction:commit", data: { action: "xxx:digit:6" } },
+        { label: "Стереть", icon: "backspace", action: "interaction:commit", data: { action: "xxx:back" } },
+        { label: "0", icon: "exposure-zero", action: "interaction:commit", data: { action: "xxx:digit:0" } },
+        { label: "Войти", icon: "lock-open", action: "interaction:commit", data: { action: "xxx:ok" } }
+    ];
+    return basePage("XXX", "XXX (18+)", items);
+}
+function buildAdult() {
+    if (!isAdultUnlocked()) return buildAdultGate();
+    var items = [
+        { label: "Babestation 24 (EN)", icon: "live-tv", action: playAction("http://sdn-global-live-streaming-packager-cache.3qsdn.com/9528/9528_264_live.m3u8"), playerLabel: "Babestation 24" },
+        { label: "Frenchlover TV", icon: "live-tv", action: playAction("http://91.204.234.3:8000/play/a001/index.m3u8"), playerLabel: "Frenchlover TV" },
+        { label: "Redlight HD", icon: "live-tv", action: playAction("http://51.159.102.100/RedlightHD/index.m3u8"), playerLabel: "Redlight HD" },
+        { label: "Hustler HD", icon: "live-tv", action: playAction("http://51.159.102.100/HustlerHD/index.m3u8"), playerLabel: "Hustler HD" },
+        { label: "O-la-la", icon: "live-tv", action: playAction("http://51.159.102.100/O-la-la/index.m3u8"), playerLabel: "O-la-la" },
+        { label: "Закрыть доступ", icon: "lock", action: "interaction:commit", data: { action: "xxx:lock" } }
+    ];
+    return basePage("XXX", "XXX (18+)", items);
 }
 
 /* ---------- static page loader / transformer ---------- */
@@ -305,6 +322,8 @@ function decorateItem(item, skipProgress) {
             if (!p["resume:key"]) p["resume:key"] = "url";
             if (!p["trigger:90%"]) p["trigger:90%"] = "shot:execute:video:request:interaction:markwatched@" + PLUGIN_URL;
             if (!p["trigger:stop"]) p["trigger:stop"] = "execute:video:request:interaction:progress@" + PLUGIN_URL;
+            if (!p["trigger:pause"]) p["trigger:pause"] = "execute:video:request:interaction:progress@" + PLUGIN_URL;
+            if (!p["trigger:end"]) p["trigger:end"] = "execute:video:request:interaction:progress@" + PLUGIN_URL;
             item.properties = p;
         }
         a = item.action;
@@ -359,12 +378,6 @@ function CompanionHandler() {
             return;
         }
         if (typeof action === "string") {
-            if (action === "theme:dark" || action === "theme:light") {
-                sset(THEME_KEY, action.substr(6));
-                pageCache = {};
-                try { TVXInteractionPlugin.executeAction("reload:content"); } catch (e) { /* ignore */ }
-                return;
-            }
             if (action.indexOf("player:") === 0) {
                 sset(PLAYER_KEY, action.substr(7));
                 try { TVXInteractionPlugin.executeAction("reload:content"); } catch (e) { /* ignore */ }
@@ -387,6 +400,27 @@ function CompanionHandler() {
                 try { TVXInteractionPlugin.executeAction("reload:content"); } catch (e) { /* ignore */ }
                 return;
             }
+            if (action.indexOf("xxx:digit:") === 0) {
+                if (xxxPin.length < 4) xxxPin += action.substr(10, 1);
+                try { TVXInteractionPlugin.executeAction("reload:content"); } catch (e) { /* ignore */ }
+                return;
+            }
+            if (action === "xxx:back") {
+                xxxPin = xxxPin.substr(0, Math.max(0, xxxPin.length - 1));
+                try { TVXInteractionPlugin.executeAction("reload:content"); } catch (e) { /* ignore */ }
+                return;
+            }
+            if (action === "xxx:ok") {
+                if (xxxPin === "0000") { sset(XXX_KEY, "1"); xxxPin = ""; }
+                else { xxxPin = ""; try { TVXInteractionPlugin.executeAction("warn:Неверный пароль"); } catch (e) { /* ignore */ } }
+                try { TVXInteractionPlugin.executeAction("reload:content"); } catch (e) { /* ignore */ }
+                return;
+            }
+            if (action === "xxx:lock") {
+                sremove(XXX_KEY); xxxPin = "";
+                try { TVXInteractionPlugin.executeAction("reload:content"); } catch (e) { /* ignore */ }
+                return;
+            }
         }
         /* Progress reports sent by trigger actions (execute:video:request:interaction:...). */
         var info = pickInfo(d), state = pickState(d);
@@ -399,7 +433,6 @@ function CompanionHandler() {
     this.handleRequest = function (dataId, data, callback) {
         if (dataId === "settings") { callback(buildSettings()); return; }
         if (dataId === "continue") { callback(buildContinue()); return; }
-        if (dataId === "watched") { callback(buildWatched()); return; }
         if (dataId === "markwatched" || dataId === "progress") {
             var pinfo = pickInfo(data), pstate = pickState(data) || {};
             if (pinfo && pinfo.url) {
@@ -409,6 +442,7 @@ function CompanionHandler() {
             callback({});
             return;
         }
+        if (dataId === "xxx") { callback(buildAdult()); return; }
         if (dataId === "refresh") {
             pageCache = {};
             try { TVXInteractionPlugin.executeAction("reload:content"); } catch (e) { /* ignore */ }
