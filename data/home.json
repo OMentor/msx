@@ -1,0 +1,68 @@
+{
+  "name": "Главная",
+  "type": "list",
+  "headline": "Кинозал",
+  "preload": true,
+  "cache": false,
+  "reuse": false,
+  "restore": false,
+  "template": {
+    "type": "default",
+    "layout": "0,0,3,2",
+    "color": "msx-glass",
+    "imageFiller": "cover",
+    "imageOverlay": 1,
+    "progress": -1
+  },
+  "items": [
+    {
+      "title": "Фильмы",
+      "label": "LAN • MiniDLNA",
+      "icon": "msx-blue:movie",
+      "action": "request:interaction:movies@https://omentor.github.io/msx/plugin.html",
+      "color": "msx-blue-soft"
+    },
+    {
+      "title": "Сериалы",
+      "label": "LAN • Папки",
+      "icon": "msx-green:folder",
+      "action": "request:interaction:series@https://omentor.github.io/msx/plugin.html",
+      "color": "msx-green-soft"
+    },
+    {
+      "title": "Продолжить",
+      "label": "Локальная история",
+      "icon": "msx-yellow:replay",
+      "action": "request:interaction:continue@https://omentor.github.io/msx/plugin.html",
+      "color": "msx-yellow-soft"
+    },
+    {
+      "title": "ТВ",
+      "label": "Онлайн • 7 категорий",
+      "icon": "msx-red:live-tv",
+      "action": "request:interaction:tv@https://omentor.github.io/msx/plugin.html",
+      "color": "msx-red-soft"
+    },
+    {
+      "title": "Яндекс",
+      "label": "Облако • временные ссылки",
+      "icon": "msx-white-soft:cloud",
+      "action": "request:interaction:yandex@https://omentor.github.io/msx/plugin.html",
+      "color": "msx-glass"
+    },
+    {
+      "title": "XXX",
+      "label": "18+ • без пароля",
+      "icon": "msx-white-soft:lock",
+      "action": "request:interaction:xxx@https://omentor.github.io/msx/plugin.html",
+      "color": "msx-black-soft"
+    },
+    {
+      "title": "Настройки",
+      "label": "Плеер и список",
+      "icon": "msx-white-soft:settings",
+      "action": "request:interaction:settings@https://omentor.github.io/msx/plugin.html",
+      "color": "msx-glass"
+    }
+  ]
+}

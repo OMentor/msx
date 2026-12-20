@@ -2,7 +2,13 @@
   "headline": "Кинозал",
   "style": "overlay",
   "transparent": 2,
+  "background": "",
   "menu": [
+    {
+      "icon": "home",
+      "label": "Главная",
+      "data": "https://omentor.github.io/msx/data/home.json"
+    },
     {
       "icon": "movie",
       "label": "Фильмы",
