@@ -29,6 +29,11 @@
       "data": "request:interaction:yandex@https://omentor.github.io/msx/plugin.html"
     },
     {
+      "icon": "cast",
+      "label": "Twitch",
+      "data": "https://OMentor.github.io/msx/data/twitch.json"
+    },
+    {
       "icon": "lock",
       "label": "XXX",
       "data": "request:interaction:xxx@https://omentor.github.io/msx/plugin.html"

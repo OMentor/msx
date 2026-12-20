@@ -10,23 +10,46 @@
     "color": "msx-glass",
     "icon": "live-tv",
     "imageFiller": "height-left",
-    "progress": -1
+    "properties": {
+      "button:content:icon": "settings",
+      "button:content:action": "panel:request:player:options"
+    }
   },
   "items": [
     {
-      "label": "Sportivnyy (1080p)",
+      "label": "FON TV",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://live-3.otcnet.ru/sportivny/index.m3u8@http://msx.benzac.de/interaction/play.html"
+      "action": "video:resolve:request:interaction:https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8@http://msx.benzac.de/interaction/play.html",
+      "image": "https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ",
+      "imageFiller": "height-left"
     },
     {
-      "label": "Астрахань.Ru Sport (720p)",
+      "label": "MMA-TV.com",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8@http://msx.benzac.de/interaction/play.html"
+      "action": "video:resolve:request:interaction:https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8@http://msx.benzac.de/interaction/play.html",
+      "image": "https://i.imgur.com/QhdxNsB.png",
+      "imageFiller": "height-left"
     },
     {
-      "label": "Match! Premier (576p)",
+      "label": "Volleyball",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8@http://msx.benzac.de/interaction/play.html"
+      "action": "video:resolve:request:interaction:https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8@http://msx.benzac.de/interaction/play.html",
+      "image": "https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png",
+      "imageFiller": "height-left"
+    },
+    {
+      "label": "Start Triumf",
+      "icon": "live-tv",
+      "action": "video:resolve:request:interaction:https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8@http://msx.benzac.de/interaction/play.html",
+      "image": "https://i.imgur.com/L9jTieL.png",
+      "imageFiller": "height-left"
+    },
+    {
+      "label": "Astrahan.Ru Sport",
+      "icon": "live-tv",
+      "action": "video:resolve:request:interaction:https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8@http://msx.benzac.de/interaction/play.html",
+      "image": "https://i.imgur.com/BKaEtqL.png",
+      "imageFiller": "height-left"
     }
   ]
 }

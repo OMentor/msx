@@ -1,0 +1,41 @@
+{
+  "name": "Twitch",
+  "type": "list",
+  "headline": "Twitch",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-glass",
+    "icon": "live-tv",
+    "imageFiller": "height-left",
+    "progress": -1
+  },
+  "items": [
+    {
+      "label": "Игры",
+      "icon": "sports-esports",
+      "action": "content:https://OMentor.github.io/msx/data/twitch/games.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    },
+    {
+      "label": "Just Chatting / IRL",
+      "icon": "chat",
+      "action": "content:https://OMentor.github.io/msx/data/twitch/irl.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    },
+    {
+      "label": "Киберспорт",
+      "icon": "emoji-events",
+      "action": "content:https://OMentor.github.io/msx/data/twitch/esports.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    },
+    {
+      "label": "Музыка",
+      "icon": "music-note",
+      "action": "content:https://OMentor.github.io/msx/data/twitch/music.json",
+      "extensionIcon": "msx-white-soft:chevron-right"
+    }
+  ]
+}

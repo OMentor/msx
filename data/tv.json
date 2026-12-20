@@ -18,14 +18,14 @@
       "icon": "newspaper",
       "action": "content:request:interaction:tv:news@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right",
-      "extensionLabel": "4"
+      "extensionLabel": "5"
     },
     {
       "label": "Музыкальные",
       "icon": "music-note",
       "action": "content:request:interaction:tv:music@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right",
-      "extensionLabel": "4"
+      "extensionLabel": "5"
     },
     {
       "label": "Мультфильмы и дети",
@@ -39,28 +39,28 @@
       "icon": "movie",
       "action": "content:request:interaction:tv:movies@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right",
-      "extensionLabel": "8"
+      "extensionLabel": "5"
     },
     {
       "label": "Развлекательные",
       "icon": "sentiment-satisfied",
       "action": "content:request:interaction:tv:ent@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right",
-      "extensionLabel": "6"
+      "extensionLabel": "5"
     },
     {
       "label": "Познавательные",
       "icon": "school",
       "action": "content:request:interaction:tv:know@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right",
-      "extensionLabel": "2"
+      "extensionLabel": "5"
     },
     {
       "label": "Спорт",
       "icon": "sports-soccer",
       "action": "content:request:interaction:tv:sport@https://omentor.github.io/msx/plugin.html",
       "extensionIcon": "msx-white-soft:chevron-right",
-      "extensionLabel": "3"
+      "extensionLabel": "5"
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "name": "Just Chatting / IRL",
+  "type": "list",
+  "headline": "Twitch: IRL",
+  "cache": false,
+  "restore": true,
+  "template": {
+    "type": "control",
+    "layout": "0,0,12,1",
+    "color": "msx-glass",
+    "icon": "chat",
+    "progress": -1
+  },
+  "items": [
+    { "label": "xQc", "icon": "live-tv", "action": "video:plugin:http://msx.benzac.de/plugins/twitch.html?id=channel:xqc", "playerLabel": "Twitch: xQc" },
+    { "label": "KaiCenat", "icon": "live-tv", "action": "video:plugin:http://msx.benzac.de/plugins/twitch.html?id=channel:kaicenat", "playerLabel": "Twitch: KaiCenat" },
+    { "label": "Sodapoppin", "icon": "live-tv", "action": "video:plugin:http://msx.benzac.de/plugins/twitch.html?id=channel:sodapoppin", "playerLabel": "Twitch: Sodapoppin" },
+    { "label": "pokimane", "icon": "live-tv", "action": "video:plugin:http://msx.benzac.de/plugins/twitch.html?id=channel:pokimane", "playerLabel": "Twitch: pokimane" },
+    { "label": "HasanAbi", "icon": "live-tv", "action": "video:plugin:http://msx.benzac.de/plugins/twitch.html?id=channel:hasanabi", "playerLabel": "Twitch: HasanAbi" }
+  ]
+}
