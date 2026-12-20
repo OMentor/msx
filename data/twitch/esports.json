@@ -12,10 +12,10 @@
     "progress": -1
   },
   "items": [
-    { "label": "ESL CS2", "icon": "live-tv", "action": "video:plugin:http://msx.benzac.de/plugins/twitch.html?id=channel:eslcs", "playerLabel": "Twitch: ESL CS2" },
-    { "label": "PGL", "icon": "live-tv", "action": "video:plugin:http://msx.benzac.de/plugins/twitch.html?id=channel:pgl_cs2", "playerLabel": "Twitch: PGL" },
-    { "label": "Riot Games", "icon": "live-tv", "action": "video:plugin:http://msx.benzac.de/plugins/twitch.html?id=channel:riotgames", "playerLabel": "Twitch: Riot Games" },
-    { "label": "BLAST Premier", "icon": "live-tv", "action": "video:plugin:http://msx.benzac.de/plugins/twitch.html?id=channel:blastpremier", "playerLabel": "Twitch: BLAST Premier" },
-    { "label": "Dota 2 RU Hub", "icon": "live-tv", "action": "video:plugin:http://msx.benzac.de/plugins/twitch.html?id=channel:dota2ruhub", "playerLabel": "Twitch: Dota 2 RU Hub" }
+    { "label": "ESL CS2", "icon": "live-tv", "action": "video:plugin:https://msx.benzac.de/plugins/twitch.html?id=channel:eslcs", "playerLabel": "Twitch: ESL CS2" },
+    { "label": "PGL", "icon": "live-tv", "action": "video:plugin:https://msx.benzac.de/plugins/twitch.html?id=channel:pgl_cs2", "playerLabel": "Twitch: PGL" },
+    { "label": "Riot Games", "icon": "live-tv", "action": "video:plugin:https://msx.benzac.de/plugins/twitch.html?id=channel:riotgames", "playerLabel": "Twitch: Riot Games" },
+    { "label": "BLAST Premier", "icon": "live-tv", "action": "video:plugin:https://msx.benzac.de/plugins/twitch.html?id=channel:blastpremier", "playerLabel": "Twitch: BLAST Premier" },
+    { "label": "Dota 2 RU Hub", "icon": "live-tv", "action": "video:plugin:https://msx.benzac.de/plugins/twitch.html?id=channel:dota2ruhub", "playerLabel": "Twitch: Dota 2 RU Hub" }
   ]
 }

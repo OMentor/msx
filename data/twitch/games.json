@@ -12,10 +12,10 @@
     "progress": -1
   },
   "items": [
-    { "label": "LIRIK", "icon": "live-tv", "action": "video:plugin:http://msx.benzac.de/plugins/twitch.html?id=channel:lirik", "playerLabel": "Twitch: LIRIK" },
-    { "label": "shroud", "icon": "live-tv", "action": "video:plugin:http://msx.benzac.de/plugins/twitch.html?id=channel:shroud", "playerLabel": "Twitch: shroud" },
-    { "label": "summit1g", "icon": "live-tv", "action": "video:plugin:http://msx.benzac.de/plugins/twitch.html?id=channel:summit1g", "playerLabel": "Twitch: summit1g" },
-    { "label": "buster", "icon": "live-tv", "action": "video:plugin:http://msx.benzac.de/plugins/twitch.html?id=channel:buster", "playerLabel": "Twitch: buster" },
-    { "label": "Evelone192", "icon": "live-tv", "action": "video:plugin:http://msx.benzac.de/plugins/twitch.html?id=channel:evelone192", "playerLabel": "Twitch: Evelone192" }
+    { "label": "LIRIK", "icon": "live-tv", "action": "video:plugin:https://msx.benzac.de/plugins/twitch.html?id=channel:lirik", "playerLabel": "Twitch: LIRIK" },
+    { "label": "shroud", "icon": "live-tv", "action": "video:plugin:https://msx.benzac.de/plugins/twitch.html?id=channel:shroud", "playerLabel": "Twitch: shroud" },
+    { "label": "summit1g", "icon": "live-tv", "action": "video:plugin:https://msx.benzac.de/plugins/twitch.html?id=channel:summit1g", "playerLabel": "Twitch: summit1g" },
+    { "label": "buster", "icon": "live-tv", "action": "video:plugin:https://msx.benzac.de/plugins/twitch.html?id=channel:buster", "playerLabel": "Twitch: buster" },
+    { "label": "Evelone192", "icon": "live-tv", "action": "video:plugin:https://msx.benzac.de/plugins/twitch.html?id=channel:evelone192", "playerLabel": "Twitch: Evelone192" }
   ]
 }
