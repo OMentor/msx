@@ -19,35 +19,35 @@
     {
       "label": "Afontovo",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://stream.afontovo.ru/hd.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://stream.afontovo.ru/hd.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/StFfPaI.png",
       "imageFiller": "height-left"
     },
     {
       "label": "U",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/KDZvt0Q.png",
       "imageFiller": "height-left"
     },
     {
       "label": "360°",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/VTJqdoX.png",
       "imageFiller": "height-left"
     },
     {
       "label": "Simferopol 24",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://simf.1tvcrimea.ru/simferopol24.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://simf.1tvcrimea.ru/simferopol24.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/S2QJ3bc.png",
       "imageFiller": "height-left"
     },
     {
       "label": "Za! TV",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://streaming.televizor-24-tochka.ru/live/25.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://streaming.televizor-24-tochka.ru/live/25.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/pVPTl8J.png",
       "imageFiller": "height-left"
     }

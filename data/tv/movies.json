@@ -19,35 +19,35 @@
     {
       "label": "Pes",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://cdn-dvr.ntv.ru/Pes/index.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://cdn-dvr.ntv.ru/Pes/index.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://cdn2-static.ntv.ru/home/promo/24740/pes_llive.jpg",
       "imageFiller": "height-left"
     },
     {
       "label": "Star Cinema",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/5sis895.png",
       "imageFiller": "height-left"
     },
     {
       "label": "Shef",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://cdn-dvr.ntv.ru/Shef/index.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://cdn-dvr.ntv.ru/Shef/index.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://cdn2-static.ntv.ru/home/promo/24740/shef_llive.jpg",
       "imageFiller": "height-left"
     },
     {
       "label": "Dorama",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/ZH5LuXU.png",
       "imageFiller": "height-left"
     },
     {
       "label": "Balabol",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://cdn-dvr.ntv.ru/Balabol/index.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://cdn-dvr.ntv.ru/Balabol/index.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://cdn2-static.ntv.ru/home/promo/24740/balabol_vse.jpg",
       "imageFiller": "height-left"
     }

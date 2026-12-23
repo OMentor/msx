@@ -19,37 +19,35 @@
     {
       "label": "Tamyr",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/Ia3acCB.png",
       "imageFiller": "height-left"
     },
     {
       "label": "Carousel",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://stream.russian-tv.com/stream?channel=karusel@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://stream.russian-tv.com/stream?channel=karusel@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/4wmnx1W.png",
       "imageFiller": "height-left"
     },
     {
       "label": "Star Family",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/eGuGHnZ.png",
       "imageFiller": "height-left"
     },
     {
       "label": "Smotrim 100% Detskoe",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/1hsNeTa.png",
       "imageFiller": "height-left"
     },
     {
-      "label": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Family\",STS Love (576i)",
+      "label": "Smotrim: Честный детектив",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://cdn4.skygo.mn/live/disk1/Fashion_TV/HLSv3-FTA/Fashion_TV.m3u8@http://msx.benzac.de/interaction/play.html",
-      "image": "https://upload.wikimedia.org/wikipedia/ru/thumb/3/35/%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg/1920px-%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg.png",
-      "imageFiller": "height-left"
+      "action": "video:resolve:request:interaction:https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8@https://msx.benzac.de/interaction/play.html"
     }
   ]
 }

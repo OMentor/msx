@@ -19,35 +19,35 @@
     {
       "label": "Nasha Tema",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/67ZVDKW.png",
       "imageFiller": "height-left"
     },
     {
       "label": "The Explorers",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://www.oreol.tv/img/news/Logo_The_Explorers_Bleu.png",
       "imageFiller": "height-left"
     },
     {
       "label": "Smotrim 100% Fakty",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/dB3cJzO.png",
       "imageFiller": "height-left"
     },
     {
       "label": "RT Documentary Russian",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/aeu5zIC.png",
       "imageFiller": "height-left"
     },
     {
       "label": "Vkus",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:http://178.134.1.158:8081/vkus/index.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:http://178.134.1.158:8081/vkus/index.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://www.cableman.ru/sites/default/files/logo%20%287%29%20%281%29.png",
       "imageFiller": "height-left"
     }

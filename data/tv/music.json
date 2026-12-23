@@ -19,35 +19,35 @@
     {
       "label": "Maidan",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/C8CCjZK.png",
       "imageFiller": "height-left"
     },
     {
       "label": "RU.TV",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/Z7HUU7V.png",
       "imageFiller": "height-left"
     },
     {
       "label": "Muz Soyuz",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/Puk1Bhx.png",
       "imageFiller": "height-left"
     },
     {
       "label": "Strana FM",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/WsPlKJJ.png",
       "imageFiller": "height-left"
     },
     {
       "label": "Muzyka 1 [Not 24/7]",
       "icon": "live-tv",
-      "action": "video:resolve:request:interaction:https://kino-1.catcast.tv/content/37745/index.m3u8@http://msx.benzac.de/interaction/play.html",
+      "action": "video:resolve:request:interaction:https://kino-1.catcast.tv/content/37745/index.m3u8@https://msx.benzac.de/interaction/play.html",
       "image": "https://i.imgur.com/DIKe5vA.png",
       "imageFiller": "height-left"
     }

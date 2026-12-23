@@ -16,7 +16,7 @@
  *  - fresh (cache-busted) loading of static JSON pages -> list auto-refresh
  */
 var PLUGIN_URL = "https://omentor.github.io/msx/plugin.html";
-var PLAY_URL = "http://msx.benzac.de/interaction/play.html";
+var PLAY_URL = "https://msx.benzac.de/interaction/play.html";
 var BASE = "https://omentor.github.io/msx/data/";
 var AUTO_KEY = "msx:autoRefresh";
 var PLAYER_KEY = "play:player";
@@ -258,11 +258,9 @@ function buildAdultGate() {
 }
 function buildAdult() {
     var items = [
-        { label: "Babestation 24 (EN)", icon: "live-tv", action: playAction("http://sdn-global-live-streaming-packager-cache.3qsdn.com/9528/9528_264_live.m3u8"), playerLabel: "Babestation 24" },
-        { label: "Frenchlover TV", icon: "live-tv", action: playAction("http://91.204.234.3:8000/play/a001/index.m3u8"), playerLabel: "Frenchlover TV" },
-        { label: "Redlight HD", icon: "live-tv", action: playAction("http://51.159.102.100/RedlightHD/index.m3u8"), playerLabel: "Redlight HD" },
-        { label: "Hustler HD", icon: "live-tv", action: playAction("http://51.159.102.100/HustlerHD/index.m3u8"), playerLabel: "Hustler HD" },
-        { label: "O-la-la", icon: "live-tv", action: playAction("http://51.159.102.100/O-la-la/index.m3u8"), playerLabel: "O-la-la" }
+        { type: "default", label: "Бесплатных стабильных XXX-потоков сейчас почти нет", icon: "info", action: "info:Проверено: прежние 5 каналов недоступны. Оставлены 2 рабочих потока (могут требовать IP провайдера Ростелеком). Дополнительно можно подключить через VPS." },
+        { label: "Blue Hustler (RT)", icon: "live-tv", action: playAction("http://hlsstr04.svc.iptv.rt.ru/hls/CH_BLUEHUSTLER/variant.m3u8?version=2"), playerLabel: "Blue Hustler" },
+        { label: "Russian Night (RT)", icon: "live-tv", action: playAction("http://hlsstr01.svc.iptv.rt.ru/hls/CH_RUSSIANNIGHT/variant.m3u8?version=2"), playerLabel: "Russian Night" }
     ];
     return basePage("XXX", "XXX (18+)", items);
 }
